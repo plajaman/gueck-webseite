@@ -1,6 +1,7 @@
 # Lädt die Webseite automatisch zu All-inkl hoch, sobald sich auf "main" etwas ändert.
 # Zugangsdaten nur als GitHub-Secrets: FTP_SERVER, FTP_BENUTZER, FTP_PASSWORT.
-# Optional Variable ZIELORDNER (Standard: /), z. B. /gueck.eu/
+# Optional Variable ZIELORDNER (Standard: oberster Ordner des FTP-Zugangs).
+# Es wird nie etwas auf dem Server gelöscht.
 name: Webseite hochladen
 on:
   push:
@@ -17,15 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Zu All-inkl hochladen
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_BENUTZER }}
-          password: ${{ secrets.FTP_PASSWORT }}
-          protocol: ftps
-          server-dir: ${{ vars.ZIELORDNER || '/' }}
-          exclude: |
-            **/.git*
-            **/.git*/**
-            README.md
-            CLAUDE.md
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_BENUTZER }}
+          P: ${{ secrets.FTP_PASSWORT }}
+          ZIEL: ${{ vars.ZIELORDNER }}
+        run: python3 tools/hochladen.py
