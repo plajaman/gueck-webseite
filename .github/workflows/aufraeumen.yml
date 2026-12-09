@@ -1,0 +1,17 @@
+name: FTP pruefen (nur lesen)
+on:
+  push:
+    branches: [aufraeumen]
+permissions:
+  contents: read
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ordner auflisten (nur lesen)
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_BENUTZER }}
+          P: ${{ secrets.FTP_PASSWORT }}
+        run: python3 tools/ftp_liste.py
