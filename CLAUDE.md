@@ -6,3 +6,4 @@
 - Niemals `verwaltung/data/zugang.json` (Passwort) ins Repository. Das Repository ist öffentlich.
 - Keine fremden Server (Google Fonts, Tracking) – sonst Datenschutzerklärung anpassen.
 - Hochladen automatisch bei jeder Änderung auf `main` (`.github/workflows/hochladen.yml`).
+- Eigenes Design von gueck.eu (dunkel, digital/KI, Bewegung): `assets/eigen/design.css` und `design.js`. Eingebunden über einen kleinen Zusatz in `inc/header.php` (lädt assets/eigen/design.* falls vorhanden). Nach einem Baukasten-Update prüfen, dass dieser Zusatz noch drin ist.
