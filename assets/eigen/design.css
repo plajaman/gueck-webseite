@@ -67,3 +67,6 @@ html body .site-footer a:hover{color:var(--g-cyan)!important}
 @media (prefers-reduced-motion:reduce){html body .hero::after{animation:none}.g-ein{opacity:1;transform:none}canvas.g-netz{display:none}}
 html body .nav-wrap,html body .nav-wrap .main-nav{background:rgba(7,11,23,.9)!important;border-color:var(--g-line)!important}
 html body img.footer-custom-logo,html body .footer-custom-logo img,html body .footer-brand-column img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}
+html body .menu-toggle{background:rgba(255,255,255,.05)!important;color:#e6ecff!important;border:1px solid rgba(148,163,209,.35)!important;box-shadow:none!important}
+html body .menu-toggle *{color:#e6ecff!important;fill:currentColor}
+@media (max-width:900px){html body .nav-wrap,html body .main-nav{background:#0b1222!important}}
