@@ -15,14 +15,20 @@ ALT_LOESCHEN = ["index.html", "404.html", "assets/style.css", "assets/favicon.sv
 ALT_ORDNER = ["projekte/omivaro", "projekte/citygame", "projekte/stay", "projekte/rechner", "projekte", "datenschutz",
   "impressum", "kontakt", "ueber-mich", "gedanken-ki", "lernen-mit-ki", "assets/bilder"]
 f = ftplib.FTP_TLS(os.environ["S"], timeout=90)
-f.login(os.environ["U"], os.environ["P"]); f.prot_p()
+f.login(os.environ["U"], os.environ["P"]); f.prot_p(); f.voidcmd("TYPE I")
 f.cwd(os.environ.get("ZIEL") or "/")
 B = f.pwd().rstrip("/")
 def da(pfad):
-    try: f.size(pfad); return True
-    except ftplib.error_perm: return False
+    # Gibt es die Datei auf dem Server? (Ordnerinhalt abfragen, unabhängig vom SIZE-Befehl)
+    ordner, name = pfad.rsplit("/", 1)
+    if ordner not in CACHE:
+        try: CACHE[ordner] = {n for n, _ in f.mlsd(ordner or "/", facts=["type"])}
+        except ftplib.error_perm: CACHE[ordner] = set()
+    return name in CACHE[ordner]
+CACHE = {}
 for a in ALT_LOESCHEN:
     if da(B + "/" + a): f.delete(B + "/" + a); print("alte Datei entfernt:", a)
+CACHE.clear()
 for o in ALT_ORDNER:
     try: f.rmd(B + "/" + o); print("alter Ordner entfernt:", o)
     except ftplib.error_perm: pass
