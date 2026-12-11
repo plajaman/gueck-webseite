@@ -1,0 +1,278 @@
+{
+    "revision": 2,
+    "updated_at": "2026-12-11T10:55:24+00:00",
+    "archived_at": 1796986524,
+    "doc": {
+        "schema": 1,
+        "id": "lernen-mit-ki",
+        "title": "Lernen mit KI",
+        "seo": {
+            "title": "Lernen mit KI – praktische Beispiele für Kinder",
+            "description": "Praktische Beispiele, wie KI einem 11-jährigen Kind Mathe, Erdkunde und Englisch erklären kann, ohne ihm das Denken abzunehmen.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "lernen-mit-ki",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "lernen-mit-ki-b55",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 96,
+                    "padding_bottom": 88,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "PRAXIS",
+                    "heading": "Lernen mit KI",
+                    "body": "<p>Praktische Beispiele für ein 11-jähriges Kind: Mathe, Erdkunde und Englisch</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b56",
+                "type": "contents_nav",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 48,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Inhalt",
+                    "body": "",
+                    "hyphenation": false,
+                    "levels": "2",
+                    "fold": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b57",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 16,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "01",
+                    "heading": "Das Prinzip: fragen lassen statt Lösung abschreiben",
+                    "body": "<p>Ob ein Kind mit KI etwas lernt, hängt vor allem davon ab, wie es fragt. Derselbe Rechner kann eine fertige Lösung ausspucken oder wie ein geduldiger Nachhilfelehrer Schritt für Schritt durch die Aufgabe führen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b58",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 0,
+                    "padding_bottom": 16,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<div style=\"padding:20px 22px;margin:0 0 14px;border-radius:14px;background-color:#ffffff;border:1px solid #dde1e5\"><p style=\"margin:0 0 8px\"><span style=\"display:inline-block;padding:3px 10px;border-radius:6px;background-color:#fbe3dd;color:#a3341c;font-size:0.8rem;font-weight:700\">SO LIEBER NICHT</span></p><p style=\"margin:0 0 6px;font-weight:700;font-size:1.1rem\">„Was ist 3/4 + 1/8?“</p><p style=\"margin:0\">Die KI nennt das Ergebnis. Das Kind schreibt es ab und hat nichts gelernt.</p></div><div style=\"padding:20px 22px;margin:0 0 14px;border-radius:14px;background-color:#ffffff;border:1px solid #2e8b57\"><p style=\"margin:0 0 8px\"><span style=\"display:inline-block;padding:3px 10px;border-radius:6px;background-color:#dcf1e4;color:#1f6b40;font-size:0.8rem;font-weight:700\">SO LERNT MAN</span></p><p style=\"margin:0 0 6px;font-weight:700;font-size:1.1rem\">„Sag mir nicht die Lösung, hilf mir mit Fragen.“</p><p style=\"margin:0\">„Ich bin 11 und lerne Brüche. Sag mir bitte nicht die Lösung, sondern hilf mir mit Fragen, 3/4 + 1/8 selbst zu rechnen.“ Die KI stellt Fragen, gibt Hinweise und lässt das Kind selbst denken.</p></div>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b59",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 0,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p>Die folgenden Beispiele zeigen, wie so ein Gespräch aussehen kann. Sie sind vereinfacht, zeigen aber genau die Art, wie KI beim Lernen helfen sollte.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b60",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "02",
+                    "heading": "Mathe: Brüche addieren",
+                    "body": "<p>Das Kind soll 3/4 + 1/8 rechnen und kommt nicht weiter. Statt der Lösung bekommt es Fragen.</p><div style=\"padding:20px;border-radius:18px;background-color:#eef3f6;margin:20px 0\"><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Ich verstehe nicht, wie man 3/4 + 1/8 rechnet. Bitte nicht einfach die Lösung sagen!</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Gerne, wir machen das zusammen. Stell dir zwei gleich große Pizzen vor: Eine ist in 4 Stücke geteilt, die andere in 8. Sind die Stücke gleich groß?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Nein, die Achtel sind kleiner.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Genau! Deshalb kann man Viertel und Achtel nicht einfach zusammenzählen. Wie viele Achtel passen in ein Viertel?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Zwei.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Richtig. Wie viele Achtel sind dann 3/4?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> 6/8!</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Super. Und was ist jetzt 6/8 + 1/8?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> 7/8.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Perfekt, das hast du ganz allein herausgefunden. Probier jetzt eine Aufgabe ohne meine Hilfe: 1/2 + 3/8. Sag mir dein Ergebnis, ich prüfe es.</div></div><p>Das Kind hat den Lösungsweg selbst gefunden und übt danach sofort eine ähnliche Aufgabe. Genau das ist der Unterschied zum Abschreiben.</p><div style=\"padding:16px 20px;border-radius:14px;border:2px dashed #0b6e8a;margin:16px 0\"><p style=\"margin:0 0 6px;font-size:0.8rem;font-weight:700;color:#0b6e8a\">ZUM KOPIEREN</p><p style=\"margin:0;font-family:Consolas, monospace\">Ich bin 11 Jahre alt und gehe in die 5. Klasse. Ich übe gerade [Thema, z. B. Brüche]. Bitte sag mir nie direkt die Lösung. Stell mir Fragen und gib mir Tipps, damit ich selbst draufkomme. Gib mir danach eine ähnliche Aufgabe zum Üben.</p></div>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b61",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "03",
+                    "heading": "Erdkunde: Warum ist es am Äquator so warm?",
+                    "body": "<p>Hier hilft die KI mit einem kleinen Versuch, den das Kind zu Hause mit einer Taschenlampe selbst ausprobieren kann.</p><div style=\"padding:20px;border-radius:18px;background-color:#eef3f6;margin:20px 0\"><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Warum ist es am Äquator warm und am Nordpol kalt? Die Sonne scheint doch überall.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Gute Frage! Mach einen Versuch: Nimm eine Taschenlampe und leuchte damit ganz gerade von oben auf ein Blatt Papier. Dann halte sie schräg. Was passiert mit dem Lichtfleck?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Schräg wird der Fleck größer und dunkler.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Genau. Das gleiche Licht verteilt sich auf eine größere Fläche. Am Äquator scheint die Sonne fast senkrecht, an den Polen sehr schräg. Was glaubst du, wo kommt mehr Wärme pro Quadratmeter an?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Am Äquator, weil das Licht dort nicht so verteilt wird!</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Richtig erklärt! Kannst du mir jetzt in zwei Sätzen sagen, warum es im Sommer bei uns wärmer ist als im Winter?</div></div><p>Danach kann die KI das Kind abfragen, zum Beispiel mit einem kleinen Quiz über seine Heimat:</p><div style=\"padding:20px;border-radius:18px;background-color:#eef3f6;margin:20px 0\"><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Quizfrage: An welche zwei Länder grenzt das Saarland?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Frankreich und … Belgien?</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Frankreich ist richtig! Das zweite Land ist ganz klein und hat eine Hauptstadt mit dem gleichen Namen wie das Land. Weißt du es?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Luxemburg!</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Genau. Nächste Frage: An welchem Meer liegt die Costa Brava in Spanien?</div></div><div style=\"padding:16px 20px;border-radius:14px;border:2px dashed #0b6e8a;margin:16px 0\"><p style=\"margin:0 0 6px;font-size:0.8rem;font-weight:700;color:#0b6e8a\">ZUM KOPIEREN</p><p style=\"margin:0;font-family:Consolas, monospace\">Ich bin 11 und lerne in Erdkunde gerade [Thema]. Erkläre es mir mit einem einfachen Beispiel oder Versuch, den ich zu Hause machen kann. Frag mich danach mit 5 Quizfragen ab und gib mir Tipps, wenn ich falsch liege, statt gleich die Antwort zu sagen.</p></div>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b62",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "04",
+                    "heading": "Englisch: Bestellen im Café",
+                    "body": "<p>Die KI spielt eine Rolle und verbessert freundlich. So übt das Kind echtes Sprechen statt nur Vokabeln.</p><div style=\"padding:20px;border-radius:18px;background-color:#eef3f6;margin:20px 0\"><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Spiel bitte einen Kellner in einem Café in London. Ich bestelle auf Englisch. Verbessere mich, wenn ich Fehler mache, aber erkläre es auf Deutsch.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Hello and welcome! What would you like to drink?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> I want a orange juice.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Gut verstanden! Zwei kleine Tipps: Vor einem Wort, das mit einem Vokal-Laut beginnt, sagt man „an“ statt „a“, also „an orange juice“. Und „I would like“ klingt höflicher als „I want“. Versuch es noch einmal!</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> I would like an orange juice, please.</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> Perfect! Here you are. Would you like something to eat?</div><div style=\"background-color:#f4a83a;color:#1d2125;padding:12px 16px;border-radius:16px;margin:0 0 12px 18%\"><strong>Kind:</strong> Yes, a sandwich, please. How much is it?</div><div style=\"background-color:#ffffff;color:#1d2125;border:1px solid #dde1e5;padding:12px 16px;border-radius:16px;margin:0 18% 12px 0\"><strong>KI:</strong> That is five pounds, please. Sehr gut, das war ein ganzer englischer Satz ohne Fehler!</div></div><p>Genauso lassen sich Vokabeln abfragen: Die KI nennt das deutsche Wort, das Kind antwortet auf Englisch, und Fehler werden erklärt statt einfach korrigiert.</p><div style=\"padding:16px 20px;border-radius:14px;border:2px dashed #0b6e8a;margin:16px 0\"><p style=\"margin:0 0 6px;font-size:0.8rem;font-weight:700;color:#0b6e8a\">ZUM KOPIEREN</p><p style=\"margin:0;font-family:Consolas, monospace\">Ich bin 11 und lerne Englisch in der 5. Klasse. Frag mich 10 Vokabeln zum Thema [z. B. Essen, Schule, Familie] ab: Du sagst das deutsche Wort, ich antworte auf Englisch. Wenn ich falsch liege, gib mir einen Tipp und lass mich noch einmal raten.</p></div>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b63",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "05",
+                    "heading": "Tipps für Eltern",
+                    "body": "<ul style=\"list-style-type:none;padding:0\"><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Gemeinsam starten:</strong> Viele KI-Dienste sind laut Nutzungsbedingungen erst ab 13 Jahren erlaubt. Mit 11 Jahren gehört die KI deshalb in Elternhand, am besten nutzt man sie zusammen.</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Keine persönlichen Daten:</strong> Kein voller Name, keine Adresse, keine Schule, keine Fotos vom Kind.</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Die Regel vorab festlegen:</strong> Gleich zu Beginn schreiben „Sag mir nicht die Lösung“. Die Vorlagen oben helfen dabei.</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Nachprüfen:</strong> KI kann sich irren. Ergebnisse mit dem Schulbuch vergleichen oder die Lehrerin fragen.</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Erklären lassen:</strong> Am Ende soll das Kind den Lösungsweg mit eigenen Worten erklären können. Dann hat es wirklich gelernt.</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ <strong>Grenzen setzen:</strong> Feste Zeiten und auch bewusst Lernen ohne KI. Hausaufgaben selbst machen bleibt wichtig.</li></ul>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-b64",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>KI ist dann ein guter Lernbegleiter, wenn das Kind am Ende mehr selbst kann als vorher.</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "previous_slugs": [],
+    "published_at": "2026-12-11T10:55:24+00:00",
+    "hash": "a1202498ffaa3dc8a15f4a22330de5f0ab8bcaf217f9a18a78fae1a7ad563888",
+    "kind": "Vor Veröffentlichung",
+    "version": "20261211105534-adde79a2539c"
+}

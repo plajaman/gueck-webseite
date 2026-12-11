@@ -1,0 +1,25 @@
+<?php
+// Image-only ZIP staging. No entry is ever extracted to a caller-controlled path.
+function cmsZipDirectory(){$dir=dirname(__DIR__).'/data/pages/imports';if(!is_dir($dir)&&!@mkdir($dir,0700,true)&&!is_dir($dir))throw new RuntimeException('Der ZIP-Zwischenspeicher ist nicht beschreibbar.');if(!is_file($dir.'/.htaccess'))file_put_contents($dir.'/.htaccess',"Require all denied\n");return $dir;}
+function cmsZipId($id){if(!is_string($id)||!preg_match('/^zip-[a-f0-9]{32}$/',$id))throw new InvalidArgumentException('Der ZIP-Import ist ungültig.');return $id;}
+function cmsZipEntryName($name){$name=str_replace('\\','/',$name);if($name===''||strlen($name)>500||preg_match('~^(?:/|[a-z]:)|[\x00-\x1f]|(?:^|/)\.\.(?:/|$)~i',$name))throw new InvalidArgumentException('Die ZIP enthält einen ungültigen Dateipfad.');return $name;}
+function cmsZipScan($path){
+    if(!class_exists('ZipArchive'))throw new RuntimeException('Die PHP-ZIP-Erweiterung ist auf diesem Server nicht verfügbar.');$zip=new ZipArchive();if($zip->open($path)!==true)throw new InvalidArgumentException('Bitte eine gültige, unverschlüsselte ZIP-Datei wählen.');$files=[];$total=0;
+    try{if($zip->numFiles>500)throw new InvalidArgumentException('Die ZIP darf höchstens 500 Einträge und 100 Bilder enthalten.');for($i=0;$i<$zip->numFiles;$i++){$stat=$zip->statIndex($i);if(!$stat)throw new InvalidArgumentException('Ein ZIP-Eintrag ist nicht lesbar.');$name=cmsZipEntryName($stat['name']);if(substr($name,-1)==='/'||strpos($name,'__MACOSX/')===0||!preg_match('/\.(jpe?g|png|webp|gif)$/i',$name))continue;
+            $size=(int)$stat['size'];$total+=$size;if(count($files)>=100||$size<=0||$size>25*1024*1024||$total>150*1024*1024)throw new InvalidArgumentException('Bitte höchstens 100 Bilder, je 25 MB und insgesamt 150 MB entpackt importieren.');
+            $opsys=0;$attrs=0;if($zip->getExternalAttributesIndex($i,$opsys,$attrs)&&(($attrs>>16)&0170000)===0120000)throw new InvalidArgumentException('Verknüpfungen sind im Bildimport nicht erlaubt.');
+            if(!empty($stat['encryption_method']))throw new InvalidArgumentException('Verschlüsselte ZIP-Bilder werden nicht unterstützt.');$files[]=['index'=>$i,'name'=>$name,'bytes'=>$size];
+        }if(!$files)throw new InvalidArgumentException('Die ZIP enthält keine JPG-, PNG-, WebP- oder GIF-Bilder.');return $files;
+    }finally{$zip->close();}
+}
+function cmsZipPrepare(){
+    $file=$_FILES['file']??null;if(!$file||($file['error']??UPLOAD_ERR_NO_FILE)!==UPLOAD_ERR_OK||!is_uploaded_file($file['tmp_name']))throw new InvalidArgumentException('Bitte eine ZIP-Datei wählen. Beachte auch das Upload-Limit des Servers.');if($file['size']>50*1024*1024)throw new InvalidArgumentException('Die ZIP darf höchstens 50 MB groß sein.');$files=cmsZipScan($file['tmp_name']);$dir=cmsZipDirectory();
+    foreach(glob($dir.'/zip-*.*')?:[] as $old)if(preg_match('/^zip-[a-f0-9]{32}\.(zip|json)$/',basename($old))&&filemtime($old)<time()-86400)@unlink($old);
+    $id='zip-'.bin2hex(random_bytes(16));if(!move_uploaded_file($file['tmp_name'],$dir.'/'.$id.'.zip'))throw new RuntimeException('Die ZIP konnte nicht zwischengespeichert werden.');@chmod($dir.'/'.$id.'.zip',0600);file_put_contents($dir.'/'.$id.'.json',json_encode(['created'=>time(),'files'=>$files],JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR),LOCK_EX);@chmod($dir.'/'.$id.'.json',0600);return ['id'=>$id,'files'=>$files];
+}
+function cmsZipImage($id,$index){
+    $id=cmsZipId($id);if(filter_var($index,FILTER_VALIDATE_INT)===false)throw new InvalidArgumentException('Das ZIP-Bild ist ungültig.');$dir=cmsZipDirectory();$raw=@file_get_contents($dir.'/'.$id.'.json');$record=$raw!==false?json_decode($raw,true):null;if(!$record||time()-$record['created']>3600)throw new InvalidArgumentException('Der ZIP-Import ist abgelaufen. Bitte die ZIP erneut wählen.');$entry=null;foreach($record['files'] as $f)if($f['index']===(int)$index)$entry=$f;if(!$entry)throw new InvalidArgumentException('Das ZIP-Bild wurde nicht gefunden.');
+    $zip=new ZipArchive();if($zip->open($dir.'/'.$id.'.zip')!==true)throw new RuntimeException('Die ZIP ist nicht lesbar.');try{$bytes=$zip->getFromIndex($entry['index'],25*1024*1024+1);}finally{$zip->close();}
+    if(!is_string($bytes)||strlen($bytes)!==$entry['bytes'])throw new InvalidArgumentException('Das ZIP-Bild ist beschädigt.');$mime=(new finfo(FILEINFO_MIME_TYPE))->buffer($bytes);$size=@getimagesizefromstring($bytes);if(!in_array($mime,['image/jpeg','image/png','image/webp','image/gif'],true)||!$size||$size[0]*$size[1]>50000000)throw new InvalidArgumentException('Dieser ZIP-Eintrag ist kein unterstütztes Bild bis 50 Megapixel.');header('Content-Type: '.$mime);header('Cache-Control: private, no-store');header('X-Content-Type-Options: nosniff');echo $bytes;exit;
+}
+function cmsZipFinish($id){$id=cmsZipId($id);$dir=cmsZipDirectory();foreach(['zip','json'] as $extension){$p=$dir.'/'.$id.'.'.$extension;if(is_file($p)&&!@unlink($p))throw new RuntimeException('Die temporäre Importdatei konnte nicht aufgeräumt werden.');}}

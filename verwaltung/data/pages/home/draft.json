@@ -1,0 +1,294 @@
+{
+    "revision": 3,
+    "updated_at": "2026-12-11T10:55:34+00:00",
+    "archived_at": 1796986534,
+    "doc": {
+        "schema": 1,
+        "id": "home",
+        "title": "Startseite",
+        "seo": {
+            "title": "GÜCK / DIGITAL – Software, Ideen, Entwicklung",
+            "description": "Individuelle Software, Tourismuslösungen und digitale Anwendungen für den Alltag von Jörg Gück.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "home-b01",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 96,
+                    "padding_bottom": 88,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "SOFTWARE · IDEEN · ENTWICKLUNG",
+                    "heading": "Digitale Lösungen. Aus der Praxis entwickelt.",
+                    "body": "<p>Individuelle Software, innovative Tourismuslösungen und digitale Anwendungen für den Alltag.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": [
+                        {
+                            "label": "Meine Projekte ansehen",
+                            "url": "projekte",
+                            "style": "primary",
+                            "new_tab": false,
+                            "size": "normal",
+                            "bg": "",
+                            "gradient": [],
+                            "fg": "",
+                            "border_color": "",
+                            "hover_bg": "",
+                            "hover_gradient": [],
+                            "radius": -1,
+                            "nofollow": false,
+                            "motion": "none",
+                            "motion_seconds": 3,
+                            "shadow": "none",
+                            "icon": "",
+                            "presentation": "auto",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "icon_side": "left",
+                            "align": "left",
+                            "font_size": 0,
+                            "spacing": 0
+                        },
+                        {
+                            "label": "Über mich",
+                            "url": "ueber-mich",
+                            "style": "outline",
+                            "new_tab": false,
+                            "size": "normal",
+                            "bg": "",
+                            "gradient": [],
+                            "fg": "",
+                            "border_color": "",
+                            "hover_bg": "",
+                            "hover_gradient": [],
+                            "radius": -1,
+                            "nofollow": false,
+                            "motion": "none",
+                            "motion_seconds": 3,
+                            "shadow": "none",
+                            "icon": "",
+                            "presentation": "auto",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "icon_side": "left",
+                            "align": "left",
+                            "font_size": 0,
+                            "spacing": 0
+                        }
+                    ]
+                },
+                "decorations": []
+            },
+            {
+                "id": "home-b02",
+                "type": "cards",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "wide",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "PROJEKTE",
+                    "heading": "Meine Projekte",
+                    "body": "",
+                    "hyphenation": false,
+                    "columns": "4",
+                    "items": [
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "OMIVARO Guide",
+                            "body": "<p>GPS-Audioguide für Städte und Tourismus</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "omivaro-guide",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "OMIVARO CityGame",
+                            "body": "<p>Interaktive Stadtrallyes und Erlebnisse</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "omivaro-citygame",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "STAY",
+                            "body": "<p>Digitale Beherbergungs- und Hausverwaltung</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "stay",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "Werkzeug",
+                            "heading": "Online-Rechner",
+                            "body": "<p>Digitale Berechnungen und Werkzeuge</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "online-rechner",
+                            "design": [],
+                            "button": []
+                        }
+                    ],
+                    "note": ""
+                },
+                "decorations": []
+            },
+            {
+                "id": "home-b03",
+                "type": "feature",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "section_label": "",
+                    "section_heading": "",
+                    "section_intro": "",
+                    "eyebrow": "ÜBER MICH",
+                    "heading": "Erfahrung trifft Neugier",
+                    "body": "<p>Hinter GÜCK / DIGITAL stehe ich, Jörg Gück. Über 25 Jahre an der Costa Brava, heute in Saarbrücken, und immer mit der Frage: Geht das nicht einfacher, besser oder effizienter?</p>",
+                    "hyphenation": false,
+                    "image": {
+                        "src": "assets/uploads/2026/12/joerg-arbeitsplatz-2964842375cf.jpg",
+                        "alt": "Jörg Gück an seinem Arbeitsplatz mit mehreren Bildschirmen",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "framed": true,
+                    "image_side": "left",
+                    "items": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "home-b04",
+                "type": "cards",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "KÜNSTLICHE INTELLIGENZ",
+                    "heading": "Gedanken und Praxis",
+                    "body": "",
+                    "hyphenation": false,
+                    "columns": "2",
+                    "items": [
+                        {
+                            "eyebrow": "ESSAY",
+                            "heading": "Gedanken zu KI",
+                            "body": "<p>Künstliche Intelligenz zwischen Skepsis, Fortschritt und Verantwortung.</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Weiterlesen",
+                            "url": "gedanken-zu-ki",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "PRAXIS",
+                            "heading": "Lernen mit KI",
+                            "body": "<p>Praktische Beispiele, wie KI einem 11-jährigen Kind Mathe, Erdkunde und Englisch erklären kann.</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Beispiele ansehen",
+                            "url": "lernen-mit-ki",
+                            "design": [],
+                            "button": []
+                        }
+                    ],
+                    "note": ""
+                },
+                "decorations": []
+            }
+        ],
+        "home_story_managed": true,
+        "home_marketing_v15": true,
+        "refinements_v17": true,
+        "refinements_v20": true
+    }
+}

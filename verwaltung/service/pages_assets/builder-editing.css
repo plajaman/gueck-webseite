@@ -1,0 +1,20 @@
+.preview-pane{position:relative}.builder-preview-dock{position:absolute;right:20px;bottom:20px;width:min(300px,calc(100% - 40px));padding:16px;background:#edf5fa;border:1px solid #7495ad;border-radius:12px;z-index:45;box-shadow:0 8px 28px #102c4033;font:14px/1.5 Arial,sans-serif}.builder-preview-dock[hidden]{display:none}.builder-preview-dock>.button{float:right;font-size:12px;min-height:30px;padding:4px 8px}.builder-dock-example{clear:both;margin:28px 12px;padding:24px 18px;color:#163e5d;min-height:85px;font-weight:700;display:grid;place-items:center}.builder-preview-dock>p{margin:0;font-size:13px}.surface-range-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(100px,.8fr);align-items:center;gap:18px;margin:16px 0}.surface-range-row input[type=range]{width:100%;padding:0;min-height:36px;accent-color:#0f4c81}.surface-range-row input[type=number]{min-width:0}.deco-align-tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}@media(max-width:760px){.surface-range-row{grid-template-columns:1fr}.builder-preview-dock{bottom:10px;right:10px;max-width:250px}}
+
+.builder-preview-status{display:flex;flex-wrap:wrap;gap:6px 16px;padding:9px 12px;background:#f5eddf;color:#17415e;border-bottom:1px solid #dbd0be;font:13px/1.5 Arial,sans-serif}.builder-preview-status>span:last-child{font-size:12px}.builder-many-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;max-height:55vh;overflow:auto;padding:12px 4px;margin:18px 0}.builder-many-grid label{display:grid;gap:8px;border:1px solid #bacbd7;padding:12px;border-radius:8px}.builder-many-grid img{width:100%;height:120px;object-fit:contain}.builder-many-grid input{width:22px;height:22px}.builder-many-grid span{font-size:13px;overflow-wrap:anywhere}
+
+/* Narrow property panes must shrink with the preview rather than overflow it. */
+.pages-app.design-mode :is(.editor-workspace,#block-editor,.deco-quick-edit,.deco-dimensions,.deco-opacity-control,.design-panel-heading){min-width:0;max-width:100%;box-sizing:border-box}
+.pages-app.design-mode .editor-workspace{overflow-x:hidden}
+.pages-app.design-mode .deco-quick-edit{grid-template-columns:minmax(0,1fr)}
+.pages-app.design-mode .deco-quick-edit :is(.field,input,select,.button){min-width:0;max-width:100%;box-sizing:border-box}
+.pages-app.design-mode .deco-quick-edit>.button{white-space:normal;overflow-wrap:anywhere;width:100%}
+.pages-app.design-mode .deco-opacity-control{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+.pages-app.design-mode .deco-opacity-control input{width:100%}
+.pages-app.design-mode .deco-opacity-control output{white-space:nowrap}
+.pages-app.design-mode .deco-align-tools{min-width:0;gap:6px}
+.pages-app.design-mode .deco-align-tools>.button{font-size:12px;padding:6px 8px}
+[data-cms-decoration-tools][hidden]{display:none!important}
+
+.link-target-button{margin-top:8px}.link-target-dialog{width:660px}.link-target-dialog select{width:100%;min-width:0}.link-target-path{display:block;padding:14px;background:#f0f6fa;border-radius:6px;overflow-wrap:anywhere;margin-block:20px}.deco-anchor-fields{border-top:1px solid #d8e1e7;padding-top:12px;min-width:0}.deco-anchor-fields>.field{margin-bottom:14px}
+
+.assist-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:260px;overflow:auto;margin:16px 0 26px}.assist-sections>.button{justify-content:flex-start;text-align:left}.editor-assist-dialog>input{width:100%;padding:12px;border:1px solid #adc3d2;border-radius:6px}.editor-assist-dialog h3{margin-top:24px}@media(max-width:700px){.assist-sections{grid-template-columns:1fr}}

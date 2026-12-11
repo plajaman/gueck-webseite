@@ -1,0 +1,4 @@
+/* Webbaukasten: Kopfzeile ohne Buchungsknöpfe */
+.header-main{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.site-brand-image{display:block;height:auto;max-height:60px;width:auto;max-width:260px}
+.footer-custom-logo,.footer-brand-column .logo img{max-width:var(--footer-logo-width,220px);height:auto}

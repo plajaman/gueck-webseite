@@ -1,0 +1,48 @@
+<?php
+// Structured editor modules. Text is sanitized by the shared CMS model.
+function cmsTextModuleSchemas($intro,$image,$buttons){
+ $cards=cmsField('items','Texttafeln','list',['max'=>20,'fields'=>[cmsField('heading','Titel'),cmsField('body','Text','html'),cmsField('icon','Symbol','icon'),$image,$buttons,cmsField('design','Karte gestalten','item_design')]]);
+ $looks=['plain'=>'Schlicht','sand'=>'Sand','blue'=>'Meerblau','outline'=>'Rahmen','stripe'=>'Akzentstreifen','rounded'=>'Rund','ticket'=>'Ticket','glass'=>'Glas','shadow'=>'Schatten','contrast'=>'Kontrast'];
+ $motion=[cmsField('seconds','Anzeigedauer · Sekunden','number',['min'=>4,'max'=>30,'default'=>8]),cmsField('look','Gestaltung','select',['options'=>$looks])];
+ $facts=cmsField('items','Fakten','list',['max'=>12,'fields'=>[cmsField('heading','Bezeichnung'),cmsField('value','Zielzahl','number',['min'=>0,'max'=>1000000,'default'=>100]),cmsField('suffix','Zusatz nach der Zahl'),cmsField('body','Erläuterung','html'),cmsField('icon','Symbol','icon'),cmsField('design','Fakt gestalten','item_design')]]);
+ return [
+ 'link_block'=>['label'=>'Link · Button, Symbol, Text oder Bild','fields'=>array_merge($intro,[$buttons])],
+ 'accordion'=>['label'=>'Akkordeon · formatierte Texte & Bilder','fields'=>array_merge($intro,[cmsField('items','Aufklappbare Einträge','list',['max'=>30,'fields'=>[cmsField('heading','Titel'),cmsField('body','Inhalt','html'),$image,$buttons]]),cmsField('single','Nur einen Eintrag gleichzeitig öffnen','boolean',['default'=>true]),cmsField('first_open','Ersten Eintrag öffnen','boolean')])],
+ 'text_panorama'=>['label'=>'Panorama-Text · animierte Textfläche','fields'=>array_merge([$image,cmsField('motion','Textbewegung','select',['options'=>['none'=>'Keine','float'=>'Sanft schweben','reveal'=>'Sanft einblenden']]),cmsField('height','Mindesthöhe · px','number',['min'=>180,'max'=>700,'default'=>300])],$intro,[$buttons])],
+ 'text_slider'=>['label'=>'Text-Slider · 10 Gestaltungsvorlagen','fields'=>array_merge($intro,[$cards],$motion,[cmsField('automatic','Automatisch wechseln','boolean'),$buttons])],
+ 'text_spotlight'=>['label'=>'Text-Spotlight · wechselnde Texttafeln','fields'=>array_merge($intro,[$cards],$motion,[$buttons])],
+ 'facts'=>['label'=>'Fakten · animierte Zahlen und Symbole','fields'=>array_merge($intro,[$facts,cmsField('animate','Zahlen beim Erscheinen animieren','boolean',['default'=>true]),$buttons])],
+ 'facts_panorama'=>['label'=>'Fakten-Panorama · Hintergrund und Symbole','fields'=>array_merge($intro,[$image,$facts,cmsField('animate','Zahlen beim Erscheinen animieren','boolean',['default'=>true]),$buttons])],
+ 'marginal_text'=>['label'=>'Text mit Randspalte · Marginaltext & Bild','fields'=>array_merge($intro,[cmsField('aside_heading','Randspalte · Überschrift'),cmsField('aside_body','Randspalte · Text','html'),$image,cmsField('side','Randspalte auf Desktop','select',['options'=>['right'=>'Rechts','left'=>'Links']]),$buttons])],
+ 'price_table'=>['label'=>'OR · Preistabelle mit Saison-Reitern','fields'=>array_merge($intro,[cmsField('filters','Apartmentfilter anzeigen','boolean',['default'=>true]),cmsField('note','Erläuterung unter der Tabelle','html')])]
+ ];
+}
+function cmsRenderTextModule($b,$id,$class){
+ $types=['link_block','accordion','text_panorama','text_slider','text_spotlight','facts','facts_panorama','marginal_text','price_table'];if(!in_array($b['type'],$types,true))return false;
+ $c=$b['content'];$type=$b['type'];?><section id="<?=cmsE($id)?>" class="<?=cmsE($class)?> ext-section ext-<?=cmsE($type)?>" style="<?=cmsE(cmsSectionStyle($b['settings']))?>"><div class="container cms-inner"><?php
+ if(!in_array($type,['text_panorama','marginal_text'],true))cmsHeading($c);if($type==='marginal_text'){cmsHeading(array_replace($c,['body'=>'']));echo '<div class="cms-richtext">'.$c['body'].'</div>';}
+ if($type==='price_table'){if(function_exists('cmsPublicPriceTable'))cmsPublicPriceTable($c);else echo '<p>Dieses Modul benötigt eine angeschlossene OR-Preisquelle.</p>';if(!empty($c['note']))echo '<div class="cms-richtext">'.$c['note'].'</div>';}
+ elseif($type==='accordion'){?><div class="ext-accordion" <?=!empty($c['single'])?'data-accordion-single':''?>><?php foreach($c['items']as$i=>$v):?><details <?=$i===0&&!empty($c['first_open'])?'open':''?>><summary><?=cmsE($v['heading'])?></summary><div class="ext-accordion-body"><?php if($v['image']['src'])cmsImage($v['image']);?><div class="cms-richtext"><?=$v['body']?></div><?php cmsButtons($v['buttons']);?></div></details><?php endforeach;?></div><?php }
+ elseif(in_array($type,['text_slider','text_spotlight'],true)){if($c['items']){ $auto=$type==='text_spotlight'||!empty($c['automatic']);?><div class="ext-text-slider ext-look-<?=cmsE($c['look'])?>" data-text-slider data-auto="<?=$auto?'1':'0'?>" data-seconds="<?=(int)$c['seconds']?>"><div class="ext-text-track"><?php foreach($c['items']as$i=>$v):?><article class="ext-text-slide cms-item-scope" data-text-slide style="<?=cmsE(cmsItemStyle($v['design']))?>"><?php if($v['icon'])cmsIcon($v['icon'],40);if($v['image']['src'])cmsImage($v['image']);cmsItemHeading($v['heading'],$v['design']);?><div class="cms-richtext"><?=$v['body']?></div><?php cmsButtons($v['buttons']);?></article><?php endforeach;?></div><div class="ext-slider-controls" hidden><button type="button" data-text-prev aria-label="Vorherige Texttafel">‹</button><span data-text-status></span><button type="button" data-text-next aria-label="Nächste Texttafel">›</button><?php if($auto):?><button type="button" data-text-pause>Automatik pausieren</button><?php endif;?></div></div><?php }}
+ elseif(in_array($type,['facts','facts_panorama'],true)){?><div class="ext-facts-stage"><?php if(!empty($c['image']['src'])){?><div class="ext-facts-backdrop" aria-hidden="true"><?php cmsImage($c['image']);?></div><?php }?><div class="ext-facts-grid"><?php foreach($c['items']as$v):?><article class="cms-item-scope" style="<?=cmsE(cmsItemStyle($v['design']))?>"><?php if($v['icon'])cmsIcon($v['icon'],36);?><strong class="ext-fact-value"><span <?=!empty($c['animate'])?'data-fact-number="'.(int)$v['value'].'"':''?>><?=number_format($v['value'],0,',','.')?></span> <?=cmsE($v['suffix'])?></strong><?php cmsItemHeading($v['heading'],$v['design']);?><div class="cms-richtext"><?=$v['body']?></div></article><?php endforeach;?></div></div><?php }
+ elseif($type==='text_panorama'){?><div class="ext-panorama" data-panorama-motion="<?=cmsE($c['motion'])?>" style="min-height:<?=(int)$c['height']?>px"><?php if($c['image']['src'])cmsImage($c['image']);?><div><?php cmsHeading($c);cmsButtons($c['buttons']);?></div></div><?php }
+ elseif($type==='marginal_text'){?><aside class="ext-marginal ext-aside-<?=cmsE($c['side'])?>"><?php if($c['image']['src'])cmsImage($c['image']);?><h3><?=cmsE($c['aside_heading'])?></h3><div class="cms-richtext"><?=$c['aside_body']?></div></aside><?php }
+ if(isset($c['buttons'])&&$type!=='text_panorama')cmsButtons($c['buttons']);?></div></section><?php return true;
+}
+function cmsLinkFields(){return [cmsField('presentation','Linkdarstellung','select',['options'=>['auto'=>'Automatisch · passend zur Aktion','button'=>'Button','text'=>'Textlink','icon'=>'Symbol mit Text','image'=>'Verlinktes Bild']]),cmsField('image','Verlinktes Bild','image'),cmsField('icon_side','Symbolposition','select',['options'=>['left'=>'Links','right'=>'Rechts']]),cmsField('align','Ausrichtung','select',['options'=>['left'=>'Links','center'=>'Mitte','right'=>'Rechts']]),cmsField('font_size','Schriftgröße · 0 = Website','number',['min'=>0,'max'=>48,'default'=>0]),cmsField('spacing','Abstand außen · px','number',['min'=>0,'max'=>60,'default'=>0])];}
+function cmsLinkAnchor($b){
+ $b+=['label'=>'','url'=>'','style'=>'outline','new_tab'=>false];$presentation=$b['presentation']??'auto';$url=cmsSafeUrl($b['url']);if(!$url||!$b['label'])return;
+ if($presentation==='auto'){
+  $target=basename(parse_url($url,PHP_URL_PATH)??'');
+  $infoPages=['angebote.php','ausfluege.php','bistro.php','busreise.php','familienangebote.php','ferienwohnungen.php','fragen.php','kontakt.php','mehr-als-urlaub.php','playa-de-aro.php','preise.php','reiseinfos.php','reisekalender.php','unterkuenfte.php','urlaubsberater.php'];
+  $infoLabels=['Antworten finden','Persönlich beraten lassen','Busreise & Zustiegsorte','Busreise kennenlernen','Mehr entdecken','Alle Unterkünfte','Playa de Aro kennenlernen','Ausflüge an der Costa Brava'];
+  if(in_array($target,$infoPages,true)||in_array(trim($b['label']),$infoLabels,true)||str_starts_with($url,'tel:')){
+   $presentation='icon';
+   if(empty($b['icon']))$b['icon']=str_starts_with($url,'tel:')?'phone':'arrow-right';
+  }else $presentation='button';
+ }
+ if(!parse_url($url,PHP_URL_SCHEME)&&preg_match('/\.php(?:#.*)?$/',$url)&&function_exists('journeyContextUrl'))$url=journeyContextUrl($url);
+ $css=cmsButtonStyle($b).';'.cmsButtonMotionStyle($b).';margin:'.(int)($b['spacing']??0).'px;';if(!empty($b['font_size']))$css.='font-size:'.(int)$b['font_size'].'px;';
+ $classes=$presentation==='button'?'btn cms-button btn-'.cmsE($b['style']).' cms-button-'.cmsE($b['size']??'normal'):'cms-inline-link cms-link-'.cmsE($presentation);
+ ?><a class="<?=$classes?> cms-link-align-<?=cmsE($b['align']??'left')?> cms-icon-<?=cmsE($b['icon_side']??'left')?>" style="<?=cmsE($css)?>" href="<?=cmsE($url)?>" <?=$b['new_tab']?'target="_blank"':''?> rel="<?=$b['new_tab']?'noopener noreferrer ':''?><?=!empty($b['nofollow'])?'nofollow':''?>"><?php if($presentation==='image'&&!empty($b['image']['src']))cmsImage($b['image']);else{if(!empty($b['icon']))cmsIcon($b['icon'],20);echo '<span>'.cmsE($b['label']).'</span>';}?></a><?php
+}

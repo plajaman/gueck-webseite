@@ -1,0 +1,27 @@
+/* Keep the existing desktop columns; enhance them as disclosures on phones. */
+.site-footer{background:var(--footer-bg);color:var(--footer-text);font-family:var(--footer-font,inherit);padding-top:var(--footer-top);padding-bottom:var(--footer-bottom)}
+.site-footer .footer-grid{grid-template-columns:repeat(var(--footer-columns,4),minmax(0,1fr));gap:var(--footer-gap)}
+.site-footer .footer-grid>*{min-width:0}.site-footer .footer-grid a:not(.logo),.site-footer .cms-richtext,.site-footer .cms-richtext p{font-size:var(--footer-text-size);color:var(--footer-text);line-height:1.75}
+.site-footer .footer-grid a:not(.logo){color:var(--footer-link);overflow-wrap:anywhere}.site-footer .footer-grid a:hover{color:var(--footer-hover)}
+.site-footer h3{font-size:var(--footer-heading-size)!important;color:var(--footer-heading)!important}.site-footer .footer-grid .logo img{width:var(--footer-logo-width)!important;max-width:100%;height:auto;object-fit:contain}
+.footer-brand-copy{margin-top:24px}.footer-brand-column .total-review-widget{margin-top:24px}.site-footer .footer-bottom{margin-top:36px}.site-footer .footer-bottom a{color:var(--footer-link)}
+.footer-advice,.footer-advice h2,.footer-advice .cms-richtext{color:var(--advice-ink)!important}.footer-advice .btn-outline{background:transparent;border-color:currentColor;color:var(--advice-ink)}
+.footer-no-accordion .footer-toggle>span{display:none}.footer-no-accordion .footer-toggle{cursor:default}
+@media(min-width:761px) and (max-width:1100px){.site-footer .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.site-footer .footer-grid{grid-template-columns:minmax(0,1fr);gap:0}.site-footer{padding-top:min(var(--footer-top),44px)}.site-footer .footer-brand-column{margin-bottom:28px}}
+.footer-grid .footer-toggle{border:0;background:none;color:inherit;font:inherit;letter-spacing:inherit;padding:0;width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:18px;opacity:1;cursor:default}
+.footer-toggle>span{display:none}.footer-links[hidden]{display:none!important}
+.logo .anton-brand-image{mix-blend-mode:multiply}
+@media(max-width:760px){
+ .footer-grid{grid-template-columns:minmax(0,1fr);gap:0}
+ .footer-grid>div:first-child{margin-bottom:24px}
+ .footer-column{border-top:1px solid var(--line);min-width:0}
+ .footer-column:last-child{border-bottom:1px solid var(--line)}
+ .footer-column h3{margin:0}
+ .footer-grid .footer-toggle{min-height:64px;padding:18px 0;font-size:19px;line-height:1.5;cursor:pointer}
+ .footer-toggle>span{display:block;font-size:25px;line-height:1;font-weight:500}
+ .footer-toggle[aria-expanded=true]>span{transform:rotate(45deg)}
+ .footer-links{padding:0 0 20px}.footer-links a{overflow-wrap:anywhere}
+}
+
+.site-footer .footer-links>a,.site-footer .footer-bottom a{display:flex;align-items:center;gap:9px}

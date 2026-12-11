@@ -1,0 +1,65 @@
+/* V6: explicit action groups replace inherited inline/paragraph spacing. */
+:root{--action-gap:14px;--action-height:56px}
+.btn,.link-arrow,.source-link,.card-link,.advice-link,.pdf-card a{min-height:var(--action-height);padding:14px 20px;line-height:1.5;vertical-align:middle;box-sizing:border-box}
+.action-group{display:grid;grid-template-columns:minmax(0,1fr);grid-auto-rows:1fr;gap:var(--action-gap);align-items:stretch;min-width:0;margin:24px 0 0}
+.action-group--stack{width:100%;max-width:380px}
+.action-group>a,.action-group>button{display:flex;width:100%;height:100%;min-width:0;min-height:var(--action-height);align-items:center;justify-content:center;align-self:stretch;margin:0!important;text-align:center;text-decoration:none}
+.action-group>.btn,.action-group>.link-arrow,.action-group>.source-link,.action-group>.advice-link{max-width:100%;flex-shrink:1}
+.header-main{min-height:118px;height:auto;gap:28px;padding-block:16px}
+.header-actions{margin-left:auto;flex:0 1 480px;min-width:0;width:480px;max-width:55%}
+.header-action-caption{display:block;margin:0 0 10px;color:var(--muted);font-size:15px;line-height:1.6;text-align:right}
+.header-buttons{grid-template-columns:repeat(2,minmax(0,1fr));margin:0;gap:16px}
+.header-buttons .header-cta{margin:0;width:100%;display:flex}.header-contact-button{white-space:normal}
+.main-nav{gap:24px}.main-nav .nav-calc{display:none}
+.advice-inner{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;align-items:center}
+.advice-inner>div{min-width:0}.advice-inner>.advice-actions{margin:0;width:100%;max-width:none;text-align:left;flex-shrink:1}
+.advice-actions>.advice-link{font-size:17px}.advice h2{margin-bottom:18px}.advice p{max-width:780px}
+.stay-booking>.action-group,.result-panel>.action-group{max-width:none;width:100%;margin-block:24px}
+.stay-booking>.action-group>.link-arrow{margin:0!important}
+.stay-card-body>.card-actions{margin-top:auto;max-width:none;padding-top:20px;width:100%;align-self:stretch}
+.stay-card-body>.link-arrow{margin-top:auto;align-self:stretch;width:100%}
+.stay-card-body>.card-actions>.link-arrow{margin-top:0!important}
+.stay-card-body>p{margin-bottom:22px}
+.deal-card{display:flex;flex-direction:column;align-items:flex-start}
+.deal-card>.link-arrow,.deal-card>.btn{margin-top:auto;width:100%;align-self:stretch}
+.deal-card>.dates{margin-bottom:24px}.dates:has(>.btn){gap:12px;align-items:stretch}
+.dates>.btn{margin:0;min-height:48px;padding:10px 13px;font-size:16px}
+.travel-card-body{gap:0}.travel-card-body>.card-link{margin-top:auto;align-self:stretch;width:100%}
+.travel-card-body>p{margin-bottom:24px}
+.pdf-card{display:flex;flex-direction:column;align-items:flex-start}
+.pdf-card>.card-actions{margin-top:auto;padding-top:18px;width:100%;max-width:none}
+.pdf-card>.card-actions>a{font-size:16px;margin:0!important}
+.trip-price-box>.btn,.trip-price-box>.link-arrow{width:100%;display:flex;max-width:none}
+.trip-price-box>.link-arrow{margin-top:24px}
+.trip-price-box>.facts{margin-block:24px}.trip-price-box>.fine{margin-top:0}
+.explore-card>.source-link{align-self:stretch;width:100%;font-size:17px;margin-top:auto}
+.explore-card>p:last-of-type{margin-bottom:24px}
+.section-heading{align-items:center;gap:28px}.section-heading>.link-arrow{margin:0;flex:0 0 auto;max-width:36%}
+.editorial-callout>.btn{flex-shrink:1;max-width:100%}
+.family-offer-card>.btn{width:100%;margin-top:16px}
+.family-banner{gap:32px}.family-banner>.btn{margin:0;max-width:330px}
+.result-panel>.action-group>.result-details-link{display:flex;margin:0!important}
+.photo-toolbar{gap:12px}.photo-toolbar button{min-height:44px}
+@media(max-width:1259px){
+ .header-action-caption,.header-contact-button{display:none!important}
+ .header-actions{flex:0 1 240px;width:240px;max-width:40%;margin-left:auto}
+ .header-buttons{grid-template-columns:minmax(0,1fr)}.header-main{min-height:105px}
+ .main-nav .nav-calc{display:block}.main-nav.is-open{gap:0}
+ .menu-toggle{margin-left:0}
+}
+@media(max-width:1000px){
+ .advice-inner{grid-template-columns:minmax(0,1fr);gap:28px}
+ .advice-inner>.advice-actions{width:100%;max-width:380px;margin:0}
+ .section-heading>.link-arrow{max-width:45%}
+}
+@media(max-width:760px){
+ .header-actions{display:none}.header-main{min-height:88px;padding-block:10px;gap:18px}.menu-toggle{margin-left:auto}
+ .action-group{gap:14px}.action-group--stack{max-width:none}
+ .advice-inner>.advice-actions{max-width:none}.advice{padding-block:38px}
+ .section-heading{display:block}.section-heading>.link-arrow{margin-top:20px;max-width:100%}
+ .family-banner>.btn{margin-top:24px;max-width:100%;width:100%}
+ .editorial-callout>.btn{width:100%}.photo-toolbar{gap:10px}
+ .stay-card-body>.card-actions{padding-top:12px}
+ .stay-booking>.action-group,.result-panel>.action-group{margin-block:22px}
+}
+@media print{.action-group,.header-actions{display:none!important}}

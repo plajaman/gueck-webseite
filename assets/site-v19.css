@@ -1,0 +1,454 @@
+/* Korrekturen v19 (15.11.2026). Bei der nächsten Überarbeitung in die jeweiligen Stammdateien übernehmen. */
+
+/* Anruf-Knopf: nur auf Handy und Tablet im Kopfbereich */
+.header-call{display:none}
+@media(max-width:1259px){
+ .header-call{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:10px 14px;border-radius:8px;background:var(--navy,#0f4c81);color:#fff;font-weight:800;font-size:16px;text-decoration:none;flex-shrink:0;margin-left:auto}
+ .header-call:hover,.header-call:focus-visible{background:#0b3a63;color:#fff}
+ .header-call svg{flex:none}
+ .header-call+.menu-toggle{margin-left:0}
+ .header-actions+.header-call{margin-left:0}
+}
+@media(max-width:760px){.header-actions+.header-call{margin-left:auto}}
+@media(max-width:420px){
+ .header-call span{display:none}
+ .header-call{padding:10px 13px}
+}
+
+/* Popup auf dem Handy: kompakter Hinweis unten statt Vollbild */
+@media(max-width:760px){
+ .cms-popup-dialog{margin:auto 8px 8px;width:calc(100% - 16px);max-height:62vh;max-height:62dvh;border-radius:14px}
+ .cms-popup-dialog .cms-popup-image,.cms-popup-dialog .cms-popup-logo{display:none!important}
+ .cms-popup-dialog .cms-popup-content{padding:18px 20px!important}
+ .cms-popup-dialog .cms-popup-content h2{font-size:21px!important;margin:4px 0 10px!important}
+ .cms-popup-dialog::backdrop{background:rgb(7 24 40 / .25)}
+ body:has(.cms-popup-dialog[open]){overflow:auto}
+}
+
+/* Bildgrößen: width/height-Attribute nur als Seitenverhältnis nutzen, bestehende Höhen-Regeln haben Vorrang */
+:where(img[width][height]){height:auto}
+.goetten-calendar .bus-calendar-day{background:#e8f1fa;border-color:#0f4c81;color:#0f4c81;font-weight:800}
+
+/* Reise planen: Reisende im Auswahlblock, Hinweis zum Haus */
+.planner-summary{margin-bottom:12px}
+@media(min-width:900px){.planner-summary{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.planner-note{margin:0 0 20px;font-size:15px;color:#526573}
+
+/* Bilderpfeile dezenter: kleine halbtransparente Kreise, Tippfläche bleibt 46px */
+.room-carousel-controls button{background:transparent!important;border:0!important;box-shadow:none!important;padding:0}
+.room-carousel-controls button>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgb(255 255 255 / .72);color:#0f4c81;font-size:20px;line-height:1;box-shadow:0 1px 4px #102b4226;transition:background .15s}
+.room-carousel-controls button:hover>span{background:#fff}
+.room-carousel-count{background:rgb(255 255 255 / .72)!important;font-size:13px}
+/* v19 Anfrage: kompakter Reiseblock und Preisblock */
+.review-trip .planner-summary{margin:18px 0 6px}
+@media(max-width:899px){.review-trip .planner-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;padding:16px}}
+.review-trip .review-extras>div{padding-block:12px}
+.on-site-note ul{margin:0;padding-left:1.2em;line-height:1.7}
+/* v19 Anfrage: Schlummersitze & Verpflegung nachträglich wählen */
+.inquiry-extras{margin:0 0 28px;padding:18px 20px;border:1px solid #e6a15c;border-radius:14px;background:#fdf8f0}
+.inquiry-extras>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;list-style:none;font-weight:800;font-size:19px;color:var(--navy,#0f4c81)}
+.inquiry-extras>summary::-webkit-details-marker{display:none}
+.inquiry-extras>summary small{display:block;font-weight:500;font-size:15px;color:#526573}
+.inquiry-extras>summary .inquiry-details-toggle{transform:none}
+.inquiry-extras[open]>summary .inquiry-details-toggle{transform:rotate(45deg)}
+.inquiry-extras-grid{margin-top:16px}
+.inquiry-extras .fine{margin:10px 0 0}
+
+.inquiry-live-feedback [hidden]{display:none!important}
+.inquiry-extras-rule{margin:14px 0 0;padding:10px 12px;border-radius:8px;background:#fff;font-size:15px;line-height:1.5}
+/* v19 Merkliste */
+.trip-save{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 16px;border:1.5px solid var(--navy,#0f4c81);border-radius:8px;background:#fff;color:var(--navy,#0f4c81);font:inherit;font-weight:700;cursor:pointer}
+.trip-save:hover,.trip-save:focus-visible{background:#eef4fa}
+.trip-save.is-saved{background:#fdecef;border-color:#c8102e;color:#a10d25}
+.trip-save.is-saved svg{fill:currentColor}
+.header-saved{display:inline-flex;align-items:center;gap:6px;min-height:50px;padding:10px 12px;border:1.5px solid #e3e8ee;border-radius:8px;color:#a10d25;font-weight:800;text-decoration:none;flex-shrink:0}
+.header-saved[hidden],.nav-saved[hidden]{display:none!important}
+.header-saved-count{min-width:22px;padding:1px 6px;border-radius:11px;background:#c8102e;color:#fff;font-size:13px;text-align:center}
+@media(max-width:420px){.header-saved>span:not(.header-saved-count){display:none}.header-saved{padding:10px}}
+.nav-saved{display:block;padding:12px 0;font-weight:800;color:#a10d25}
+.trip-save-toast{position:fixed;left:50%;bottom:20px;z-index:1000;transform:translate(-50%,20px);max-width:min(92vw,460px);padding:14px 18px;border-radius:12px;background:#0f2f4d;color:#fff;box-shadow:0 10px 30px rgb(0 0 0 / .25);opacity:0;pointer-events:none;transition:.25s}
+.trip-save-toast.is-visible{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.trip-save-toast a{color:#fff;font-weight:800}
+.saved-trips-list{display:grid;gap:22px}
+@media(min-width:900px){.saved-trips-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.saved-trip{display:flex;flex-direction:column;border:1px solid #e3e8ee;border-radius:16px;overflow:hidden;background:#fff}
+.saved-trip>img{width:100%;height:200px;object-fit:cover}
+.saved-trip-body{padding:20px;display:flex;flex-direction:column;gap:12px}
+.saved-trip-body h2{margin:0;font-size:24px}
+.saved-trip dl{margin:0;display:grid;gap:6px}
+.saved-trip dl div{display:flex;gap:10px}.saved-trip dt{min-width:80px;color:#526573}.saved-trip dd{margin:0;font-weight:700}
+.saved-trip-price strong{display:block;font-size:26px;color:var(--navy,#0f4c81)}.saved-trip-price small{color:#526573}
+.saved-trip-price{margin:0}
+.saved-trip-actions{display:flex;flex-wrap:wrap;gap:10px}
+.saved-trip-share{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;border-top:1px solid #eef1f4}
+.saved-trip-share button{background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.saved-trip-remove{color:#a10d25!important}
+.saved-trips-empty{padding:30px;border:1px dashed #c9d3dd;border-radius:16px;text-align:center}
+.saved-trips-note{margin-top:28px}
+/* v19 Reisekalender: Termine anklickbar */
+a.day-pill-link{text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+a.day-pill-link:hover,a.day-pill-link:focus-visible{transform:translateY(-1px);box-shadow:0 3px 10px rgb(15 76 129 / .25)}
+.bus-click-hint{margin-bottom:8px}
+/* v19 Hauptknöpfe: ruhigeres Orange mit weißer Schrift (Variante A, 28.11.2026) */
+.btn-primary,a.btn-primary,button.btn-primary{background:#b9532b;border-color:#b9532b;color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible,a.btn-primary:hover,button.btn-primary:hover{background:#a04522;border-color:#a04522;color:#fff}
+/* v19 einheitliche Knöpfe: auch gelbe Knöpfe im neuen Orange (29.11.2026) */
+.btn-yellow,a.btn-yellow,button.btn-yellow{background:#b9532b;border-color:#b9532b;color:#fff}
+.btn-yellow:hover,.btn-yellow:focus-visible{background:#a04522;border-color:#a04522;color:#fff}
+/* v19 Angebots- und Apartmentkarten: hellblauer Rahmen und leichter Schatten (29.11.2026) */
+.live-offer-card,.stay-card,.deal-card,.explore-card,.travel-card,.saved-trip{border:2px solid #c6dbee;box-shadow:0 6px 18px rgba(15,76,129,.12)}
+/* Kopfbereich: „Gemerkt“-Text auf Handy/Tablet ausblenden, nur Herz + Zahl */
+@media(max-width:1259px){.header-saved>span:not(.header-saved-count){display:none}.header-saved{padding:10px}}
+/* v19 Angebots-Wechsler auf dem Handy: wischen + automatisch, keine Knöpfe */
+@media(max-width:760px){
+ .offer-carousel-controls,.offer-carousel-controls:not([hidden]){display:none!important}
+ .offer-carousel-viewport{scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;cursor:auto}
+ .offer-carousel-viewport::-webkit-scrollbar{display:none}
+ .offer-carousel-viewport.is-auto-moving{scroll-snap-type:none}
+ .offer-carousel-track>.live-offer-card{scroll-snap-align:start}
+}
+/* v19 Teilen & PDF */
+.share-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.share-btn{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 14px;border:1.5px solid #c6dbee;border-radius:8px;background:#fff;color:var(--navy,#0f4c81);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.share-btn:hover,.share-btn:focus-visible{background:#eef4fa;border-color:#0f4c81}
+.share-actions--offer{margin-top:12px}.share-actions--offer .share-btn{min-height:40px;padding:7px 12px;font-size:15px}
+.share-bar{background:#f3eee6;border-top:1px solid #e3dccf}
+.share-bar-inner{display:flex;align-items:center;justify-content:center;gap:12px 18px;flex-wrap:wrap;padding:18px 0}
+.share-bar-links{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.share-pill{display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border:1.5px solid #c6dbee;border-radius:999px;background:#fff;color:var(--navy,#0f4c81);font:inherit;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer}
+.share-pill:hover,.share-pill:focus-visible{background:#eef4fa;border-color:#0f4c81}
+.share-pill[hidden]{display:none}
+.price-pdf-link{margin:10px 0 0}.price-pdf-link .share-btn{flex:0 0 auto}
+.share-bar--footer{background:transparent;border-top:1px solid rgb(0 0 0 / .08);border-bottom:1px solid rgb(0 0 0 / .08);margin-top:8px}
+.share-bar--footer .share-bar-inner{padding:16px 0}
+.share-bar--footer strong{color:var(--footer-heading,inherit)}
+
+/* v19: Teilen im Footer – alle Knöpfe gleich groß */
+.site-footer .share-pill{font-size:15px!important;min-height:40px;line-height:1.2}
+
+/* v19 (29.11.): Preisleiste kompakt – Merken/Teilen/PDF als kleine Zeile unter Preis und Button */
+.calculator-layout>.quote-action{display:grid;grid-template-columns:auto auto auto 1fr auto;align-items:center;gap:6px 8px}
+.quote-action .quote-action-total{grid-column:1/5;grid-row:1}
+.quote-action>.btn-primary{grid-column:5;grid-row:1}
+.quote-action .trip-save--quote,.quote-action .share-actions--quote .share-btn{min-height:34px;padding:5px 10px;border:0;border-radius:999px;background:#eef3f8;font-size:14px;font-weight:700;width:auto;margin:0}
+.quote-action .trip-save--quote{grid-column:1;grid-row:2}
+.quote-action .share-actions--quote{grid-column:2/6;grid-row:2;margin:0;gap:6px;flex-wrap:nowrap}
+.quote-action .share-actions--quote .share-btn{flex:0 0 auto}
+.quote-action .trip-save--quote svg,.quote-action .share-btn svg{width:16px;height:16px}
+.quote-action .trip-save--quote.is-saved{background:#fdecef}
+@media (max-width:650px){.calculator-layout>.quote-action{grid-template-columns:auto 1fr}.quote-action .quote-action-total{grid-column:1}.quote-action>.btn-primary{grid-column:2;justify-self:end}.quote-action .share-actions--quote{grid-column:2}.quote-action .trip-save--quote,.quote-action .share-actions--quote .share-btn{font-size:13px;padding:4px 9px;min-height:32px}}
+/* v19 (29.11.): Anfrage – Reisepreis als schlichte Zeile statt zweiter Preisaufstellung */
+.review-price{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:18px;padding:16px 20px;border-radius:12px;background:#eef4fa}
+.review-price span{display:block;font-weight:800;color:var(--navy,#0f4c81)}.review-price small{display:block;color:#52616b}
+.review-price strong{font-size:clamp(1.3rem,4vw,1.7rem);color:var(--navy,#0f4c81);white-space:nowrap}
+.review-price-note{margin:8px 4px 0;font-size:14px;color:#52616b}
+/* v19 (29.11.): Menü – „Gemerkte Reisen“ nur noch oben im Kopf, saubere Pfeile statt „v“ */
+.nav-saved{display:none!important}
+.nav-sub-toggle{font-size:0!important;color:var(--navy,#0f4c81)}
+.nav-sub-toggle::before{content:"";display:block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.nav-sub-toggle[aria-expanded="true"]::before{transform:translateY(2px) rotate(-135deg)}
+@media(min-width:1260px){.nav-sub-toggle{width:20px;margin-left:-2px}.nav-group:hover .nav-sub-toggle::before{border-color:#b9532b}}
+/* v19 (29.11.): Kennzeichnungen auf Karten sehen nicht mehr wie Knöpfe aus */
+.offer-badge{background:none!important;padding:0 0 0 10px!important;border-radius:0!important;border-left:3px solid #e97451;color:#9a4220!important;font-size:.8rem!important;font-weight:800;text-transform:uppercase;letter-spacing:.06em;line-height:1.3}
+.offer-badge svg{display:none}
+/* v19 (29.11.): Handy – weniger Rahmen ineinander */
+@media(max-width:650px){
+ .live-offer-card,.stay-card,.deal-card,.explore-card,.travel-card,.saved-trip{border-width:1px;box-shadow:0 3px 12px rgba(15,76,129,.10)}
+ .inquiry-contact-wrap,.quote-form,.content-panel{border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important;background:transparent!important}
+ .quote-form fieldset,.inquiry-form fieldset{border:0;border-top:1px solid #e3e8ee;border-radius:0;padding:18px 0 4px;margin-left:0;margin-right:0}
+ .quote-form fieldset legend,.inquiry-form fieldset legend{padding:0 8px 0 0}
+ .inquiry-extras{border-width:1px}
+}
+.departure-hint{grid-column:1/-1;margin:0;padding:10px 14px;border-radius:8px;background:#fdecea;color:#8d2620;font-weight:700}
+.meal-price-hint a{font-weight:700}
+/* v19 (29.11.): Footer – etwas dunklerer Sandton, Symbole, Öffnungszeiten, Teilen mit Symbolen */
+.site-footer{--footer-bg:#ece5d9!important;border-top:4px solid #d9cdb8}
+.site-footer .share-pill{gap:8px;padding:8px 14px}
+.site-footer .share-pill svg{flex:0 0 auto}
+.share-ico--wa{color:#1f9d55}.share-ico--fb{color:#1877f2}
+.footer-column--beratung .footer-links a{display:flex;align-items:center;gap:10px}
+.footer-column--beratung .footer-links a svg{flex:0 0 auto;color:#b9532b}
+.footer-hours{display:flex;align-items:flex-start;gap:10px;margin:14px 0 0;line-height:1.45}
+.footer-hours svg{flex:0 0 auto;margin-top:2px;color:#b9532b}.footer-hours strong{color:var(--footer-heading,#0f4c81)}
+@media(max-width:760px){.site-footer .footer-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 0;border:0;border-bottom:1px solid rgb(0 0 0 / .1);background:none;font:inherit;font-weight:800;color:var(--footer-heading,#0f4c81);cursor:pointer}.site-footer .share-bar-links{gap:8px}.site-footer .share-pill span{font-size:14px}}
+/* v19 (29.11.): Textlinks mit Pfeil überall linksbündig und einheitlich */
+.action-group{grid-auto-rows:auto}
+.action-group .cms-inline-link,.cms-layout-element .cms-inline-link{justify-self:start;align-self:center;justify-content:flex-start;text-align:left;min-height:40px;padding:4px 0;margin-left:0!important;font-weight:700;color:#0f4c81;text-decoration:none;border-bottom:0}
+.action-group .cms-inline-link span,.cms-layout-element .cms-inline-link span{text-decoration:underline;text-decoration-color:rgb(15 76 129 / .35);text-underline-offset:5px;text-decoration-thickness:1.5px}
+.cms-inline-link.cms-link-icon:hover span{text-decoration-color:#b9532b}
+.cms-inline-link.cms-link-icon svg{color:#b9532b;transition:transform .15s}
+.cms-inline-link.cms-link-icon:hover svg{transform:translateX(3px)}
+/* v19 (29.11.): Foto Schlummersitz */
+.seat-photo{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:600/382;object-fit:cover;border-radius:14px;box-shadow:0 8px 22px rgba(15,76,129,.16)}
+.seat-intro{display:grid;grid-template-columns:minmax(160px,300px) 1fr;gap:18px;align-items:center;margin-bottom:12px}
+.seat-intro p{margin:0 0 6px}
+@media(max-width:560px){.seat-intro{grid-template-columns:1fr}.seat-photo{max-width:100%}}
+.site-footer .share-pill{display:inline-flex!important;align-items:center!important;gap:8px!important;min-height:40px!important;padding:8px 14px!important;font-size:15px!important;line-height:1.2!important}
+.site-footer .share-pill span{font-size:15px!important;line-height:1.2}
+@media(max-width:760px){.site-footer .share-pill{padding:7px 12px!important}.site-footer .share-pill,.site-footer .share-pill span{font-size:14px!important}}
+/* v19 (29.11.): Busreise – Zustiegsorte als Liste, Schlummersitz-Foto */
+.boarding-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 18px;margin:12px 0 14px;padding:0;list-style:none}
+.boarding-list li{position:relative;padding-left:20px;font-weight:600;color:#0f4c81}
+.boarding-list li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:#b9532b}
+.seat-photo--story{max-width:420px;margin-top:14px}
+/* v19 (29.11.): Editor-Sprungmarke darf keine Rasterspalte belegen (Bild stand dadurch unter statt neben dem Text) */
+.cms-section-anchor{position:absolute!important;width:0!important;height:0!important;overflow:hidden;pointer-events:none}
+/* v19 (29.11.): Unterkünfte – „Auch abseits des Strandes“ als Bildkarten */
+#cms-goettenmar-facilities-v33 .faq-layout{display:block}
+#cms-goettenmar-facilities-v33 .faq-layout>div:first-child{max-width:720px;margin-bottom:22px}
+#cms-goettenmar-facilities-v33 .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+#cms-goettenmar-facilities-v33 .faq-photo-entry{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(15,76,129,.10)}
+#cms-goettenmar-facilities-v33 .facility-photo{margin:0!important}
+#cms-goettenmar-facilities-v33 .facility-photo img{border-radius:0!important;aspect-ratio:16/10;object-fit:cover}
+#cms-goettenmar-facilities-v33 .facility-photo figcaption{display:none}
+#cms-goettenmar-facilities-v33 .faq-photo-entry details{border:0;margin:0;padding:6px 20px 10px}
+#cms-goettenmar-facilities-v33 .faq>details{background:#fff;border-radius:14px;padding:6px 20px;margin:0;box-shadow:0 4px 14px rgba(15,76,129,.07)}
+#cms-goettenmar-facilities-v33 summary{font-size:1.08rem}
+@media(max-width:760px){#cms-goettenmar-facilities-v33 .faq{grid-template-columns:1fr;gap:16px}}
+/* v19 (29.11.): Wetteranzeige Playa de Aro (ohne Cookies) */
+.weather-widget{display:grid;grid-template-columns:minmax(200px,260px) 1fr;gap:16px;align-items:stretch;margin:20px 0 8px}
+.weather-now{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:16px;background:linear-gradient(135deg,#0f4c81,#2a7ab8);color:#fff}
+.weather-now-icon svg{width:44px;height:44px;color:#ffd65b}
+.weather-now small{display:block;opacity:.85;font-size:13px}.weather-now strong{display:block;font-size:2rem;line-height:1.1}.weather-now span{font-size:14px}
+.weather-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.weather-days li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px 8px;border-radius:14px;background:#fff;box-shadow:0 4px 14px rgba(15,76,129,.08);text-align:center}
+.weather-day-name{font-size:13px;font-weight:800;color:#52616b}.weather-day-icon svg{color:#e08a2c}.weather-day-temp strong{color:#0f4c81;font-size:1.15rem}.weather-day-temp small{color:#6b7a84}
+.weather-source{grid-column:1/-1;margin:0;font-size:12px;color:#6b7a84}
+@media(max-width:620px){.weather-widget{grid-template-columns:1fr}}
+/* v19 (29.11.): Playa de Aro – Urlaubsmomente großzügiger: großes Foto, ruhige Textkarte */
+.cms-slideshow--stories figure[data-slide]:not([hidden]){display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0;align-items:stretch;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 14px 34px rgba(15,76,129,.14)}
+.cms-slideshow--stories .cms-slide-photo{height:100%;min-height:360px;background:#e9eef2}
+.cms-slideshow--stories .cms-slide-photo img{width:100%;height:100%;object-fit:cover!important;border-radius:0!important;display:block}
+.cms-slideshow--stories figure.cms-slide-portrait .cms-slide-photo img{object-fit:contain!important;background:#0f2f4d}
+.cms-slideshow--stories figcaption{display:flex;flex-direction:column;justify-content:center;padding:28px 32px!important;margin:0!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+.cms-slideshow--stories .cms-slide-label{order:3;margin:14px 0 0;font-size:13px;color:#6b7a84}
+.cms-slideshow--stories .cms-slide-story h3{font-size:1.45rem;margin:0 0 10px}
+@media(max-width:820px){.cms-slideshow--stories figure[data-slide]:not([hidden]){grid-template-columns:1fr}.cms-slideshow--stories .cms-slide-photo{min-height:0;aspect-ratio:16/10}.cms-slideshow--stories figcaption{padding:20px!important}}
+/* v19 (29.11.): Playa de Aro – untere Abschnitte (Ausflüge ohne Auto / Ihre Reise) als zwei Karten */
+.playa-guide-cta .two-col{gap:22px;align-items:stretch}
+.playa-guide-cta .two-col>div{display:flex;flex-direction:column;padding:30px 32px;border-radius:18px;background:#fff;box-shadow:0 8px 24px rgba(15,76,129,.10)}
+.playa-guide-cta .two-col>div h2{font-size:1.5rem;margin-top:0}
+.playa-guide-cta .two-col>div .action-group{margin-top:auto;padding-top:14px}
+.playa-guide-cta .two-col>div:last-child{background:linear-gradient(135deg,#0f4c81,#2369a6);color:#fff}
+.playa-guide-cta .two-col>div:last-child h2,.playa-guide-cta .two-col>div:last-child p{color:#fff}
+.playa-guide-cta .two-col>div:first-child .action-group .btn-outline{min-height:44px}
+/* v19 (29.11.): Fragen & Urlaubsberater – ruhigere Einleitung, Fragen als Karten */
+#cms-faq-intro,#cms-urlaubsberater-start{background:linear-gradient(180deg,#f3efe8 0%,#faf8f4 100%)!important}
+#cms-faq-intro h1,#cms-faq-intro h2,#cms-urlaubsberater-start h1,#cms-urlaubsberater-start h2{font-size:clamp(2rem,4.2vw,3.1rem);line-height:1.1;max-width:20ch}
+#cms-faq-intro .cms-richtext,#cms-urlaubsberater-start .cms-richtext{max-width:62ch;font-size:1.08rem}
+#cms-faq-questions,#cms-urlaubsberater-auswahl{background:#faf8f4!important}
+#cms-faq-questions .faq-layout>div:first-child,#cms-urlaubsberater-auswahl .faq-layout>div:first-child{position:sticky;top:110px;align-self:start}
+#cms-faq-questions .faq details,#cms-urlaubsberater-auswahl .faq details,#cms-reiseinfos-fragen .faq details{margin:0 0 12px;padding:2px 22px;border:0!important;border-radius:14px;background:#fff;box-shadow:0 4px 16px rgba(15,76,129,.08)}
+#cms-faq-questions .faq summary,#cms-urlaubsberater-auswahl .faq summary,#cms-reiseinfos-fragen .faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;list-style:none;cursor:pointer;font-weight:800;color:#0f4c81}
+#cms-faq-questions .faq summary::-webkit-details-marker,#cms-urlaubsberater-auswahl .faq summary::-webkit-details-marker,#cms-reiseinfos-fragen .faq summary::-webkit-details-marker{display:none}
+#cms-faq-questions .faq summary::before,#cms-urlaubsberater-auswahl .faq summary::before,#cms-reiseinfos-fragen .faq summary::before{display:none!important}
+#cms-faq-questions .faq summary::after,#cms-urlaubsberater-auswahl .faq summary::after,#cms-reiseinfos-fragen .faq summary::after{content:"+";flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#eef3f8;color:#b9532b;font-size:20px;font-weight:700;transition:transform .2s}
+#cms-faq-questions .faq details[open] summary::after,#cms-urlaubsberater-auswahl .faq details[open] summary::after,#cms-reiseinfos-fragen .faq details[open] summary::after{transform:rotate(45deg)}
+#cms-faq-questions .faq details .cms-richtext,#cms-urlaubsberater-auswahl .faq details .cms-richtext,#cms-reiseinfos-fragen .faq details .cms-richtext{padding:0 0 16px}
+#cms-urlaubsberater-auswahl .faq details .cms-richtext p:last-child a{font-weight:700}
+@media(max-width:900px){#cms-faq-questions .faq-layout>div:first-child,#cms-urlaubsberater-auswahl .faq-layout>div:first-child{position:static}}
+.cms-story-chevron{font-size:0!important;display:inline-block;width:12px;height:12px}
+.cms-story-chevron::before{content:"";display:block;width:7px;height:7px;margin:1px auto 0;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s}
+details[open]>summary .cms-story-chevron::before{transform:translateY(3px) rotate(-135deg)}
+/* v19 (29.11.): Footer auch am Computer als Akkordeon; Teilen-Knöpfe einheitlich */
+.site-footer .footer-grid .footer-toggle{min-height:56px;padding:14px 0;cursor:pointer;border-bottom:1px solid rgb(0 0 0 / .1)!important}
+.site-footer .footer-toggle>span{display:grid!important;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:#b9532b;font-size:22px;line-height:1;font-weight:600;transition:transform .2s}
+.site-footer .footer-toggle[aria-expanded=true]>span{transform:rotate(45deg)}
+.site-footer .footer-links[hidden]{display:none!important}
+.site-footer .footer-links{padding-top:10px}
+.site-footer .share-bar-links{display:flex!important;flex-wrap:wrap;align-items:center;gap:10px}
+.site-footer .share-pill{box-sizing:border-box;height:44px!important;min-height:44px!important;margin:0!important;vertical-align:middle;font-family:inherit!important;font-weight:700!important;line-height:1!important;background:#fff!important;border:1.5px solid #c6dbee!important}
+.site-footer .share-pill span{line-height:1!important;font-size:15px!important}
+.site-footer .share-bar-inner{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+/* v19 (05.12.): Haus-/Appartementgarantie (Katalog S. 74) */
+.guarantee-fields{margin-top:16px}
+.guarantee-option{display:grid!important;grid-template-columns:22px 1fr;gap:10px;align-items:start;padding:12px 14px;margin:8px 0;border:1.5px solid #d6e2ee;border-radius:12px;background:#fff;cursor:pointer;font-weight:400!important}
+.guarantee-option input{margin-top:4px;width:18px;height:18px;accent-color:#b9532b}
+.guarantee-option strong{display:block;color:#0f4c81}.guarantee-option small{display:block;color:#52616b;font-size:14px;line-height:1.45}
+.guarantee-option:has(input:checked){border-color:#b9532b;background:#fff8f3}
+.guarantee-option:has(input:disabled){opacity:.6;cursor:not-allowed}
+.guarantee-number{display:flex;flex-direction:column;gap:6px;max-width:320px;margin:6px 0 4px 36px;font-weight:700}
+.guarantee-number[hidden]{display:none!important}
+.guarantee-house-note{margin-top:6px}
+.lodging-guarantee-note{margin:10px 0 0;font-size:14px;color:#52616b}
+/* Aparthotel: Preise, Angebote, Bustermine (05.12.) */
+.aparthotel-from{font-size:28px;font-weight:700;line-height:1.2;margin:6px 0 16px}
+.aparthotel-from small{display:block;font-size:14px;font-weight:400;color:var(--muted,#666);margin-top:4px}
+.stay-booking .aparthotel-from+.btn{margin-bottom:10px}
+.stay-booking .btn{display:block;text-align:center}
+.aparthotel-price-table{min-width:720px}
+.aparthotel-price-table th small,.aparthotel-price-table td small{display:block;font-size:12px;font-weight:400;color:var(--muted,#666);white-space:nowrap}
+.aparthotel-price-table td strong{font-size:16px}
+.aparthotel-price-table tbody th{white-space:nowrap}
+.aparthotel-bus-table{min-width:520px}
+.aparthotel-deals{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.aparthotel-deals .deal-number{font-size:34px}
+/* Umschalter Apartment | Aparthotel und Aparthotel-Rechner (05.12.) */
+.stay-mode-switch{margin-top:26px;margin-bottom:-4px}
+.stay-mode-title{margin:0 0 12px;font-size:21px;color:#0f4c81}
+.stay-mode-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.stay-mode-card{position:relative;display:flex;align-items:flex-start;gap:14px;padding:18px 20px;border:2px solid #cfd8e3;border-radius:12px;background:#fff;color:inherit;text-decoration:none;box-shadow:0 4px 14px rgb(15 76 129 / 8%);transition:border-color .15s,box-shadow .15s}
+.stay-mode-card:hover,.stay-mode-card:focus-visible{border-color:#0f4c81;box-shadow:0 6px 18px rgb(15 76 129 / 16%)}
+.stay-mode-card[aria-current]{border-color:#0f4c81;background:#eef4fa;box-shadow:0 0 0 1px #0f4c81}
+.stay-mode-radio{flex:0 0 22px;width:22px;height:22px;margin-top:3px;border:2px solid #7f97ad;border-radius:50%;background:#fff}
+.stay-mode-card[aria-current] .stay-mode-radio{border-color:#0f4c81;box-shadow:inset 0 0 0 5px #fff;background:#0f4c81}
+.stay-mode-text{display:grid;gap:4px;min-width:0}
+.stay-mode-text strong{font-size:19px;line-height:1.3;color:#0f4c81}
+.stay-mode-text small{font-size:15px;line-height:1.5;color:#355467}
+.stay-mode-badge{position:absolute;top:-11px;right:14px;padding:2px 10px;border-radius:999px;background:#0f4c81;color:#fff;font-size:12px;font-weight:700;letter-spacing:.03em}
+@media(max-width:600px){.stay-mode-cards{grid-template-columns:minmax(0,1fr);gap:16px}.stay-mode-card{padding:16px}.stay-mode-text strong{font-size:18px}.stay-mode-title{font-size:19px}}
+.hotel-calc-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.hotel-price-card{position:sticky;top:90px;background:#fff;border:1px solid #e3ddd2;border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(15,76,129,.08);transition:opacity .15s}
+.hotel-price-card.is-loading{opacity:.55}
+.hotel-result-head{display:flex;gap:8px;flex-wrap:wrap}
+.hotel-offer-tag{background:#e8f5e9;color:#1b5e20}
+.hotel-total{margin:14px 0;display:flex;flex-direction:column}
+.hotel-total span{font-size:14px;color:var(--muted,#666)}
+.hotel-total strong{font-size:34px;line-height:1.15;color:#0f4c81}
+.hotel-total small{font-size:14px;color:var(--muted,#666)}
+.hotel-dates{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:0 0 14px;font-size:15px}
+.hotel-dates div:last-child{grid-column:1/-1}
+.hotel-dates dt{font-size:12px;color:var(--muted,#666)}.hotel-dates dd{margin:0;font-weight:600}
+.hotel-breakdown{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:10px}
+.hotel-breakdown th,.hotel-breakdown td{padding:8px 0;border-bottom:1px solid #eee;text-align:left;vertical-align:top}
+.hotel-breakdown td{text-align:right;white-space:nowrap}
+.hotel-breakdown th small{display:block;font-weight:400;font-size:12px;color:var(--muted,#666)}
+.hotel-breakdown tfoot th,.hotel-breakdown tfoot td{font-weight:700;border-bottom:0;font-size:16px}
+.hotel-alt{font-size:14px;background:#f5f8fb;border-radius:10px;padding:10px 12px}
+.hotel-how{font-size:14px;margin:10px 0}.hotel-how summary{cursor:pointer;font-weight:600}
+.hotel-next{display:block;text-align:center;margin:12px 0}
+.hotel-meals{border:0;padding:0;margin:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hotel-meals legend{font-weight:600;margin-bottom:8px}
+.hotel-meal{display:flex;gap:10px;align-items:flex-start;border:1px solid #cfd8e3;border-radius:12px;padding:12px;cursor:pointer;background:#fff}
+.hotel-meal:has(input:checked){border-color:#0f4c81;box-shadow:0 0 0 2px rgba(15,76,129,.15)}
+.hotel-meal small{display:block;font-size:13px;color:var(--muted,#666);font-weight:400}
+.hotel-inquiry{margin-top:36px}
+.hotel-back{margin-top:24px}
+@media (max-width:860px){.hotel-calc-grid{grid-template-columns:1fr}.hotel-price-card{position:static}.hotel-meals{grid-template-columns:1fr}}
+.hotel-meal input[type=radio]{width:20px;height:20px;min-height:0;flex:0 0 20px;margin:2px 0 0;padding:0}
+/* Beratungskasten im Footer: Telefonnummer hell auf blauem Grund (06.12.) */
+.footer-advice .advice-actions .cms-inline-link{color:var(--advice-ink,#fff)}
+.footer-advice .advice-actions .cms-inline-link svg{color:#f4be8d}
+/* Rechner: Preisleiste unten nur unter der linken Spalte, damit sie den rechten Kasten nicht überdeckt (06.12.) */
+@media (min-width:1000px) and (min-height:600px){.calculator-layout>.quote-action{grid-column:1}}
+/* Rechner „Ihre Unterkunft“: Foto füllt den Bildrahmen ganz aus, ohne Verzerrung (06.12.) */
+.lodging-picker .chosen-lodging>.room-carousel .room-carousel-media>img{object-fit:cover;object-position:center}
+.lodging-picker .chosen-lodging>.room-carousel .room-carousel-media{width:100%;aspect-ratio:4/3;max-height:none}
+@media(min-width:700px){.lodging-picker .chosen-lodging>.room-carousel .room-carousel-media{aspect-ratio:auto;height:26rem}}
+/* Aparthotel-Hinweis auf Preise, Bustermine, Apartment-Seiten (06.12.) */
+.aparthotel-teaser{margin-block:24px}.aparthotel-teaser>strong{font-size:20px}
+@media(min-width:700px){.aparthotel-teaser .action-group{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.aparthotel-teaser .action-group>a{width:auto;flex:0 0 auto}}
+.stay-mode-go{margin-left:auto;align-self:center;font-size:30px;line-height:1;color:#ad4321;font-weight:700}
+.cms-page[data-cms-page="home"]>.stay-mode-switch{margin-top:28px;margin-bottom:8px}
+/* Handy-Menü: „Reise planen & Preis berechnen“ als auffälliger Knopf ganz oben (06.12.) */
+@media(max-width:1259px){.main-nav.is-open .nav-calc{order:-1;margin:4px 0 10px;padding:14px 18px;border-radius:9px;background:#ad4321;color:#fff!important;font-weight:800;text-align:center}}
+/* Aparthotel-Preistabelle: Kopfzeile und erste Spalte bleiben beim Scrollen stehen (06.12.) */
+.aparthotel-price-scroll{max-height:min(75vh,720px);overflow:auto}
+.aparthotel-price-scroll .aparthotel-price-table{border-collapse:separate;border-spacing:0}
+.aparthotel-price-scroll thead th{position:sticky;top:0;z-index:3;background:#f1e9dc;box-shadow:inset 0 -1px 0 #cedde7}
+.aparthotel-price-scroll tbody th{position:sticky;left:0;z-index:2;background:#fff;box-shadow:inset -1px 0 0 #cedde7}
+.aparthotel-price-scroll thead th:first-child{left:0;z-index:4;box-shadow:inset -1px -1px 0 #cedde7}
+.aparthotel-price-scroll tbody tr:nth-child(even)>th{background:#fbf7ef}
+.aparthotel-price-scroll .bus-table thead th small{display:block;font-weight:400}
+
+/* 06.12.: Extras zur Busreise – größere Bilder mit runden Ecken; Kinderermäßigung auf dem Handy */
+.price-extras-grid>article{grid-template-columns:clamp(7.5rem,30vw,11rem) minmax(0,1fr);gap:1.1rem}
+.price-extra-image{aspect-ratio:4/3;overflow:hidden;border-radius:14px}
+.price-extra-image img{object-fit:cover;object-position:center 30%;border-radius:14px}
+#kinder>h2{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:760px){#kinder>h2{font-size:clamp(1.35rem,6.1vw,2.2rem)}}
+.discount-tables .table-scroll .data-table{border-collapse:separate;border-spacing:0}
+.discount-tables .data-table caption{text-align:left;max-width:calc(100vw - 64px)}
+.discount-tables .data-table thead th:first-child,.discount-tables .data-table tbody th{position:sticky;left:0;z-index:2;background:#fff;box-shadow:inset -1px 0 0 #cedde7}
+.discount-tables .data-table thead th:first-child{background:#f1e9dc;z-index:3}
+@media(max-width:760px){.discount-tables .data-table th,.discount-tables .data-table td{padding-left:12px;padding-right:12px}}
+
+/* 06.12.: Preistabellen besser lesbar (Apartments, Aparthotel, Verpflegung, Kinder) */
+.ext-wide-price-table td,.aparthotel-price-table td,.discount-tables .data-table td,#verpflegung+.table-scroll .data-table td{font-variant-numeric:tabular-nums}
+.ext-wide-price-scroll .ext-wide-price-table tbody td{font-size:1rem;font-weight:700;color:#0d3d63;white-space:nowrap}
+.ext-wide-price-scroll .ext-wide-price-table tbody td:nth-of-type(2n){font-weight:600;color:#4a6274;border-right:2px solid #c9d6e0}
+.ext-wide-price-scroll .ext-wide-price-table thead tr:last-child th:nth-child(2n){border-right:2px solid rgba(255,255,255,.45)}
+.ext-wide-price-scroll .ext-wide-price-table thead tr:first-child th[colspan]{border-right:2px solid rgba(255,255,255,.45)}
+.ext-wide-price-scroll .ext-wide-price-table thead th small{display:block;margin-top:2px;opacity:.9}
+.ext-wide-price-scroll .ext-wide-price-table tbody th .ext-room-link{font-weight:800;font-size:1rem}
+.ext-wide-price-scroll .ext-wide-price-table tbody th small{display:block;color:#4a6274;font-weight:600}
+.ext-wide-price-table tbody tr:hover>td,.ext-wide-price-table tbody tr:hover>th,.aparthotel-price-table tbody tr:hover>*,.discount-tables .data-table tbody tr:hover>*{background:#e6f1f8!important}
+.aparthotel-price-scroll tbody td strong{font-size:1.05rem;color:#0d3d63}
+.discount-tables .data-table td{font-weight:600;color:#0d3d63}
+#verpflegung+.table-scroll .data-table td{color:#0d3d63}
+@media(max-width:760px){
+.ext-wide-price-scroll .ext-wide-price-table th[rowspan],.ext-wide-price-scroll .ext-wide-price-table tbody th{min-width:5.4rem;max-width:6.2rem;padding-left:8px;padding-right:6px}
+.ext-wide-price-scroll .ext-wide-price-table td,.ext-wide-price-scroll .ext-wide-price-table thead tr:last-child th{min-width:4.6rem;padding:10px 7px}
+.ext-wide-price-scroll .ext-wide-price-table tbody td{font-size:.95rem}
+.ext-wide-price-scroll .ext-wide-price-table thead th{font-size:.78rem}
+#verpflegung+.table-scroll .data-table td{white-space:normal;min-width:6.5rem}
+}
+#verpflegung+.table-scroll .data-table{border-collapse:separate;border-spacing:0}
+#verpflegung+.table-scroll .data-table tbody th,#verpflegung+.table-scroll .data-table thead th:first-child{position:sticky;left:0;z-index:2;background:#fff;box-shadow:inset -1px 0 0 #cedde7}
+#verpflegung+.table-scroll .data-table thead th:first-child{background:#f1e9dc}
+#verpflegung+.table-scroll .data-table tbody tr:nth-child(even)>th,.discount-tables .data-table tbody tr:nth-child(even)>th{background:#fbf7ef}
+
+/* 06.12.: alle Tabellen einheitlich lesbar (Angebote, Winter, Bistro, Reisebedingungen, Belegung) */
+.data-table td{font-variant-numeric:tabular-nums;color:#1d3a52}
+.data-table tbody th{color:#0d3d63}
+.data-table tbody tr:hover>*{background:#e6f1f8!important}
+.table-scroll>.data-table:not(.bus-table):not(.aparthotel-price-table){border-collapse:separate;border-spacing:0}
+.table-scroll>.data-table:not(.bus-table):not(.aparthotel-price-table) tbody th,.table-scroll>.data-table:not(.bus-table):not(.aparthotel-price-table) thead th:first-child{position:sticky;left:0;z-index:2;background:#fff;box-shadow:inset -1px 0 0 #cedde7}
+.table-scroll>.data-table:not(.bus-table):not(.aparthotel-price-table) thead th:first-child{background:#f1e9dc;z-index:3}
+.table-scroll>.data-table:not(.bus-table):not(.aparthotel-price-table) tbody tr:nth-child(even)>th{background:#fbf7ef}
+.table-scroll>.data-table:not(.bus-table) caption{text-align:left;max-width:calc(100vw - 64px)}
+@media(max-width:760px){
+.data-table th,.data-table td{padding:12px 10px}
+.data-table tbody th,.data-table thead th:first-child{min-width:7.2rem}
+}
+@media(max-width:760px){.discount-tables .data-table tbody th,.discount-tables .data-table thead th:first-child{min-width:0}.discount-tables .data-table th,.discount-tables .data-table td{padding:11px 9px}.aparthotel-price-scroll .aparthotel-price-table th,.aparthotel-price-scroll .aparthotel-price-table td{padding:11px 8px}}
+@media(max-width:760px){.discount-tables .data-table{min-width:0;width:100%}.data-table tbody th:has(br),.data-table td:first-child:has(br){white-space:nowrap}}
+
+/* 06.12.: Rechner ruhiger – keine Kästen in Kästen */
+.guarantee-option{border:0!important;border-top:1px solid #dbe4ec!important;border-radius:0!important;margin:0!important;padding:14px 2px!important;background:transparent!important;box-shadow:none!important}
+.guarantee-option:has(input:checked) strong{color:#b9532b}
+.hotel-meals{gap:0!important}
+.hotel-meal{border:0!important;border-top:1px solid #dbe4ec!important;border-radius:0!important;padding:14px 2px!important;background:transparent!important;box-shadow:none!important}
+.hotel-meal:last-child{border-bottom:1px solid #dbe4ec!important}
+.hotel-meal:has(input:checked) strong{color:#0f4c81}
+.result-panel .trip-date-summary,.trip-price-box .trip-date-summary{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+.result-panel .trip-date-summary{border-top:1px solid #dbe4ec!important;padding-top:16px!important}
+.price-details .table-scroll{border:0!important;border-radius:0!important;box-shadow:none!important}
+.journey-extras-change .seat-photo{box-shadow:none}
+
+/* 06.12.: Bildwechsler ohne Steuerelemente, Texte offen, wischbar */
+.cms-slideshow{touch-action:pan-y}
+.cms-slideshow .cms-slider-controls,.cms-slideshow .cms-slider-status,.cms-slideshow .cms-story-toggle{display:none!important}
+.cms-slideshow .cms-slide-story>summary{cursor:default;pointer-events:none;list-style:none}
+.cms-slideshow .cms-slide-story>summary::-webkit-details-marker{display:none}
+.cms-slideshow .cms-slide-story>summary::marker{content:""}
+
+/* 07.12.: Startseite – Aparthotel-Hinweis unter „Apartamentos GoettenMar“; Karten-Verweise einheitlich als Link mit Pfeil */
+.home-aparthotel-hint{margin-top:-24px;margin-bottom:40px}
+.cms-card-grid .travel-card .action-group .btn.cms-button{display:inline-flex;align-items:center;justify-content:flex-start;align-self:flex-start;text-align:left;gap:8px;width:auto;min-height:0;padding:4px 0!important;background:none!important;border:0!important;box-shadow:none!important;color:#0f4c81!important;font-size:18px;font-weight:700}
+.cms-card-grid .travel-card .action-group .btn.cms-button span{text-decoration:underline;text-underline-offset:3px}
+.cms-card-grid .travel-card .action-group .btn.cms-button::before{content:"";flex:0 0 20px;width:20px;height:20px;background:#b9532b;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E") center/contain no-repeat}
+.cms-card-grid .travel-card .action-group .btn.cms-button:hover span{text-decoration-thickness:2px}
+/* Hinweis Frühstück/HP zubuchbar (07.12.) */
+.meal-hint{display:flex;gap:.5rem;align-items:flex-start;margin:.75rem 0;font-size:.95rem;color:#2b4a5e}
+.meal-hint::before{content:"";flex:0 0 1.15rem;height:1.15rem;margin-top:.1rem;background:#b9532b;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/%3E%3Cpath d='M7 2v20'/%3E%3Cpath d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/%3E%3Cpath d='M7 2v20'/%3E%3Cpath d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7'/%3E%3C/svg%3E") center/contain no-repeat}
+.meal-hint--small{font-size:.88rem;margin:.25rem 0 .75rem}
+.meal-hint--planner{margin:0 0 1.25rem}
+
+/* Erlebnis- und Wanderreisen: Reiseverlauf, Termine, Fakten, Akkordeon */
+.erlebnis-verlauf{list-style:none;margin:0;padding:0}
+.erlebnis-verlauf li{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;padding:14px 0;border-bottom:1px solid var(--line,#ddd);line-height:1.65}
+.erlebnis-verlauf strong{color:var(--navy,#123c69)}
+.erlebnis-termin{padding:0 0 18px;margin-bottom:18px;border-bottom:1px solid var(--line,#ddd)}
+.erlebnis-termin .trip-date-summary{margin:8px 0 14px}
+.erlebnis-termin .btn{width:100%;white-space:nowrap}
+.trip-price-box .erlebnis-fakten>div{display:block}
+.trip-price-box .erlebnis-fakten dd{text-align:left;margin:2px 0 0}
+.erlebnis-akkordeon summary{line-height:1.4}
+.erlebnis-akkordeon summary .tag{display:inline-block;font-size:13px;padding:3px 10px;margin-left:8px;vertical-align:middle;white-space:nowrap}
+.erlebnis-akkordeon details p{line-height:1.75;hyphens:auto;-webkit-hyphens:auto}
+@media(max-width:650px){.erlebnis-verlauf li{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* Bildergalerien (Apartments, Aparthotel): weich überblenden statt hart umschalten */
+.room-carousel .room-carousel-media>img[data-room-slide]{position:absolute;inset:0;opacity:1;visibility:visible;transition:opacity .6s ease,visibility .6s}
+.room-carousel .room-carousel-media>img[data-room-slide][hidden]{display:block!important;opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:reduce){.room-carousel .room-carousel-media>img[data-room-slide]{transition:none}}

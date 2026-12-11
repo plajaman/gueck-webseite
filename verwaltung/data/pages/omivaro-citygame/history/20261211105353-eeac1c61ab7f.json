@@ -1,0 +1,78 @@
+{
+    "revision": 0,
+    "updated_at": null,
+    "doc": {
+        "schema": 1,
+        "id": "omivaro-citygame",
+        "title": "OMIVARO CityGame",
+        "seo": {
+            "title": "OMIVARO CityGame",
+            "description": "",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "omivaro-citygame",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "omivaro-citygame-titel",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "OMIVARO CityGame",
+                    "body": "<p>Kurze Einleitung zu dieser Seite.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "omivaro-citygame-text",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Neue Überschrift",
+                    "body": "<p>Hier steht Ihr Text.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "kind": "Entwurf vor Änderung",
+    "version": "20261211105353-eeac1c61ab7f"
+}

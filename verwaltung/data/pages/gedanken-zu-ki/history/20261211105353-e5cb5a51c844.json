@@ -1,0 +1,588 @@
+{
+    "revision": 1,
+    "updated_at": "2026-12-11T10:53:53+00:00",
+    "archived_at": 1796986433,
+    "doc": {
+        "schema": 1,
+        "id": "gedanken-zu-ki",
+        "title": "Gedanken zu KI",
+        "seo": {
+            "title": "Künstliche Intelligenz – zwischen Skepsis, Fortschritt und Verantwortung",
+            "description": "Gedanken von Jörg Gück zu künstlicher Intelligenz: Chancen, Risiken und wie wir unsere Kinder auf eine Welt mit KI vorbereiten.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "gedanken-zu-ki",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "gedanken-zu-ki-b37",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 96,
+                    "padding_bottom": 88,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "GEDANKEN",
+                    "heading": "Künstliche Intelligenz",
+                    "body": "<p>zwischen Skepsis, Fortschritt und Verantwortung</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b38",
+                "type": "contents_nav",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 48,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Inhalt",
+                    "body": "",
+                    "hyphenation": false,
+                    "levels": "2",
+                    "fold": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b39",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "01",
+                    "heading": "Mit der Zeit gehen – mehr denn je",
+                    "body": "<p>Wir leben in einer Zeit des technologischen Wandels, wie ihn die Menschheit in dieser Form bisher kaum erlebt hat. Während sich technische Entwicklungen früher oftmals über Jahre oder Jahrzehnte erstreckten, erleben wir heute eine enorme Beschleunigung.</p><p>Insbesondere durch künstliche Intelligenz verstärken sich technologische Entwicklungen gegenseitig. Neue Technologien helfen dabei, weitere Technologien zu entwickeln. Was vor einem Monat noch als neueste Errungenschaft galt, kann morgen bereits überholt sein.</p><p>Mit der Zeit zu gehen bedeutet heute deshalb mehr als nur, gelegentlich etwas Neues auszuprobieren. Es bedeutet, bereit zu sein, sich kontinuierlich weiterzuentwickeln, bestehendes Wissen zu hinterfragen und sich auf Veränderungen einzulassen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b40",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "02",
+                    "heading": "KI verstehen, statt sie grundsätzlich abzulehnen",
+                    "body": "<p>In Gesprächen begegnet man immer wieder Menschen, die künstlicher Intelligenz skeptisch gegenüberstehen. Manche haben Angst vor dem Verlust ihres Arbeitsplatzes, andere befürchten den Verlust menschlicher Fähigkeiten oder sorgen sich um Datenschutz, Manipulation und die zunehmende Abhängigkeit von Technologie.</p><p>Wieder andere möchten mit künstlicher Intelligenz grundsätzlich nichts zu tun haben.</p><p>Diese Haltung kann ich durchaus nachvollziehen. Jede tiefgreifende Veränderung bringt Unsicherheiten mit sich, und nicht jede technologische Entwicklung ist automatisch positiv.</p><p>Doch künstliche Intelligenz ist längst keine Zukunftsvision mehr. Sie ist bereits Bestandteil unseres täglichen Lebens – oftmals, ohne dass wir es bewusst wahrnehmen.</p><p>Bei der Navigation, bei der Internetsuche, bei Übersetzungen, bei der Erkennung von Betrugsversuchen, in der Medizin, in sozialen Netzwerken, in der Fotografie und in vielen Bereichen unseres Berufslebens kommen bereits KI-gestützte Systeme zum Einsatz.</p><p><span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Navigation</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Internetsuche</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Übersetzungen</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Betrugserkennung</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Medizin</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Soziale Netzwerke</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Fotografie</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Berufsleben</span></p><p>Wir können uns bewusst gegen die Nutzung bestimmter KI-Anwendungen entscheiden. Sich jedoch vollständig von einer Welt abzugrenzen, in der künstliche Intelligenz eine immer größere Rolle spielt, wird zunehmend schwieriger.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b41",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 56,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Die entscheidende Frage lautet für mich deshalb nicht mehr, ob wir mit künstlicher Intelligenz in Berührung kommen, sondern wie wir mit ihr umgehen.</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b42",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "03",
+                    "heading": "Die Risiken dürfen nicht ausgeblendet werden",
+                    "body": "<p>So sehr mich die Möglichkeiten künstlicher Intelligenz begeistern, so wichtig ist es mir, auch ihre Schattenseiten zu betrachten.</p><p>Künstliche Intelligenz kann falsche Informationen überzeugend darstellen. Sie kann Bilder, Stimmen und Videos erzeugen, die sich nur schwer von der Realität unterscheiden lassen. Sie kann zur Manipulation eingesetzt werden, bestehende Vorurteile verstärken und erhebliche Auswirkungen auf unsere Arbeitswelt haben.</p><p>Auch der Schutz persönlicher Daten, Urheberrechte und der Energie- und Ressourcenverbrauch sind Themen, die wir nicht ignorieren dürfen.</p><p>Ein unkritischer Umgang mit KI ist deshalb aus meiner Sicht ebenso problematisch wie ihre pauschale Ablehnung.</p><p>Wir müssen lernen, Ergebnisse zu hinterfragen, Informationen zu überprüfen, Grenzen zu erkennen und Verantwortung für unsere Entscheidungen zu übernehmen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b43",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 56,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Denn nur weil eine Maschine eine Antwort liefert, bedeutet das noch lange nicht, dass diese Antwort richtig ist.</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b44",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "04",
+                    "heading": "Unsere Kinder wachsen in einer anderen Welt auf",
+                    "body": "<p>Ein Thema, das mir besonders am Herzen liegt, ist der Umgang unserer Kinder mit künstlicher Intelligenz.</p><p>Die Welt, in der unsere Kinder aufwachsen, unterscheidet sich grundlegend von der Welt, in der wir selbst groß geworden sind.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b45",
+                "type": "timeline",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 0,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "items": [
+                        {
+                            "label": "Gestern",
+                            "heading": "Analoge Welt",
+                            "body": "",
+                            "icon": ""
+                        },
+                        {
+                            "label": "",
+                            "heading": "Computer",
+                            "body": "",
+                            "icon": ""
+                        },
+                        {
+                            "label": "",
+                            "heading": "Internet",
+                            "body": "",
+                            "icon": ""
+                        },
+                        {
+                            "label": "",
+                            "heading": "Smartphone",
+                            "body": "",
+                            "icon": ""
+                        },
+                        {
+                            "label": "Heute",
+                            "heading": "Künstliche Intelligenz",
+                            "body": "",
+                            "icon": ""
+                        }
+                    ],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b46",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 0,
+                    "padding_bottom": 48,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p>Meine Generation hat den Übergang von einer weitgehend analogen Welt zum Computer, zum Internet und schließlich zum Smartphone miterlebt. Unsere Kinder wachsen hingegen in einer Welt auf, in der künstliche Intelligenz zunehmend selbstverständlich wird.</p><p>Wir können ihnen nicht ausschließlich mit den Erfahrungen und Maßstäben unserer eigenen Kindheit begegnen. Wir müssen verstehen, welche Herausforderungen sie in ihrer Zukunft erwarten.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b47",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 56,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Was gewinnen wir, wenn wir unseren Kindern die Nutzung einer Technologie grundsätzlich untersagen, der sie später in ihrer Ausbildung, ihrem Beruf und ihrem täglichen Leben immer wieder begegnen werden?</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b48",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 48,
+                    "padding_bottom": 48,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p>Altersgerechte Grenzen und Schutzmaßnahmen sind selbstverständlich notwendig. Doch sie sollten durch Aufklärung, Begleitung und die Vermittlung von Wissen ergänzt werden.</p><p>Unsere Aufgabe als Eltern und als Gesellschaft besteht darin, Kinder auf ihre Zukunft vorzubereiten – nicht ausschließlich auf eine Welt, wie wir sie aus unserer Vergangenheit kennen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b49",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 16,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "05",
+                    "heading": "KI soll das Denken unterstützen, nicht ersetzen",
+                    "body": "<p>Kinder sollten lernen, künstliche Intelligenz als Werkzeug zu verstehen und nicht als unfehlbare Wissensquelle.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b50",
+                "type": "cards",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 0,
+                    "padding_bottom": 16,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "columns": "2",
+                    "items": [
+                        {
+                            "eyebrow": "ABSCHREIBEN",
+                            "heading": "Nur das Ergebnis",
+                            "body": "<p>Ein Kind, das sich eine Mathematikaufgabe von einer KI lösen lässt und lediglich das Ergebnis abschreibt, hat möglicherweise wenig gelernt.</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "",
+                            "url": "",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "VERSTEHEN",
+                            "heading": "Den Weg verstehen",
+                            "body": "<p>Ein Kind hingegen, das sich den Lösungsweg erklären lässt, Rückfragen stellt, unterschiedliche Beispiele betrachtet und anschließend selbstständig eine Aufgabe lösen kann, nutzt dieselbe Technologie auf eine völlig andere Weise.</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "",
+                            "url": "",
+                            "design": [],
+                            "button": []
+                        }
+                    ],
+                    "note": ""
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b51",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 0,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p><strong>Dieser Unterschied ist entscheidend.</strong></p><p>Wir sollten unseren Kindern nachhaltig vermitteln,</p><ul style=\"list-style-type:none;padding:0\"><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass künstliche Intelligenz Fehler machen kann,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass Informationen überprüft werden müssen,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass persönliche Daten geschützt werden sollten,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass Bilder, Videos und Stimmen manipuliert sein können,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass eigenständiges Denken und Kreativität unverzichtbar bleiben,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ dass KI kein Ersatz für zwischenmenschliche Beziehungen ist,</li><li style=\"padding:12px 16px;margin-bottom:10px;border-radius:12px;background-color:#ffffff;border:1px solid #dde1e5\">✓ und dass man auch bewusst auf den Einsatz von KI verzichten können muss.</li></ul><p>Es geht nicht darum, Kinder möglichst früh von Technologie abhängig zu machen. Es geht darum, ihnen die notwendigen Fähigkeiten zu vermitteln, um selbstbestimmt, kritisch und verantwortungsbewusst mit ihr umzugehen.</p>",
+                    "hyphenation": false,
+                    "buttons": [
+                        {
+                            "label": "Praktische Beispiele: Lernen mit KI",
+                            "url": "lernen-mit-ki",
+                            "style": "primary",
+                            "new_tab": false,
+                            "size": "normal",
+                            "bg": "",
+                            "gradient": [],
+                            "fg": "",
+                            "border_color": "",
+                            "hover_bg": "",
+                            "hover_gradient": [],
+                            "radius": -1,
+                            "nofollow": false,
+                            "motion": "none",
+                            "motion_seconds": 3,
+                            "shadow": "none",
+                            "icon": "",
+                            "presentation": "auto",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "icon_side": "left",
+                            "align": "left",
+                            "font_size": 0,
+                            "spacing": 0
+                        }
+                    ]
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b52",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "06",
+                    "heading": "Auch wir Erwachsenen müssen lernen",
+                    "body": "<p><strong>Wie sollen wir unseren Kindern einen verantwortungsvollen Umgang mit künstlicher Intelligenz vermitteln, wenn wir selbst nicht bereit sind, uns damit auseinanderzusetzen?</strong></p><p>Wir müssen keine Informatiker werden. Wir müssen auch nicht jede neue Anwendung ausprobieren oder jede technische Entwicklung gutheißen.</p><p>Aber wir sollten zumindest versuchen zu verstehen, welche Möglichkeiten diese Technologie bietet, wo ihre Grenzen liegen und welche Gefahren mit ihr verbunden sind.</p><p>Vielleicht können wir dabei sogar von unseren Kindern lernen. Während wir ihnen unsere Lebenserfahrung, unsere Werte und unser Urteilsvermögen vermitteln, können sie uns neue Perspektiven auf eine sich verändernde Welt eröffnen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b53",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "07",
+                    "heading": "Der Mensch muss im Mittelpunkt bleiben",
+                    "body": "<p>Für mich persönlich ist künstliche Intelligenz eine faszinierende Möglichkeit, eigene Ideen zu verwirklichen, Wissen zu erweitern und Lösungen zu entwickeln, die früher mit erheblich größerem Aufwand verbunden gewesen wären.</p><p>Doch bei aller Begeisterung für Technologie dürfen wir nicht vergessen, was uns als Menschen ausmacht.</p><p>Empathie, Verantwortung, persönliche Beziehungen, moralisches Urteilsvermögen und Lebenserfahrung lassen sich nicht einfach durch technische Systeme ersetzen.</p><p><span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Empathie</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Verantwortung</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Persönliche Beziehungen</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Moralisches Urteilsvermögen</span> <span style=\"display:inline-block;padding:6px 14px;margin:0 6px 8px 0;border-radius:999px;background-color:#e3f1f5;color:#0b6e8a;font-weight:600;font-size:0.9rem\">Lebenserfahrung</span></p><p>Fortschritt sollte deshalb nicht allein daran gemessen werden, was technisch möglich ist, sondern auch daran, welchen Nutzen er für den Menschen und die Gesellschaft bringt.</p><p><strong>Wir sollten künstliche Intelligenz weder blind verherrlichen noch grundsätzlich verteufeln.</strong></p><p><strong>Wir sollten sie verstehen, kritisch begleiten und bewusst gestalten.</strong></p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "gedanken-zu-ki-b54",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Denn die Zukunft unserer Kinder wird nicht allein davon abhängen, wie leistungsfähig künstliche Intelligenz wird, sondern auch davon, wie verantwortungsvoll wir ihnen den Umgang mit ihr vermitteln.</p>",
+                    "author": "Jörg Gück",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "previous_slugs": [],
+    "published_at": "2026-12-11T10:53:53+00:00",
+    "hash": "efd864850d9b0f06fe6d8dd3d901f80ebbeea0d37e79aad12ba9175b126bc8d3",
+    "kind": "Veröffentlicht",
+    "version": "20261211105353-e5cb5a51c844"
+}

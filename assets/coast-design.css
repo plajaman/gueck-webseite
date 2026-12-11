@@ -1,0 +1,134 @@
+/* V5: Costa Brava palette from the user's reference; readable type and clear actions. */
+:root{--navy:#0f4c81;--blue:#0f4c81;--turquoise:#2d5a27;--sky:#f3eee6;--yellow:#e6a15c;--text:#2c3e50;--muted:#52616b;--line:#ddd7cd;--sand:#fbf9f5;--coral:#e97451;--button-ink:#122b3b;--pine:#2d5a27}
+body{background:var(--sand);font-size:18px;font-weight:500;line-height:1.75}
+h1,h2,h3{color:var(--navy)}h3{font-size:25px}
+p,li,dt,dd,label,a,button,summary{overflow-wrap:break-word}
+.header{background:#fff}.nav-wrap{border-color:var(--line)}
+.service-bar{font-size:14px}.service-inner{min-height:44px;height:auto;padding-block:8px;gap:24px}
+.service-bar a:hover{color:#ffe1c2}.header-main{height:auto;min-height:105px;padding-block:12px}
+.header-contact{font-size:15px;line-height:1.6}.header-contact>a{display:inline-block;padding-top:5px;text-decoration:underline;text-underline-offset:4px}
+.main-nav{gap:18px}.main-nav a{font-size:16px;line-height:1.5;padding-block:18px}
+.main-nav a[aria-current]:after,.main-nav a:hover:after{background:var(--coral);height:4px}
+.hero p{font-size:21px;line-height:1.7}.hero-tag{font-size:15px;letter-spacing:1.4px}
+.hero-content{padding-bottom:110px}.hero-shade{background:linear-gradient(90deg,#082a47df,#082a4760 65%,#082a4720)}
+.btn,.link-arrow,.source-link,.card-link,.advice-link,.pdf-card a{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 22px;border:1.5px solid var(--blue);border-radius:9px;background:#fff;color:var(--blue);font-family:inherit;font-size:17px;font-weight:800;line-height:1.5;text-align:center;text-decoration:none;max-width:100%;white-space:normal;overflow-wrap:break-word;flex-shrink:1;transition:background .15s,color .15s,border-color .15s}
+.btn:hover,.link-arrow:hover,.source-link:hover,.card-link:hover,.pdf-card a:hover{background:var(--blue);border-color:var(--blue);color:white;text-decoration:none;box-shadow:none}
+.btn-primary{background:var(--coral);border-color:var(--coral);color:var(--button-ink)}
+.btn-primary:hover{background:#ee835f;border-color:#ee835f;color:var(--button-ink);box-shadow:none}
+.btn-yellow{background:var(--yellow);border-color:var(--yellow);color:var(--button-ink)}.btn-yellow:hover{background:#edb77f;border-color:#edb77f;color:var(--button-ink)}
+.btn-white,.btn-outline{background:#fff;color:var(--blue);border-color:var(--blue)}
+.btn-white:hover,.btn-outline:hover{background:var(--blue);color:white;border-color:var(--blue)}
+.btn:focus-visible,.link-arrow:focus-visible,.source-link:focus-visible,.advice-link:focus-visible,.pdf-card a:focus-visible{outline:3px solid var(--navy);outline-offset:4px;box-shadow:0 0 0 6px white}
+.advice .btn-white,.family-banner .btn-white,.family-teaser .btn-white{border-color:white}
+.advice .btn-white:hover,.family-banner .btn-white:hover,.family-teaser .btn-white:hover{background:#ffe3c9;color:var(--button-ink);border-color:#ffe3c9}
+.advice-link{background:transparent;border-color:#ffffffb3;color:white;margin-top:15px}
+.advice-link:hover{background:white;color:var(--blue);border-color:white}
+.card-link{align-self:flex-start;margin-top:auto}
+.travel-card{display:flex;flex-direction:column}.travel-card-body{display:flex;flex-direction:column;flex:1;align-items:flex-start;padding:28px}
+.travel-card:hover .card-link{background:var(--blue);color:white}
+.travel-card h3,.travel-card h2{font-size:26px;min-height:0;line-height:1.3}
+.travel-card p{font-size:18px;min-height:0;line-height:1.75;margin-bottom:25px}
+.travel-card:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+.stay-card-body .link-arrow,.explore-card .source-link{margin-top:auto}
+.stay-booking .link-arrow,.result-details-link{display:flex}
+.deal-card .btn,.family-offer-card>.btn,.trip-price-box .btn,.pdf-card a{font-size:17px;padding:14px 20px}
+.pdf-card a{margin-top:12px}.pdf-card br{display:none}
+.section-heading>.link-arrow{margin-top:18px}.section-heading{align-items:flex-end}
+.kicker,.trip-category,.family-eyebrow{font-size:14px;line-height:1.7;letter-spacing:1.4px;font-weight:800;color:var(--pine)}
+.tag{font-size:14px;line-height:1.6;padding:8px 12px;letter-spacing:.5px;background:#f7e7d5;color:#71451f}
+.date-badge{font-size:16px;padding:8px 11px;background:#fff;border-color:#cec5b7}
+.fine,.source-note,.detail-note,.map-credit{font-size:15px;line-height:1.75;color:var(--muted)}
+.search-title strong{font-size:21px}.search-title small{font-size:16px}.search-icon{color:var(--blue)}
+label,.table-controls label,.meal-fields label{font-size:16px;line-height:1.6}
+select,input:not([type=hidden]),.meal-fields select{font-size:18px;min-height:54px;padding:12px 14px;border-color:#b8c1c8}
+.benefits{gap:28px;padding-block:35px 45px}.benefits strong{font-size:17px;line-height:1.5}.benefits small{font-size:15px;line-height:1.6;margin-top:5px}
+.benefits>div{grid-template-columns:26px minmax(0,1fr);gap:0 10px}.benefits>div>span{font-size:24px;color:var(--pine)}
+.operator-brand p{font-size:18px}.operator-brand .kicker{font-size:14px}
+.section-tint,.page-heading{background:var(--sky)}
+.page-heading p,.section-heading p,.accommodation-feature p,.split-story p,.text-columns p,.content-panel p,.extras-row p,.result-panel p,.room-card p,.excursion-grid p,.pdf-card p,.legal-text p{font-size:18px;line-height:1.75}
+.checks li,.comfort-list li,.location-list li,.text-list,.family-banner p{font-size:17px;line-height:1.75}
+.deal-card h3{font-size:24px}.family-banner h3{font-size:27px}.family-banner .tag{background:#ffffff1c;color:#ffe3c9}
+.faq summary,.faq-list summary{font-size:20px}.faq p,.faq-list details p{font-size:18px;line-height:1.75}
+.advice{background:var(--navy)}.advice .kicker{color:#ffe3c9}.advice h2{font-size:36px}.advice p{font-size:18px;line-height:1.75}
+footer{background:#f3efe8}.footer-grid{grid-template-columns:1.1fr 1.15fr 1.15fr 1fr;gap:32px}footer h3{font-size:19px;line-height:1.5}
+.footer-grid a:not(.logo),footer p{font-size:16px;line-height:1.7}.footer-grid a:not(.logo){padding-block:6px;margin-bottom:4px;min-height:40px}
+.footer-bottom,.footer-bottom a:not(.logo){font-size:14px;line-height:1.7}.footer-bottom>div{flex-wrap:wrap;gap:14px 24px}
+.breadcrumb,.breadcrumbs{font-size:15px;line-height:1.7;flex-wrap:wrap}
+.jump-links{font-size:16px;gap:12px 22px}.jump-links a{padding-block:8px;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+.local-nav a{font-size:16px;line-height:1.5;border-radius:9px;border:1px solid #d8cbbb;background:#fff;padding:12px 16px}
+.local-nav a[aria-current]{background:var(--blue);color:white;border-color:var(--blue)}.local-nav a:hover{background:#ece5d9;color:var(--navy)}
+.stay-hero p{font-size:20px;line-height:1.75}.stay-card-body h3{font-size:27px}.stay-card .kicker{font-size:14px}
+.stay-booking,.editorial-callout,.explore-plan>div{background:#f1e9dd}.photo-gallery a{background:#f1e9dd}.photo-gallery span{font-size:15px;padding:12px 15px}
+.explore-card h2{font-size:28px}.source-link{font-size:16px}.explore-card .fine{font-size:16px}
+.table-controls>span{font-size:15px;line-height:1.65}.table-controls select{font-size:17px}
+.price-table{min-width:1750px;font-size:15px}.price-table thead th{font-size:14px;line-height:1.6;padding:15px 12px;background:var(--blue)}
+.price-table thead th:nth-child(2n+3){background:#173d62}.price-table tbody th strong{font-size:16px}.price-table small{font-size:13px;line-height:1.7}
+.price-table caption{font-size:16px;background:#f8f3eb;padding:16px}.price-table th,.price-table td{padding:14px 12px;border-color:#ded8ce}.price-table tbody tr:nth-child(even)>*{background:#f6f0e7}
+.price-table.is-filtered{min-width:530px}.price-table-scroll .price-table thead tr:first-child>th:first-child{background:var(--blue)}
+.data-table,.discount-tables .data-table{font-size:16px;line-height:1.7}.data-table thead th{font-size:16px;background:#f1e9dc}.data-table caption{font-size:15px}
+.data-table small,.meal-row-note{font-size:14px}.data-table tbody tr:nth-child(even){background:#fbf7f0}.data-table th,.data-table td{padding:15px 13px}
+.facts,.family-stay{font-size:16px;line-height:1.7}.facts>div{gap:18px}.facts dd{flex-shrink:1}
+.trip-price small,.card-price small,.family-price>span{font-size:15px}.card-price{font-size:30px}.trip-price-box .fine{font-size:15px}
+.info-box p,.price-basis{font-size:17px;line-height:1.75}.info-box{background:#f1e9dd;border-left-color:var(--pine)}
+.positive{font-size:16px;color:var(--pine);background:#edf3e8}.error{font-size:17px;line-height:1.7}
+.day-pill{font-size:15px;padding:7px;min-width:66px}.return-day{background:#fae8d3;color:#774219}
+.price-details>summary{font-size:20px;padding:24px}.price-details-body h3{font-size:25px}.person-prices th,.person-prices td,.season-prices th,.season-prices td{font-size:15px;padding:13px 11px}
+.person-prices .sum-row{background:#f1e9dc}.person-prices .final-sum{background:#eadac4}.season-details>summary{font-size:18px}.season-details h4{font-size:19px}
+.family-hero{background:linear-gradient(115deg,#0f4c81,#163d5a)}.family-eyebrow{color:#ffe0bd}.family-hero p{font-size:20px}
+.family-season:nth-of-type(even){background:var(--sky)}.family-season-head p,.family-page-intro>p:first-child{font-size:18px}
+.family-room,.family-condition,.family-unavailable p{font-size:16px}.family-condition{color:var(--pine);background:#edf3e8}.family-offer-featured>.tag{background:#f5d4b2;color:#5c3a1e}
+.family-teaser h2{font-size:35px}.family-teaser p{font-size:18px}.family-teaser .tag{background:#ffffff1c;color:#ffe0bd}
+.family-teaser-example>span{font-size:17px}.family-teaser-example>small{font-size:15px}.family-teaser-example>strong{color:#ffd4aa}
+.route-stop-list strong{font-size:18px}.route-stop-list span{font-size:16px}.boarding-place-list li{font-size:17px}.travel-map figcaption>span{font-size:15px}
+.calendar-legend,.calendar-legend p,.calendar-legend-items>span{font-size:13px}.calendar-legend>strong{font-size:15px}.calendar-close{font-size:15px;min-height:44px;background:var(--sky);border-color:#cfc5b7}
+.goetten-calendar .flatpickr-weekday{font-size:14px}.goetten-calendar .flatpickr-day{font-size:17px}.goetten-calendar .flatpickr-day.bus-calendar-day:after{color:var(--blue)}
+@media(max-width:1259px){
+ .menu-toggle{display:flex;align-items:center;gap:12px;margin-left:auto;background:white;border:1px solid var(--line);border-radius:8px;color:var(--navy);padding:12px 16px;font-size:17px;font-weight:800;min-height:50px}
+ .main-nav{display:none;min-height:auto;flex-direction:column;align-items:stretch;gap:0;padding-block:12px}
+ .main-nav.is-open{display:flex;flex-wrap:nowrap}.main-nav a{font-size:18px;padding:13px 12px}.main-nav .nav-calc{margin-left:0}
+ .main-nav a[aria-current]{background:var(--sky);border-radius:6px}.main-nav a[aria-current]:after,.main-nav a:hover:after{display:none}
+ .header-cta{margin-left:auto}.menu-toggle{flex-shrink:0}.header-contact{display:none}
+}
+@media(max-width:1100px){.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.table-controls label{min-width:0}.header-main{gap:20px}.header-cta{font-size:16px}.family-season-head{grid-template-columns:140px minmax(0,1fr)}}
+@media(max-width:760px){
+ body{font-size:17px;line-height:1.75}.header-main{min-height:88px;gap:14px}.menu-toggle{font-size:16px;padding:10px 14px}
+ .service-inner{min-height:46px;gap:15px}.service-inner>span,.service-inner a{font-size:13px;line-height:1.55}.service-inner>span{max-width:46%}
+ .hero p{font-size:19px}.hero-tag{font-size:14px;letter-spacing:1px}.hero-content{padding-bottom:105px}
+ .btn,.link-arrow,.card-link,.source-link,.advice-link,.pdf-card a,.family-offer-card>.btn,.deal-card .btn,.trip-price-box .btn{font-size:17px;padding:14px 19px;min-height:54px;max-width:100%}
+ .kicker,.trip-category,.family-eyebrow{font-size:13px;letter-spacing:1px}.tag{font-size:13px;padding:8px 12px}.date-badge{font-size:15px}
+ .fine,.source-note,.detail-note,.map-credit{font-size:14px}.quote-form .fine{font-size:14px}
+ .search-title strong{font-size:20px}.search-title small{font-size:15px}.benefits strong{font-size:16px}.benefits small{font-size:14px}.benefits{gap:23px 16px}
+ .benefits>div{grid-template-columns:22px minmax(0,1fr);gap:0 8px}.benefits>div>span{font-size:22px}
+ label,.table-controls label,.meal-fields label{font-size:16px}.table-controls select{font-size:16px}select,input:not([type=hidden]),.meal-fields select{font-size:17px;min-height:54px;padding:12px}
+ .page-heading p,.section-heading p,.travel-card p,.accommodation-feature p,.split-story p,.text-columns p,.content-panel p,.extras-row p,.result-panel p,.room-card p,.excursion-grid p,.pdf-card p,.legal-text p,.stay-hero p{font-size:17px;line-height:1.75}
+ .checks li,.comfort-list li,.location-list li,.text-list,.family-banner p{font-size:17px}.travel-card h3,.travel-card h2{font-size:26px}
+ .section-heading{display:block}.section-heading>.link-arrow{margin-top:20px}.advice h2{font-size:32px}.advice p{font-size:17px}.advice-inner>div+div{text-align:left}
+ .footer-grid a:not(.logo),footer p{font-size:16px}.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom,.footer-bottom a:not(.logo){font-size:14px}
+ .data-table,.discount-tables .data-table{font-size:15px}.data-table thead th,.data-table caption{font-size:15px}.data-table small{font-size:14px}
+ .table-scroll>.data-table{min-width:560px}.table-scroll>.bus-table{min-width:650px}.content-panel>.data-table{min-width:0;table-layout:fixed}.content-panel>.data-table th,.content-panel>.data-table td{font-size:14px;padding:12px 7px}
+ .facts{font-size:15px}.facts>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.info-box p,.price-basis{font-size:16px}
+ .price-details>summary{font-size:19px;padding:20px}.price-details-body h3{font-size:24px}.person-prices th,.person-prices td,.season-prices th,.season-prices td{font-size:14px}
+ .stay-card-body .link-arrow,.explore-card .source-link{margin-top:12px}.explore-card .fine{font-size:15px}.photo-gallery span{font-size:14px}
+ .family-hero p,.family-page-intro>p:first-child,.family-season-head p{font-size:17px}.family-room,.family-price>span,.family-condition,.family-stay{font-size:16px}
+ .family-season-head{grid-template-columns:90px minmax(0,1fr)}.family-stay>div{display:block}.family-stay dd{margin-top:4px;flex-shrink:1}
+ .family-teaser p,.family-teaser-example>span{font-size:17px}.family-teaser-example>small{font-size:15px}.route-stop-list strong{font-size:18px}.route-stop-list span,.boarding-place-list li{font-size:16px}.boarding-place-list{grid-template-columns:1fr}
+ .breadcrumb,.breadcrumbs{font-size:14px}.jump-links,.local-nav a{font-size:16px}
+}
+@media(max-width:480px){
+ .service-inner{flex-direction:column;align-items:flex-start;gap:3px;padding-block:9px}.service-inner>span{max-width:100%;font-size:13px}.service-inner a{font-size:14px;text-align:left}
+ .benefits{grid-template-columns:1fr}.footer-grid{grid-template-columns:minmax(0,1fr)}.footer-grid>div:first-child{grid-column:auto}.family-season-head{grid-template-columns:1fr}
+ .btn,.link-arrow,.card-link,.source-link,.advice-link,.pdf-card a{max-width:100%}.family-teaser-example>strong{font-size:40px;letter-spacing:-1px}
+ .advice-inner>div+div{display:flex;flex-direction:column;align-items:flex-start}.footer-bottom>div{gap:12px 20px}
+}
+@media(prefers-reduced-motion:reduce){.btn,.link-arrow,.card-link,.source-link,.advice-link{transition:none}}
+@media print{body{background:white;font-size:11px}.btn,.link-arrow,.card-link,.source-link,.advice-link,.pdf-card a{display:none!important}.price-table{min-width:0;font-size:7px}.price-table th,.price-table td{padding:4px 2px}.price-table thead th,.price-table tbody th strong{font-size:7px}.price-table small{font-size:6px}}
+
+.header-contact>a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 15px;margin-top:6px;border:1px solid var(--blue);border-radius:8px;background:white;color:var(--blue);font-size:16px;font-weight:800;text-decoration:none}.header-contact>a:hover{background:var(--blue);color:white}.goetten-calendar .flatpickr-day.selected:after{color:white}
+
+.family-banner .btn{max-width:100%;flex-shrink:1}
+
+.journey-steps{list-style:none;padding-block:25px;margin-block:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;border-bottom:1px solid var(--line)}.journey-steps li{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:700;color:var(--muted);min-width:0}.journey-steps li>span{display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;border-radius:50%;background:#eee5d8;color:var(--blue)}.journey-steps li[aria-current]{color:var(--blue)}.journey-steps li[aria-current]>span{background:var(--blue);color:white}.planning-form,.inquiry-form{padding:30px;border:1px solid var(--line);border-radius:12px;background:white}.planning-form .btn{margin-top:25px}.stay-card-body .btn+.link-arrow{margin-top:14px}.inquiry-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:35px;align-items:start}.inquiry-layout>*{min-width:0}.inquiry-form textarea{display:block;width:100%;font:inherit;line-height:1.65;border:1px solid #b8c1c8;padding:12px;border-radius:6px;margin-top:7px;resize:vertical}.inquiry-consent{margin-block:28px}.inquiry-consent p{font-size:16px}.inquiry-consent .checkbox-label{display:flex;align-items:flex-start;gap:12px;margin-block:18px;font-size:16px;font-weight:500}.checkbox-label input[type=checkbox]{display:inline-block;width:24px;height:24px;min-height:24px;margin:3px 0 0;padding:0;flex-shrink:0;accent-color:var(--blue)}.inquiry-form>.btn{margin-top:23px}.preview-notice{padding:18px 22px;border-left:4px solid var(--blue);background:var(--sky);font-size:16px;margin-bottom:30px}.inquiry-success{padding:35px;background:#edf3e8;border:1px solid #bbc9b7;border-radius:12px;max-width:900px}.inquiry-success h2{margin-top:20px}.honeypot{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.journey-departures{margin-top:24px}.journey-summary dd{overflow-wrap:anywhere}.inquiry-form button[disabled]{opacity:.55;cursor:not-allowed}.inquiry-layout .facts>div{display:block}.inquiry-layout .facts dd{text-align:left;margin-top:6px}
+@media(max-width:900px){.inquiry-layout{grid-template-columns:minmax(0,1fr)}.journey-steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.inquiry-form,.planning-form{padding:24px}}
+@media(max-width:480px){.journey-steps{gap:14px 10px}.journey-steps li{font-size:14px;gap:8px}.journey-steps li>span{width:29px;height:29px}.inquiry-form,.planning-form{padding:20px}}
+
+.journey-steps{padding-inline:0}

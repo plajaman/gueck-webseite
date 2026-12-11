@@ -1,0 +1,78 @@
+{
+    "revision": 0,
+    "updated_at": null,
+    "doc": {
+        "schema": 1,
+        "id": "lernen-mit-ki",
+        "title": "Lernen mit KI",
+        "seo": {
+            "title": "Lernen mit KI",
+            "description": "",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "lernen-mit-ki",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "lernen-mit-ki-titel",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Lernen mit KI",
+                    "body": "<p>Kurze Einleitung zu dieser Seite.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "lernen-mit-ki-text",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Neue Überschrift",
+                    "body": "<p>Hier steht Ihr Text.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "kind": "Entwurf vor Änderung",
+    "version": "20261211105353-497f062e5546"
+}

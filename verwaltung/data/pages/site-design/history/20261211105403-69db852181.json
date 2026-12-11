@@ -1,0 +1,165 @@
+{
+    "revision": 0,
+    "doc": {
+        "navigation": [
+            {
+                "id": "start",
+                "label": "Startseite",
+                "url": "index.php",
+                "enabled": true,
+                "children": []
+            }
+        ],
+        "typography": {
+            "body_font": "inherit",
+            "heading_font": "inherit",
+            "body_size": 0,
+            "mobile_size": 0,
+            "heading_color": "",
+            "text_color": "",
+            "h1": 0,
+            "h2": 0,
+            "h3": 0,
+            "h4": 0,
+            "h5": 0,
+            "h6": 0
+        },
+        "heading_styles": {
+            "global": [],
+            "pages": []
+        },
+        "buttons": {
+            "radius": -1,
+            "primary_bg": "",
+            "primary_fg": "",
+            "hover_bg": ""
+        },
+        "media": {
+            "compress": true,
+            "long_edge": 1920,
+            "quality": 82
+        },
+        "reviews": {
+            "enabled": false,
+            "show_trend": false,
+            "auto_enabled": false,
+            "title": "Gästebewertungen",
+            "subtitle": "Unsere Bewertungen im Überblick",
+            "as_of": "",
+            "items": {
+                "booking": {
+                    "enabled": false,
+                    "score": 0,
+                    "count": 0
+                },
+                "google": {
+                    "enabled": false,
+                    "score": 0,
+                    "count": 0
+                },
+                "tripadvisor": {
+                    "enabled": false,
+                    "score": 0,
+                    "count": 0
+                },
+                "holidaycheck": {
+                    "enabled": false,
+                    "score": 0,
+                    "count": 0,
+                    "recommendation": 0
+                }
+            }
+        },
+        "footer": {
+            "enabled": true,
+            "mobile_accordion": true,
+            "qualitybus_enabled": false,
+            "desktop_columns": 3,
+            "brand": {
+                "enabled": true,
+                "mode": "anton",
+                "image": {
+                    "src": "",
+                    "alt": "",
+                    "title": "",
+                    "caption": ""
+                },
+                "link": "index.php",
+                "width": 220,
+                "body": "<p>Ein kurzer Satz über Ihre Website.<\/p>"
+            },
+            "columns": [
+                {
+                    "id": "seiten",
+                    "title": "Seiten",
+                    "enabled": true,
+                    "body": "",
+                    "links": [
+                        {
+                            "label": "Startseite",
+                            "url": "index.php",
+                            "enabled": true,
+                            "new_tab": false,
+                            "icon": ""
+                        }
+                    ]
+                },
+                {
+                    "id": "kontakt",
+                    "title": "Kontakt",
+                    "enabled": true,
+                    "body": "<p>Ihr Name<br>Straße und Hausnummer<br>PLZ Ort<\/p>",
+                    "links": []
+                }
+            ],
+            "bottom": {
+                "enabled": true,
+                "copyright": "© {year} Meine Website",
+                "links": []
+            },
+            "advice": {
+                "enabled": false,
+                "eyebrow": "",
+                "heading": "Haben Sie Fragen?",
+                "body": "<p>Schreiben Sie uns gerne.<\/p>",
+                "buttons": []
+            },
+            "style": {
+                "background": "#f3efe8",
+                "text": "#354b5e",
+                "heading": "#0f4c81",
+                "link": "#0f4c81",
+                "hover": "#ad4321",
+                "font": "inherit",
+                "text_size": 16,
+                "heading_size": 19,
+                "gap": 32,
+                "padding_top": 56,
+                "padding_bottom": 28,
+                "advice_background": "#0f4c81",
+                "advice_text": "#ffffff",
+                "review_background": "#ffffff",
+                "review_box_background": "#f5f7f3",
+                "review_accent": "#2d5a27",
+                "review_heading_size": 15,
+                "review_score_size": 29,
+                "review_padding": 15
+            }
+        },
+        "service_bar": {
+            "enabled": false,
+            "mobile": false,
+            "text": "Hier kann ein kurzer Hinweis stehen",
+            "text_url": "",
+            "link_text": "",
+            "link_url": "",
+            "background": "#0f4c81",
+            "foreground": "#ffffff",
+            "gradient": false,
+            "gradient_end": "#163d58",
+            "angle": 90,
+            "font_size": 0,
+            "padding": 0
+        }
+    }
+}

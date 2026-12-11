@@ -1,0 +1,14 @@
+@media screen and (prefers-reduced-motion: no-preference) {
+  /* Abschnitte warten unsichtbar und blenden beim Hineinscrollen weich ein (kein Aufblitzen vorher). */
+  #inhalt .section-reveal-wait:not(:focus-within, :target, :has(:target)) {
+    opacity: 0;
+    translate: 0 26px;
+  }
+  #inhalt .section-reveal-run {
+    transition: opacity 950ms cubic-bezier(.22, .61, .36, 1), translate 1100ms cubic-bezier(.22, .61, .36, 1);
+  }
+
+  /* Nachgeladene Bilder erscheinen weich statt schlagartig. */
+  img.img-soft-wait { opacity: 0; }
+  img.img-soft-run { transition: opacity 750ms ease-out; }
+}

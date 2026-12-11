@@ -1,0 +1,12 @@
+/* V11: issues identified on the actual test website at 320px and 390px. */
+.lodging-surcharge{display:block;margin-top:12px;color:var(--navy);font-size:16px;line-height:1.65;font-weight:700}
+@media(max-width:760px){
+ .header-main{gap:14px}
+ .header-main>.logo{flex:1 1 0;min-width:0;max-width:calc(100% - 112px)}
+ .header-main>.logo img{max-width:100%;width:250px;height:auto;object-fit:contain}
+ .header-main>.menu-toggle{flex:0 0 auto;margin-left:auto}
+ .travelers-row{flex-wrap:wrap;gap:12px}
+ .trip-search form .travelers-row>label{flex:1 0 110px;min-width:110px;overflow-wrap:normal;word-break:normal}
+ .travelers-steppers{flex:0 0 auto;gap:10px;max-width:100%}
+ .travelers-steppers button{flex-shrink:0}
+}

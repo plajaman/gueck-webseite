@@ -1,0 +1,119 @@
+.ext-section .cms-richtext{hyphens:var(--cms-hyphens,manual)}
+.ext-price-component{min-width:0}.ext-price-tools{display:flex;flex-wrap:wrap;align-items:end;gap:18px;margin:24px 0}.ext-price-tools label{display:grid;gap:8px;flex:1 1 210px;font-weight:700}.ext-price-tools select{min-width:0;max-width:100%;padding:12px;font:inherit;border:1px solid #b5c3ca;border-radius:8px;background:white;color:inherit}.ext-price-tools button{font:inherit;min-height:48px}.ext-room-link{text-decoration:underline;text-underline-offset:4px;color:#0f4c81;font-weight:700}.ext-room-link span{font-size:.8em}.ext-room-dialog{width:min(980px,94vw);max-height:90dvh;overflow:auto;padding:24px;border:1px solid #b5c3ca;border-radius:18px;color:#183e53;background:#fbf9f5}.ext-room-dialog::backdrop{background:#102c45aa}.ext-room-dialog header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.ext-room-dialog header h2{margin:0;font-size:clamp(1.4rem,3vw,2rem)}.ext-room-dialog button,.ext-slider-controls button{border:1px solid #a8bac7;border-radius:8px;padding:10px 16px;background:white;color:#0f4c81;font:inherit;cursor:pointer;min-height:44px}.ext-room-dialog select{font:inherit;padding:10px;width:100%;margin-bottom:18px}.ext-room-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}.ext-room-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}.ext-room-gallery-nav{display:flex;gap:12px;align-items:center;justify-content:center;margin-top:12px}.ext-room-dialog p{line-height:1.65}.ext-room-features{padding-left:20px}.ext-room-dialog a{color:#0f4c81;text-decoration:underline}.ext-text-slider{border:1px solid #d7d2ca;border-radius:16px;background:white;padding:clamp(20px,4vw,42px)}.ext-text-slide{min-width:0}.ext-text-slide>img{max-width:100%;max-height:300px;object-fit:contain}.ext-slider-controls{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:24px}.ext-text-slide[hidden],.ext-price-component tr[hidden],.ext-slider-controls[hidden]{display:none!important}.ext-look-sand{background:#eee5d7}.ext-look-blue{background:#0f4c81;color:white}.ext-look-blue h3,.ext-look-blue a{color:white}.ext-look-outline{border:2px solid #0f4c81;background:transparent}.ext-look-stripe{border-left:8px solid #e97451}.ext-look-rounded{border-radius:44px;background:#edf5f7}.ext-look-ticket{border:2px dashed #c49964;background:#fff8e9}.ext-look-glass{background:#ffffffbb;backdrop-filter:blur(8px)}.ext-look-shadow{box-shadow:0 12px 36px #102c451c}.ext-look-contrast{background:#193547;color:#fff;border:4px solid #e6a15c}.ext-look-contrast h3{color:inherit}.ext-accordion details{border-bottom:1px solid #ccc5ba;padding:20px 0}.ext-accordion summary{font-size:1.15em;font-weight:700;cursor:pointer}.ext-accordion-body{padding-top:20px}.ext-accordion-body>img{width:100%;max-height:350px;object-fit:contain}.ext-facts-stage{position:relative;isolation:isolate;padding:24px}.ext-facts-backdrop{position:absolute;inset:0;z-index:-1;opacity:.15;overflow:hidden;border-radius:18px}.ext-facts-backdrop img{width:100%;height:100%;object-fit:cover}.ext-facts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:24px}.ext-facts-grid article{padding:20px}.ext-fact-value{display:block;font-size:clamp(2rem,4vw,3.4rem);font-variant-numeric:tabular-nums;color:var(--blue,#0f4c81)}.ext-panorama{position:relative;isolation:isolate;display:grid;place-items:center;padding:clamp(24px,5vw,60px);border-radius:18px;overflow:hidden;text-align:center}.ext-panorama>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;z-index:-1}.ext-panorama[data-panorama-motion=float]>div{animation:ext-float 6s ease-in-out infinite}.ext-panorama[data-panorama-motion=reveal]>div{animation:ext-reveal 1.2s ease both}.ext-marginal_text .cms-inner{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:28px}.ext-marginal_text .cms-inner>.kicker,.ext-marginal_text .cms-inner>h2,.ext-marginal_text .cms-inner>h1{grid-column:1/-1}.ext-marginal_text .cms-inner>.cms-richtext{grid-column:1;grid-row:3}.ext-marginal{grid-column:2;grid-row:3;padding:20px;border-left:2px solid #e6a15c}.ext-marginal.ext-aside-left{grid-column:1}.ext-marginal_text .cms-inner:has(.ext-aside-left)>.cms-richtext{grid-column:2}.ext-marginal img{max-width:100%;height:auto;border-radius:8px}.cms-inline-link{display:inline-flex;align-items:center;gap:8px;max-width:100%;font-weight:600;color:var(--cms-btn-fg,#0f4c81);text-decoration:underline;text-underline-offset:4px}.cms-inline-link:hover{text-decoration-thickness:2px}.cms-inline-link.cms-link-image{display:block;width:min(100%,360px)}.cms-link-image img{width:100%;height:auto;border-radius:var(--cms-btn-radius,8px)}.cms-icon-right{flex-direction:row-reverse}.cms-link-align-center{align-self:center;margin-left:auto!important;margin-right:auto!important}.cms-link-align-right{align-self:flex-end;margin-left:auto!important}.cms-layout-element:has(.cms-inline-link){display:flex}.cms-inline-link svg{flex-shrink:0}.cms-richtext p{hyphens:var(--cms-hyphens,manual)}
+@keyframes ext-float{50%{transform:translateY(-8px)}}@keyframes ext-reveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.ext-price-tools{gap:14px}.ext-price-tools label{flex-basis:100%}.ext-price-tools button{width:100%}.ext-room-grid{grid-template-columns:1fr}.ext-room-dialog{padding:18px}.ext-marginal_text .cms-inner{display:block}.ext-marginal{margin-top:24px}}
+@media(prefers-reduced-motion:reduce){.ext-panorama [style],.ext-panorama>div{animation:none!important}}
+@media print{.ext-price-tools{display:none!important}}
+
+main a.btn-outline[href="fragen.php"],main a.btn-outline[href="busreise.php"],main a.btn-outline[href="ausfluege.php"]{display:inline-flex;width:auto;min-height:44px;padding:8px 0;border:0;border-radius:0;background:transparent;box-shadow:none;font-size:1em;text-decoration:underline;text-underline-offset:5px}.ext-price-tools .btn-outline{padding:12px 20px}
+
+.ext-room-dialog select,.ext-room-grid>*{min-width:0}.ext-room-dialog :focus-visible{outline:3px solid #e6a15c;outline-offset:3px}
+
+.ext-price-tools[hidden],.ext-price-tools button[hidden],.ext-wide-price-table [hidden]{display:none!important}
+.ext-wide-price-scroll{max-width:100%;max-height:65vh}
+.ext-wide-price-table{min-width:100%;width:max-content}
+.ext-wide-price-table th,.ext-wide-price-table td{min-width:7.8rem}
+.ext-wide-price-table tbody th{position:sticky;left:0;z-index:2;background:#fff}
+.ext-wide-price-table tbody tr:nth-child(even)>th{background:#f6f0e7}
+.ext-wide-price-table thead th[rowspan]{left:0;z-index:6}
+.ext-wide-price-table thead{z-index:5}
+.ext-wide-price-table th[rowspan],.ext-wide-price-table tbody th{min-width:9rem}
+.ext-wide-price-table.is-filtered{min-width:100%}
+.ext-wide-price-table.is-filtered:is(.price-table) th,.ext-wide-price-table.is-filtered:is(.price-table) td{white-space:nowrap}
+@media(max-width:650px){
+ .ext-wide-price-scroll .ext-wide-price-table{font-size:.875rem}
+ .ext-wide-price-scroll .ext-wide-price-table th,.ext-wide-price-scroll .ext-wide-price-table td{padding:10px 8px}
+ .ext-wide-price-scroll .ext-wide-price-table thead th{font-size:.8rem}
+ .ext-wide-price-scroll .ext-wide-price-table small{font-size:.72rem}
+ .ext-wide-price-table th[rowspan],.ext-wide-price-table tbody th{min-width:7rem;white-space:normal}
+}
+@media print{
+ .ext-wide-price-scroll{max-height:none;overflow:visible}
+ .ext-wide-price-table th,.ext-wide-price-table td{min-width:0;padding:3px;font-size:8px}
+ .ext-wide-price-table tbody th{position:static}
+}
+
+@media screen {
+ :is(.cms-lazy-section, main:not([data-cms-native-page], [data-cms-preview]) > section:nth-child(n+3)):not(.hero, :target, :focus-within, [data-cms-popup]):not(:has(h1, :target, form, dialog, .cms-decoration, .table-scroll, [data-playa-map], .mobile-quote-bar, iframe, video)) {
+   content-visibility: auto;
+   contain-intrinsic-block-size: auto 480px;
+ }
+}
+
+/* Travel benefits and practical information */
+.travel-benefit {
+ color:#214a30;
+ background:#eef4e9;
+ border:1px solid #c9d9c2;
+ border-inline-start:3px solid #4f7653;
+ border-radius:10px;
+ padding:clamp(12px,2vw,20px);
+}
+.travel-benefit > strong > span,.travel-benefit > span{margin-inline-end:.35em}
+.result-panel .child-discount-callout,.review-calculation .child-discount-callout{border-inline-start:3px solid #4f7653}
+.travel-practical-note,.review-calculation .on-site-note{
+ color:#3b352b;
+ background:#f4ebdf;
+ border-inline-start:3px solid #b26d40;
+ border-radius:8px;
+ padding:clamp(12px,2vw,18px);
+}
+.quote-payment-split > .travel-practical-note{padding-inline:clamp(12px,2vw,18px)}
+.faq .travel-practical-note{margin:0 0 16px}
+.faq-photo-entry{margin-block:20px 28px}
+.faq-photo-entry figure{margin:0!important;overflow:hidden;border:1px solid #ded6ca;border-radius:12px;background:#f4ebdf}
+.faq-photo-entry figure img{display:block;width:100%;height:auto}
+.faq-photo-entry figcaption{padding:10px 14px;font-size:.9rem}
+.cms-slideshow--stories figure:has(img[src*="/xalari-"]) figcaption{
+ border-inline-start:3px solid #b26d40;
+ background:#f4ebdf;
+}
+
+.home-facilities-layout { align-items: start; gap: clamp(24px, 5vw, 64px); }
+.home-facility-highlight .facility-photo { margin-block: 0 16px !important; }
+.home-facility-highlight p:last-child { margin-bottom: 0; }
+.cms-inline-link.cms-link-icon svg { color: #a64b31; }
+.cms-inline-link.cms-link-icon:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.header-buttons .header-contact-button { justify-content: center; min-height: 44px; }
+.advice-actions .cms-inline-link { color: var(--advice-ink, #fff); }
+.advice-actions .cms-inline-link svg { color: #f4be8d; }
+.quote-form > .room-back.cms-inline-link { justify-content: flex-start; min-height: 44px; }
+
+/* Historic native pages carry button classes on informational links. */
+main a.btn:is(
+  [href="busreise.php"], [href="fragen.php"], [href="ausfluege.php"],
+  [href="unterkuenfte.php"], [href="playa-de-aro.php"], [href="kontakt.php"],
+  [href="reiseinfos.php"], [href="angebote.php"], [href="angebote.php#kinder"],
+  [href="familienangebote.php"]
+):not(.cms-button, [style]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .55em;
+  width: fit-content;
+  min-height: 44px;
+  padding: 6px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+main a.btn:is(
+  [href="busreise.php"], [href="fragen.php"], [href="ausfluege.php"],
+  [href="unterkuenfte.php"], [href="playa-de-aro.php"], [href="kontakt.php"],
+  [href="reiseinfos.php"], [href="angebote.php"], [href="angebote.php#kinder"],
+  [href="familienangebote.php"]
+):not(.cms-button, [style])::after {
+  content: "";
+  flex: 0 0 .65em;
+  width: .65em;
+  height: .65em;
+  border-block-start: 2px solid #a64b31;
+  border-inline-end: 2px solid #a64b31;
+  transform: rotate(45deg);
+}
+.family-banner a.btn::after, .family-teaser a.btn::after { border-color: currentColor !important; }

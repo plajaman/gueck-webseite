@@ -1,0 +1,78 @@
+{
+    "revision": 0,
+    "updated_at": null,
+    "doc": {
+        "schema": 1,
+        "id": "ueber-mich",
+        "title": "Über mich",
+        "seo": {
+            "title": "Über mich",
+            "description": "",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "ueber-mich",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "ueber-mich-titel",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Über mich",
+                    "body": "<p>Kurze Einleitung zu dieser Seite.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-text",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Neue Überschrift",
+                    "body": "<p>Hier steht Ihr Text.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "kind": "Entwurf vor Änderung",
+    "version": "20261211105353-bea6eda3bc0d"
+}

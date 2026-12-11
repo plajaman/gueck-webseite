@@ -1,0 +1,82 @@
+{
+    "revision": 2,
+    "updated_at": "2026-12-11T10:55:34+00:00",
+    "archived_at": 1796986534,
+    "doc": {
+        "schema": 1,
+        "id": "impressum",
+        "title": "Impressum",
+        "seo": {
+            "title": "Impressum – GÜCK / DIGITAL",
+            "description": "Impressum von gueck.eu, Jörg Gück, Saarbrücken.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "impressum",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "impressum-b67",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 72,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Impressum",
+                    "body": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "impressum-b68",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Angaben gemäß § 5 DDG",
+                    "body": "<p>Jörg Gück<br>Nelkenstraße 43<br>66119 Saarbrücken</p><h3>Kontakt</h3><p>E-Mail: <a href=\"mailto:info@gueck.eu\">info@gueck.eu</a></p><h3>Verantwortlich für den Inhalt</h3><p>Jörg Gück, Anschrift wie oben</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "previous_slugs": [],
+    "published_at": "2026-12-11T10:55:34+00:00",
+    "hash": "47f0a635acd3c7c639769f5b872b75be7390308f8464c6644f4edc32921bcbff",
+    "kind": "Veröffentlicht",
+    "version": "20261211105534-837c19c66236"
+}

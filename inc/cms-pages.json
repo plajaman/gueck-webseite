@@ -1,0 +1,9 @@
+{
+    "home": {
+        "label": "Startseite",
+        "file": "index.php",
+        "group": "Startseite",
+        "nav": "start",
+        "kind": "blocks"
+    }
+}

@@ -1,0 +1,145 @@
+{
+    "revision": 1,
+    "updated_at": "2026-12-11T10:53:53+00:00",
+    "archived_at": 1796986433,
+    "doc": {
+        "schema": 1,
+        "id": "projekte",
+        "title": "Projekte",
+        "seo": {
+            "title": "Projekte – GÜCK / DIGITAL",
+            "description": "Alle Projekte von GÜCK / DIGITAL im Überblick: OMIVARO Guide, OMIVARO CityGame, STAY und Online-Rechner.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "projekte",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "projekte-b05",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 96,
+                    "padding_bottom": 88,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "PROJEKTE",
+                    "heading": "Projekte",
+                    "body": "<p>Alle Anwendungen im Überblick.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "projekte-b06",
+                "type": "cards",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "standard",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Woran ich gerade arbeite",
+                    "body": "",
+                    "hyphenation": false,
+                    "columns": "2",
+                    "items": [
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "OMIVARO Guide",
+                            "body": "<p>GPS-Audioguide für Städte und Tourismus</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "omivaro-guide",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "OMIVARO CityGame",
+                            "body": "<p>Interaktive Stadtrallyes und Erlebnisse</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "omivaro-citygame",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "In Entwicklung",
+                            "heading": "STAY",
+                            "body": "<p>Digitale Beherbergungs- und Hausverwaltung</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "stay",
+                            "design": [],
+                            "button": []
+                        },
+                        {
+                            "eyebrow": "Werkzeug",
+                            "heading": "Online-Rechner",
+                            "body": "<p>Digitale Berechnungen und Werkzeuge</p>",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "button_label": "Projekt entdecken",
+                            "url": "online-rechner",
+                            "design": [],
+                            "button": []
+                        }
+                    ],
+                    "note": ""
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "previous_slugs": [],
+    "published_at": "2026-12-11T10:53:53+00:00",
+    "hash": "d30e4ca0e12d54b22c999c444fb8ca626c8f5cb6c3de1aa5a933d8ae0a1261de",
+    "kind": "Vor Veröffentlichung",
+    "version": "20261211105534-82b02d8c0fc2"
+}

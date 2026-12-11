@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "home",
+  "title": "Startseite",
+  "seo": {
+    "title": "Startseite",
+    "description": "Willkommen auf meiner Website. Diese Beschreibung erscheint bei Google und lässt sich im Seiteneditor unter SEO ändern.",
+    "image": "",
+    "noindex": false
+  },
+  "home_marketing_v15": true,
+  "blocks": [
+    {
+      "id": "home-titel",
+      "type": "hero",
+      "enabled": true,
+      "settings": {
+        "theme": "blue",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "width": "narrow",
+        "background": "",
+        "text_color": ""
+      },
+      "content": {
+        "eyebrow": "Willkommen",
+        "heading": "Ihre neue Website",
+        "body": "<p>Diesen Text können Sie im Seiteneditor ändern.</p>",
+        "image": {
+          "src": "",
+          "alt": "",
+          "title": "",
+          "caption": ""
+        },
+        "buttons": []
+      },
+      "decorations": []
+    },
+    {
+      "id": "home-text",
+      "type": "richtext",
+      "enabled": true,
+      "settings": {
+        "theme": "plain",
+        "padding_top": 66,
+        "padding_bottom": 66,
+        "width": "narrow",
+        "background": "",
+        "text_color": ""
+      },
+      "content": {
+        "eyebrow": "",
+        "heading": "Erste Schritte",
+        "body": "<p>Melden Sie sich in der Verwaltung an, wählen Sie „Seiten bearbeiten“ und fügen Sie eigene Abschnitte, Bilder und Texte hinzu.</p>",
+        "buttons": []
+      },
+      "decorations": []
+    }
+  ],
+  "home_story_managed": true
+}

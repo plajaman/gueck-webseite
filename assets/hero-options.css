@@ -1,0 +1,52 @@
+.hero .hero-image{object-fit:var(--hero-fit,cover);object-position:var(--hero-x,50%) var(--hero-y,47%)}
+.cms-hero-picture{position:absolute;inset:0;display:block;width:100%;height:100%;z-index:-2}.cms-hero-picture>.hero-image{z-index:auto}
+.benefits.cms-benefits-panel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 42px;padding:32px;border:1px solid var(--line);border-radius:18px;background:#fff;margin-block:38px}
+.benefits.cms-benefits-panel>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0}
+.benefits.cms-benefits-panel>div>span{color:var(--muted);line-height:1;display:block}.benefits.cms-benefits-panel strong{font-size:19px;line-height:1.5}.benefits.cms-benefits-panel small{font-size:17px;line-height:1.65}
+@media(max-width:760px){
+ .hero .hero-image{object-position:var(--hero-mobile-x,var(--hero-x,50%)) var(--hero-mobile-y,var(--hero-y,47%))}
+ .hero.cms-mobile-stack{display:flex;flex-direction:column;min-height:0}
+ .hero.cms-mobile-stack>.hero-image,.hero.cms-mobile-stack>.cms-hero-picture{position:relative;inset:auto;display:block;width:100%;height:auto;order:0;z-index:0}
+ .hero.cms-mobile-stack>.cms-hero-picture>.hero-image{position:relative;inset:auto;width:100%;height:auto;display:block}
+ .hero.cms-mobile-stack>.hero-shade{display:none}
+ .hero.cms-mobile-stack>.hero-content{position:relative;order:1;width:100%;padding:36px 24px!important;background:var(--navy);z-index:1}
+ .hero.cms-mobile-stack .hero-content h1{font-size:clamp(32px,8vw,44px)}
+ .benefits.cms-benefits-panel{grid-template-columns:minmax(0,1fr);padding:24px;gap:26px}.benefits.cms-benefits-panel strong{font-size:18px}
+}
+
+
+/* The poster defines the image area in the stacked mobile layout. */
+.hero-wave-frame {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.hero .hero-wave-video {
+  display: block;
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+.hero .hero-wave-video.is-ready { opacity: 1; }
+@media (max-width: 760px) {
+  .hero.cms-mobile-stack > .hero-wave-frame {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    order: 0;
+    width: 100%;
+  }
+  .hero.cms-mobile-stack .hero-wave-frame > .hero-image:not(video),
+  .hero.cms-mobile-stack .hero-wave-frame > .cms-hero-picture,
+  .hero.cms-mobile-stack .hero-wave-frame > .cms-hero-picture > .hero-image {
+    position: relative;
+    inset: auto;
+    display: block;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-wave-video { display: none; }
+}

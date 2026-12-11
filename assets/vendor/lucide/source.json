@@ -1,0 +1,12 @@
+{
+  "version": "1.65.0",
+  "source": "https://github.com/lucide-icons/lucide/releases/tag/1.65.0",
+  "archive_sha256": "c92a3209aeb59637069b00fbf74a692de2b4bc0839f0da12bdc05dadb4d2e803",
+  "icons": 1998,
+  "total_icons": 2007,
+  "brand_icons": {
+    "count": 9,
+    "source": "https://github.com/twbs/icons/tree/v1.13.1/icons",
+    "license": "MIT"
+  }
+}

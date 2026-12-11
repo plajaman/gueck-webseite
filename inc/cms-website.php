@@ -1,0 +1,15 @@
+<?php
+// Central site configuration. Public reads do not start an admin session.
+function cmsWebsiteNormalize($v){
+ if(!is_array($v)||!is_bool($v['published']??null)||!is_string($v['public_base']??null))throw new InvalidArgumentException('Bitte die Website-Einstellungen prüfen.');$url=rtrim(trim($v['public_base']),'/');$parts=parse_url($url);
+ if(strlen($url)>2000||!filter_var($url,FILTER_VALIDATE_URL)||!$parts||($parts['scheme']??'')!=='https'||empty($parts['host'])||isset($parts['user'])||isset($parts['pass'])||isset($parts['query'])||isset($parts['fragment'])||preg_match('/[\x00-\x20]/',$url))throw new InvalidArgumentException('Bitte eine vollständige öffentliche HTTPS-Basisadresse ohne Zugangsdaten, Abfrage oder Sprungmarke eingeben.');
+ return['published'=>$v['published'],'public_base'=>$url,'lazy_sections'=>!array_key_exists('lazy_sections',$v)||$v['lazy_sections']===true];
+}
+function cmsWebsiteRead($or,$defaults){
+ $file=rtrim((string)$or,'/\\').'/data/pages/website-settings.json';if(!$or||!is_file($file))return['revision'=>0,'settings'=>cmsWebsiteNormalize($defaults),'invalid'=>false];$raw=@file_get_contents($file);$r=$raw!==false?json_decode($raw,true):null;
+ try{if(!is_array($r)||!is_int($r['revision']??null)||$r['revision']<1)throw new RuntimeException('Ungültiger Stand.');return['revision'=>$r['revision'],'settings'=>cmsWebsiteNormalize($r['settings']??null),'invalid'=>false];}catch(Throwable$e){$defaults['published']=false;return['revision'=>0,'settings'=>cmsWebsiteNormalize($defaults),'invalid'=>true];}
+}
+function cmsWebsiteSave($or,$input,$revision,$defaults){
+ $settings=cmsWebsiteNormalize($input);$dir=rtrim($or,'/\\').'/data/pages';if(!is_dir($dir)&&!@mkdir($dir,0750,true)&&!is_dir($dir))throw new RuntimeException('Der Einstellungsordner ist nicht beschreibbar.');if(file_put_contents($dir.'/.htaccess',"Require all denied\nDeny from all\n",LOCK_EX)===false)throw new RuntimeException('Der Einstellungsschutz konnte nicht gespeichert werden.');$lock=fopen($dir.'/website-settings.lock','c+');if(!$lock||!flock($lock,LOCK_EX))throw new RuntimeException('Die Website-Einstellungen sind gerade belegt.');
+ try{$old=cmsWebsiteRead($or,$defaults);if($old['invalid'])throw new RuntimeException('Die gespeicherten Website-Einstellungen sind beschädigt. Bitte zuerst die Sicherung prüfen.');if($revision!==$old['revision'])throw new RuntimeException('Die Einstellungen wurden zwischenzeitlich geändert. Bitte neu laden.');$next=['revision'=>$revision+1,'updated_at'=>gmdate('c'),'settings'=>$settings];$json=json_encode($next,JSON_THROW_ON_ERROR|JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES);$tmp=$dir.'/.website-settings-'.bin2hex(random_bytes(8));if(file_put_contents($tmp,$json,LOCK_EX)!==strlen($json))throw new RuntimeException('Die Einstellungen konnten nicht gespeichert werden.');@chmod($tmp,0640);if(!rename($tmp,$dir.'/website-settings.json')){@unlink($tmp);throw new RuntimeException('Die Einstellungen konnten nicht übernommen werden.');}return$next;}finally{flock($lock,LOCK_UN);fclose($lock);}
+}

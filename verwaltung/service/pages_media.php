@@ -1,0 +1,26 @@
+<?php
+function cmsAdminCollectionRead($name){if(!in_array($name,['media-folders','block-templates','files'],true))throw new InvalidArgumentException('Unbekannte Sammlung.');$path=dirname(__DIR__).'/data/pages/'.$name.'.json';$raw=@file_get_contents($path);if($raw===false)return [];$v=json_decode($raw,true);if(!is_array($v))throw new RuntimeException('Die Sammlung konnte nicht gelesen werden.');return $v;}
+function cmsAdminCollectionUpdate($name,$change){$folder=dirname(__DIR__).'/data/pages';if(!is_dir($folder)&&!@mkdir($folder,0750,true))throw new RuntimeException('Die Medienverwaltung ist nicht beschreibbar.');$h=fopen($folder.'/'.$name.'.lock','c+');if(!$h||!flock($h,LOCK_EX))throw new RuntimeException('Die Sammlung ist gerade belegt.');try{$items=$change(cmsAdminCollectionRead($name));$tmp=$folder.'/.collection-'.bin2hex(random_bytes(8));file_put_contents($tmp,json_encode($items,JSON_UNESCAPED_UNICODE|JSON_PRETTY_PRINT|JSON_THROW_ON_ERROR),LOCK_EX);@chmod($tmp,0640);if(!rename($tmp,$folder.'/'.$name.'.json'))throw new RuntimeException('Die Sammlung konnte nicht gespeichert werden.');return $items;}finally{flock($h,LOCK_UN);fclose($h);}}
+function cmsAdminFolderValid($id){if($id==='')return '';if(!is_string($id)||!preg_match('/^folder-[a-f0-9]{16}$/',$id))throw new InvalidArgumentException('Bitte einen gültigen Medienordner wählen.');foreach(cmsAdminCollectionRead('media-folders') as $f)if($f['id']===$id)return $id;throw new InvalidArgumentException('Der Medienordner wurde nicht gefunden.');}
+function cmsAdminFolderCreate($name,$parent=''){
+    if(!is_string($name)||trim($name)===''||mb_strlen($name)>80)throw new InvalidArgumentException('Bitte einen Ordnernamen mit höchstens 80 Zeichen angeben.');$parent=cmsAdminFolderValid($parent);$created=null;
+    $folders=cmsAdminCollectionUpdate('media-folders',function($all)use($name,$parent,&$created){if(count($all)>=100)throw new InvalidArgumentException('Es sind höchstens 100 Medienordner möglich.');$map=array_column($all,null,'id');$level=0;$p=$parent;while($p!==''){if(++$level>=4)throw new InvalidArgumentException('Bitte höchstens vier Ordnerebenen verwenden.');$p=$map[$p]['parent']??'';}foreach($all as $f)if($f['parent']===$parent&&mb_strtolower($f['name'])===mb_strtolower(trim($name)))throw new InvalidArgumentException('Dieser Ordnername ist hier bereits vorhanden.');$created=['id'=>'folder-'.bin2hex(random_bytes(8)),'name'=>trim($name),'parent'=>$parent];$all[]=$created;return $all;});return ['folders'=>$folders,'folder'=>$created];
+}
+function cmsAdminTemplateSave($name,$block){
+    if(!is_string($name)||trim($name)===''||mb_strlen($name)>100||!is_array($block)||($block['type']??'')==='original')throw new InvalidArgumentException('Bitte einen Namen und einen frei bearbeitbaren Abschnitt wählen.');
+    $doc=cmsNormalizeDocument(['id'=>'home','seo'=>[],'blocks'=>[$block]],cmsAdminSite());$created=['id'=>'template-'.bin2hex(random_bytes(8)),'name'=>trim($name),'saved_at'=>gmdate('c'),'block'=>$doc['blocks'][0]];
+    cmsAdminCollectionUpdate('block-templates',function($all)use($created){if(count($all)>=60)throw new InvalidArgumentException('Es sind höchstens 60 Abschnittsvorlagen möglich.');$all[]=$created;return $all;});return $created;
+}
+
+function cmsAdminFolderUpdate($id,$name,$parent){
+ $id=cmsAdminFolderValid($id);$parent=cmsAdminFolderValid($parent);if($id===''||!is_string($name)||trim($name)===''||mb_strlen($name)>80||!mb_check_encoding($name,'UTF-8'))throw new InvalidArgumentException('Bitte einen Ordner und einen gültigen Namen wählen.');
+ return cmsAdminCollectionUpdate('media-folders',function($all)use($id,$name,$parent){
+  $found=false;foreach($all as&$f){if($f['id']===$id){$f['name']=trim($name);$f['parent']=$parent;$found=true;}elseif($f['parent']===$parent&&mb_strtolower($f['name'])===mb_strtolower(trim($name)))throw new InvalidArgumentException('Dieser Ordnername ist hier bereits vorhanden.');}unset($f);if(!$found)throw new InvalidArgumentException('Der Ordner wurde nicht gefunden.');
+  $map=array_column($all,null,'id');foreach($all as$f){$seen=[];$current=$f['id'];while($current!==''){if(isset($seen[$current])||!isset($map[$current]))throw new InvalidArgumentException('Ein Ordner kann nicht in sich selbst oder in einen seiner Unterordner verschoben werden.');$seen[$current]=true;if(count($seen)>4)throw new InvalidArgumentException('Bitte höchstens vier Ordnerebenen verwenden.');$current=$map[$current]['parent'];}}return$all;
+ });
+}
+function cmsAdminMediaMove($sources,$folder){
+ $folder=cmsAdminFolderValid($folder);if(!is_array($sources)||!count($sources)||count($sources)>100)throw new InvalidArgumentException('Bitte zwischen 1 und 100 Medien auswählen.');$videos=array_column(cmsAdminFiles(),null,'src');$updates=[];
+ foreach($sources as$src){if(!is_string($src))throw new InvalidArgumentException('Die Medienauswahl ist ungültig.');$image=cmsImagePath($src,cmsAdminSite());if(!$image&&(!isset($videos[$src])||$videos[$src]['kind']!=='video'))throw new InvalidArgumentException('Ein ausgewähltes Medium wurde nicht gefunden. Bitte neu laden.');$updates[]=['src'=>$image?:$src,'folder'=>$folder];}
+ cmsAdminWriteMediaUpdates($updates);return$updates;
+}

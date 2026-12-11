@@ -1,5 +1,4 @@
 # Webseite gueck.eu
 
-Schlichte Webseite (Stufe 1). Jede Änderung auf `main` wird automatisch zu All-inkl hochgeladen.
-Einrichtung: Secrets FTP_SERVER, FTP_BENUTZER, FTP_PASSWORT (Settings → Secrets and variables → Actions).
-Hochladen: automatisch bei jeder Änderung auf main, in den obersten Ordner des FTP-Zugangs (Zugang "gueck.eu").
+Läuft auf dem leeren Webbaukasten. Inhalte pflegt Jörg im Webeditor (/verwaltung/service/login.php).
+Jede Änderung auf `main` wird automatisch zu All-inkl hochgeladen (tools/hochladen.py); Inhalte auf dem Server werden dabei nie überschrieben.

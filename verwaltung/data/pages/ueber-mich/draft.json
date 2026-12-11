@@ -1,0 +1,373 @@
+{
+    "revision": 2,
+    "updated_at": "2026-12-11T10:55:34+00:00",
+    "archived_at": 1796986534,
+    "doc": {
+        "schema": 1,
+        "id": "ueber-mich",
+        "title": "Über mich",
+        "seo": {
+            "title": "Über mich – Jörg Gück",
+            "description": "Jörg Gück: über 25 Jahre Costa Brava, heute Saarbrücken. Erfahrung, Neugier und Veränderung.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "ueber-mich",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "ueber-mich-b27",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 96,
+                    "padding_bottom": 88,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "ERFAHRUNG · NEUGIER · VERÄNDERUNG",
+                    "heading": "Jörg Gück",
+                    "body": "<p><em>Ich sehe nicht nur, was ist, sondern auch, was sein könnte.</em></p><p>Mein Name ist Jörg Gück. Ich bin ein Mensch, der gerne hinterfragt, Zusammenhänge erkennt und sich nicht damit zufriedengibt, dass Dinge schon immer auf eine bestimmte Weise gemacht wurden.</p><p>Mich interessieren neue Möglichkeiten, technische Entwicklungen und die Frage, wie sich aus einer einfachen Idee etwas Sinnvolles und Nutzbares entwickeln lässt.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b28",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "COSTA BRAVA · SAARBRÜCKEN",
+                    "heading": "Zwischen zwei Ländern – in beiden verwurzelt",
+                    "body": "<p>Über 25 Jahre meines Lebens habe ich in Spanien, an der katalanischen Costa Brava, verbracht. Eine Zeit, die mich beruflich wie auch persönlich nachhaltig geprägt hat.</p><p>Spanien ist für mich weit mehr als ein Land, in dem ich gelebt und gearbeitet habe. Es ist ein Teil meines Lebens, meiner Persönlichkeit und meiner Heimat geworden. Auch heute bin ich dort noch tief verwurzelt und eng mit den Menschen, der Kultur und der Region verbunden.</p><p>Die Erfahrungen aus zwei Ländern, unterschiedlichen Kulturen und Arbeitsweisen haben meinen Blick auf die Welt erweitert. Sie haben mich gelehrt, Dinge aus unterschiedlichen Perspektiven zu betrachten und offen für Veränderungen zu bleiben.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b29",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Mit der Zeit gehen – mehr denn je",
+                    "body": "<p>Wir leben in einer Zeit, in der sich die Welt schneller verändert als je zuvor. Mit der Entwicklung künstlicher Intelligenz erleben wir eine technologische Beschleunigung, die in vielen Bereichen exponentielle Züge annimmt.</p><p>Was vor einem Monat noch als neueste Errungenschaft galt, kann morgen bereits überholt sein. Wissen, Technologien und Möglichkeiten entwickeln sich in einer Geschwindigkeit, die uns immer wieder vor neue Herausforderungen stellt.</p><p>Gerade deshalb ist es heute wichtiger denn je, mit der Zeit zu gehen, offen für Neues zu bleiben und sich kontinuierlich weiterzuentwickeln.</p><p>Für mich ist künstliche Intelligenz nicht einfach nur ein technischer Fortschritt. Sie verändert die Art, wie wir arbeiten, lernen, denken und Ideen verwirklichen. Sie eröffnet auch Menschen Möglichkeiten, die ihnen früher aufgrund fehlender Ressourcen, finanzieller Mittel oder spezieller Fachkenntnisse kaum zugänglich waren.</p><p>Dabei sehe ich die künstliche Intelligenz nicht als Ersatz für den Menschen, sondern als Erweiterung seiner Fähigkeiten. Erfahrung, Kreativität, Urteilsvermögen und menschliches Verständnis bleiben entscheidend.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b30",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 56,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Die eigentliche Herausforderung besteht nicht darin, künstliche Intelligenz zu nutzen, sondern zu erkennen, was man mit ihr sinnvoll erreichen kann.</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b31",
+                "type": "feature",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "standard",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "section_label": "",
+                    "section_heading": "",
+                    "section_intro": "",
+                    "eyebrow": "",
+                    "heading": "Von der Idee zur Anwendung",
+                    "body": "<p>Viele meiner Projekte entstehen aus ganz alltäglichen Beobachtungen. Ich erkenne ein Problem, beschäftige mich damit und stelle mir die Frage: <strong>Geht das nicht einfacher, besser oder effizienter?</strong></p><p>Meine beruflichen Erfahrungen in Verbindung mit modernen Technologien ermöglichen es mir, eigene Ideen in konkrete Anwendungen umzusetzen. Dabei beschäftige ich mich unter anderem mit:</p>",
+                    "hyphenation": false,
+                    "image": {
+                        "src": "assets/uploads/2026/12/joerg-arbeitsplatz-2964842375cf.jpg",
+                        "alt": "Jörg Gück an seinem Arbeitsplatz mit mehreren Bildschirmen",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "framed": true,
+                    "image_side": "right",
+                    "items": [
+                        {
+                            "body": "Digitalen Lösungen für Tourismus und Beherbergung"
+                        },
+                        {
+                            "body": "GPS-gestützten Audioguides und interaktiven Stadterlebnissen"
+                        },
+                        {
+                            "body": "Immobilien- und Beherbergungsverwaltung"
+                        },
+                        {
+                            "body": "Automatisierung von Arbeitsabläufen"
+                        },
+                        {
+                            "body": "Webanwendungen und digitalen Werkzeugen"
+                        },
+                        {
+                            "body": "Integration künstlicher Intelligenz in praktische Anwendungen"
+                        }
+                    ],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b32",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 0,
+                    "padding_bottom": 40,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p>Im Mittelpunkt steht dabei nicht die Technologie selbst, sondern der Mehrwert, den sie schaffen kann.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b33",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "sand",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Neugier kennt kein Alter",
+                    "body": "<p>Für mich ist Lernen kein Lebensabschnitt, der irgendwann endet. Es ist ein kontinuierlicher Prozess.</p><p>Gerade die heutigen technologischen Entwicklungen zeigen, dass jahrzehntelange Lebenserfahrung und moderne Innovation keine Gegensätze sein müssen. Im Gegenteil: Sie können sich hervorragend ergänzen.</p><p>Nicht jede Idee wird zu einem fertigen Produkt. Nicht jeder eingeschlagene Weg führt sofort zum Ziel. Auch Fehler, Rückschläge und Umwege gehören zur Entwicklung.</p><p>Entscheidend ist für mich, neugierig zu bleiben, eingefahrene Denkweisen zu hinterfragen und den Mut zu haben, neue Wege zu beschreiten.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b34",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Diese Webseite – ein lebendiger Einblick",
+                    "body": "<p>Diese Webseite ist kein statischer Lebenslauf und auch kein abgeschlossenes Portfolio.</p><p>Sie ist ein persönlicher Ort für meine Ideen, Entwicklungen und Projekte. Einige davon sind bereits im Einsatz, andere befinden sich noch in der Entwicklung. Wieder andere sind Experimente, aus denen vielleicht irgendwann etwas Größeres entsteht.</p><p>Hier möchte ich nicht nur fertige Ergebnisse präsentieren, sondern auch Entwicklungen sichtbar machen und zeigen, wie aus Ideen Schritt für Schritt Anwendungen entstehen.</p><p>Diese Webseite verändert sich mit meinen Projekten, meinen Erfahrungen und den Möglichkeiten unserer Zeit.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b35",
+                "type": "quote",
+                "enabled": true,
+                "settings": {
+                    "theme": "white",
+                    "padding_top": 56,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "",
+                    "hyphenation": false,
+                    "quote": "<p>Denn wer heute stehen bleibt, läuft Gefahr, morgen bereits zurückzuliegen.</p>",
+                    "author": "",
+                    "source_label": "",
+                    "source_url": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "ueber-mich-b36",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 40,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "",
+                    "body": "<p></p>",
+                    "hyphenation": false,
+                    "buttons": [
+                        {
+                            "label": "Zu meinen Projekten",
+                            "url": "projekte",
+                            "style": "primary",
+                            "new_tab": false,
+                            "size": "normal",
+                            "bg": "",
+                            "gradient": [],
+                            "fg": "",
+                            "border_color": "",
+                            "hover_bg": "",
+                            "hover_gradient": [],
+                            "radius": -1,
+                            "nofollow": false,
+                            "motion": "none",
+                            "motion_seconds": 3,
+                            "shadow": "none",
+                            "icon": "",
+                            "presentation": "auto",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "icon_side": "left",
+                            "align": "left",
+                            "font_size": 0,
+                            "spacing": 0
+                        },
+                        {
+                            "label": "Meine Gedanken zu KI",
+                            "url": "gedanken-zu-ki",
+                            "style": "outline",
+                            "new_tab": false,
+                            "size": "normal",
+                            "bg": "",
+                            "gradient": [],
+                            "fg": "",
+                            "border_color": "",
+                            "hover_bg": "",
+                            "hover_gradient": [],
+                            "radius": -1,
+                            "nofollow": false,
+                            "motion": "none",
+                            "motion_seconds": 3,
+                            "shadow": "none",
+                            "icon": "",
+                            "presentation": "auto",
+                            "image": {
+                                "src": "",
+                                "alt": "",
+                                "title": "",
+                                "caption": ""
+                            },
+                            "icon_side": "left",
+                            "align": "left",
+                            "font_size": 0,
+                            "spacing": 0
+                        }
+                    ]
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    }
+}

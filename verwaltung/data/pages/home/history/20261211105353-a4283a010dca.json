@@ -1,0 +1,80 @@
+{
+    "revision": 0,
+    "updated_at": null,
+    "doc": {
+        "schema": 1,
+        "id": "home",
+        "title": "Startseite",
+        "seo": {
+            "title": "Startseite",
+            "description": "Willkommen auf meiner Website. Diese Beschreibung erscheint bei Google und lässt sich im Seiteneditor unter SEO ändern.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "home-titel",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 80,
+                    "padding_bottom": 80,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "Willkommen",
+                    "heading": "Ihre neue Website",
+                    "body": "<p>Diesen Text können Sie im Seiteneditor ändern.</p>",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "home-text",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 66,
+                    "padding_bottom": 66,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Erste Schritte",
+                    "body": "<p>Melden Sie sich in der Verwaltung an, wählen Sie „Seiten bearbeiten“ und fügen Sie eigene Abschnitte, Bilder und Texte hinzu.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "home_story_managed": true,
+        "home_marketing_v15": true,
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "kind": "Entwurf vor Änderung",
+    "version": "20261211105353-a4283a010dca"
+}

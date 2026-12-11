@@ -1,0 +1,19 @@
+/* Consistent totals at the calculation and the final inquiry, without new tracking. */
+.quote-payment-split { margin: 20px 0 12px; }
+.quote-payment-split > div { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; gap: 16px; padding: 12px 0; border-bottom: 1px solid #d9e0e5; }
+.quote-payment-split dt { font-weight: 700; }
+.quote-payment-split dd { margin: 0; font-weight: 800; color: #0f4c81; white-space: nowrap; }
+.quote-payment-split small, .journey-summary dt small { display: block; font-size: .8em; line-height: 1.5; font-weight: 400; margin-top: 4px; }
+.quote-cost-note { font-size: 14px; line-height: 1.6; color: #506271; }
+.quote-budget-label { display: block; margin-top: 8px; color: #e4f1fa; line-height: 1.5; }
+.journey-cost-highlight { background: #123e60; color: white; border-radius: 10px; padding: 20px; margin: 18px 0; }
+.journey-cost-highlight span, .journey-cost-highlight small { display: block; line-height: 1.5; }
+.journey-cost-highlight strong { display: block; margin: 8px 0; font-size: clamp(30px,3.2vw,44px); line-height: 1.15; overflow-wrap: anywhere; }
+.inquiry-form label > small { color: #506271; font-weight: 400; line-height: 1.5; }
+.section.maps-page { padding-top: clamp(32px,4vw,64px); }
+@media (max-width: 760px) {
+  /* Default mobile sections need breathing room; explicit editor spacing is respected. */
+  .cms-section:not(.hero):not([style*="--cms-pad-top"]) { padding-top: 36px !important; }
+  .cms-section:not(.hero):not([style*="--cms-pad-bottom"]) { padding-bottom: 36px !important; }
+}
+@media (max-width: 400px) { .quote-payment-split > div { grid-template-columns: minmax(0,1fr); gap: 5px; } }

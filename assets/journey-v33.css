@@ -1,0 +1,100 @@
+/* Travel payment and on-site services intentionally remain separate. */
+/* Free decorations may cross section edges, but never widen the page. */
+body{overflow-x:clip}
+details.inquiry-details{padding:0}
+.inquiry-details>summary{display:flex;align-items:center;gap:20px;list-style:none;cursor:pointer;padding:clamp(22px,3vw,34px);font-size:22px;font-weight:750;color:#0f4c81}
+.inquiry-details>summary::-webkit-details-marker{display:none}
+.inquiry-details>summary>span:first-child{flex:1;min-width:0}
+.inquiry-details>summary small{display:block;margin-top:7px;font-size:15px;font-weight:400;line-height:1.5;color:#526573}
+.inquiry-details>summary strong{white-space:nowrap;font-size:26px}
+.inquiry-details-toggle{font-size:28px;font-weight:400;transition:transform .15s}
+.inquiry-details[open]>.inquiry-details-toggle,.inquiry-details[open]>summary .inquiry-details-toggle{transform:rotate(45deg)}
+.inquiry-details-body{padding:0 clamp(22px,4vw,46px) clamp(22px,4vw,46px);border-top:1px solid #ded7cb}
+.inquiry-details-body>.kicker{display:block;margin-top:28px}
+.journey-departures input[readonly]{background:#f4f0e8;color:#0f4c81;cursor:default}
+.journey-departures small{display:block;margin-top:8px;line-height:1.5;font-weight:400}
+.journey-initial-extras{grid-column:1/-1;width:100%;min-width:0;border-top:1px solid #ded7cb;padding-top:20px;margin-top:4px}
+.journey-initial-extras>strong{display:block;font-size:18px;color:#0f4c81;margin-bottom:14px}
+.journey-initial-extras>strong>small{font-size:14px;font-weight:400;margin-left:8px}
+.extras-choices{gap:18px 24px;margin:0}
+.extras-choices label{min-width:0;font-size:16px}
+.extras-choices select{display:block;width:100%;margin-top:8px}
+.extras-choices small{display:block;font-size:13px;line-height:1.6;font-weight:400;margin-top:6px}
+.journey-extras-change{grid-column:1/-1;width:100%;min-width:0;margin:24px 0;padding:0 20px;border:1px solid #d8d0c4;border-radius:12px;background:#fff}
+.journey-extras-change>summary{cursor:pointer;color:#0f4c81;font-size:18px;font-weight:750;padding:18px 0}
+.journey-extras-change>summary small{display:block;margin:6px 0 0;font-size:14px;line-height:1.6;color:#526573;font-weight:400}
+.journey-extras-change .extras-choices{margin:0 0 20px}
+.journey-extras-change .seat-fields,.journey-extras-change .meal-fields{margin:14px 0 24px}
+.trip-search form>.journey-initial-extras .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+@media(max-width:600px){.trip-search form>.journey-initial-extras .form-grid{grid-template-columns:minmax(0,1fr)}.journey-extras-change{padding-inline:16px}.extras-choices{gap:18px}}
+@media(max-width:600px){.inquiry-details>summary{gap:12px;flex-wrap:wrap;font-size:19px}.inquiry-details>summary>span:first-child{flex-basis:calc(100% - 44px)}.inquiry-details>summary strong{order:2;font-size:24px}.inquiry-details-toggle{margin-left:auto}.inquiry-details-body{padding-inline:18px}}
+.trip-date-summary {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0;padding:22px;background:#f4f0e8;border-radius:12px}
+.trip-date-summary div,.journey-summary div {min-width:0}
+.trip-date-summary dt {font-size:14px;font-weight:700;color:#526573}
+.trip-date-summary dd {margin:5px 0 0;font-weight:700;line-height:1.6}
+.result-panel .trip-date-summary,.trip-price-box .trip-date-summary {grid-template-columns:1fr;gap:14px;padding:18px}
+.quote-payment-split small {display:block;margin-top:5px;line-height:1.5}
+.inquiry-review {display:grid;gap:32px;max-width:1120px;margin:0 auto 44px}
+.review-trip,.review-calculation,.inquiry-contact-wrap {padding:clamp(22px,4vw,46px);border:1px solid #ded7cb;border-radius:18px;background:#fff}
+.review-trip .journey-summary {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.review-trip .journey-summary dd {max-width:65%}
+.review-calculation .price-details {margin-top:24px}
+.review-calculation .price-details-body {padding:clamp(16px,2vw,28px)}
+.review-calculation .child-discount-callout {max-width:none;padding:22px;background:#edf6e9;border:1px solid #9db698;border-radius:12px;color:#193c25}
+.review-calculation .child-discount-callout h3 {display:flex;gap:9px;align-items:center;margin:0 0 10px;color:#24562b}
+.review-calculation .child-discount-callout p {font-size:15px;line-height:1.6;margin:10px 0}
+.person-prices .person-child th,.person-prices .person-child td {background:#edf7ec;color:#24562b}
+.person-prices small {display:block;font-size:14px;font-weight:400}
+.on-site-note {margin-top:28px;padding:24px;background:#f6f0e5;border-left:4px solid #e6a15c;border-radius:8px}
+.on-site-note h3 {margin:0 0 10px}
+.inquiry-contact-wrap {max-width:1120px;margin:auto}
+.inquiry-contact-wrap .inquiry-form {border:0;padding:0;background:transparent}
+.inquiry-review .meal-summary {margin-top:30px}
+.inquiry-review .meal-totals>div:first-child {display:none}
+.mobile-quote-bar {display:none}
+.apartment-card-description summary {cursor:pointer;font-weight:700;color:#0f4c81;padding:10px 0}
+.stay-card .trip-date-summary {grid-template-columns:1fr;padding:16px;gap:10px;font-size:15px}
+.stay-card .trip-date-summary dt {font-size:13px}
+/* Chosen accommodation remains visible; competing cards are a discovery feature. */
+.journey-has-room .stay-detail~.subsection:has(>.stay-grid) {display:none}
+.lodging-choices[hidden] {display:none}
+.cms-richtext .municipality-photo,.cms-richtext .municipality-map {margin:24px 0}
+.cms-richtext .municipality-photo img {width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px}
+.cms-richtext .municipality-map img {width:100%;height:auto;border-radius:12px;background:#f7f3e9}
+.cms-richtext figcaption {font-size:14px;line-height:1.6;margin-top:8px;color:#536573}
+.cms-richtext .municipality-centres {display:grid;gap:14px;padding-left:22px}
+@media(min-width:761px){.apartment-card-description {order:1}.stay-card-body {display:flex;flex-direction:column}.stay-card-body .card-actions {order:2;margin-top:auto}}
+@media(max-width:760px){
+ .trip-date-summary {grid-template-columns:1fr;gap:12px;padding:18px}
+ .review-trip .journey-summary {grid-template-columns:1fr}
+ .review-trip .journey-summary dd {max-width:64%}
+ .inquiry-review {gap:20px;margin-bottom:26px}
+ .inquiry-review h2 {font-size:26px;line-height:1.3}
+ .inquiry-review .data-table {font-size:15px}
+ .inquiry-review .data-table th,.inquiry-review .data-table td {padding:10px 8px}
+ .inquiry-review .person-prices {min-width:480px}
+ .mobile-quote-bar {display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;align-items:center;justify-content:space-between;gap:12px;padding:12px max(16px,env(safe-area-inset-right)) calc(12px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 24px #123e6030;border-top:1px solid #c5d4df}
+ .mobile-quote-bar small {display:block;color:#526573;font-size:12px}
+ .mobile-quote-bar strong {display:block;color:#0f4c81;font-size:21px;white-space:nowrap}
+ .mobile-quote-bar .btn {min-height:48px;padding:12px 15px;font-size:15px;text-align:center}
+ #quote-summary[hidden] .mobile-quote-bar {display:none}
+ body:has(.mobile-quote-bar) {padding-bottom:96px}
+ body:has(#travel-quote-form) .page-heading {padding-block:24px}
+ body:has(#travel-quote-form) .page-heading h1 {font-size:30px;margin-bottom:0}
+ body:has(#travel-quote-form) .page-heading p {display:none}
+ body:has(#travel-quote-form) .page-heading .breadcrumb {display:none}
+ body:has(.inquiry-review) .page-heading {padding-block:24px}
+ body:has(.inquiry-review) .page-heading h1 {font-size:30px}
+ body:has(#travel-quote-form) .journey-steps {margin-block:14px}
+ body:has(#travel-quote-form) .journey-steps li:not([aria-current]) {display:none}
+ body:has(#travel-quote-form) .journey-steps {grid-template-columns:1fr;padding-block:10px}
+ .stay-card-body .trip-date-summary {font-size:14px}
+ .stay-card-body .card-actions {gap:12px}
+ .stay-card-body .btn {width:100%;white-space:normal}
+}
+
+/* V38: boarding place is part of the initial selection, from the OR list. */
+.trip-search form>.journey-departures{grid-column:1/-1;margin-top:6px;padding-top:20px;border-top:1px solid var(--line);align-items:start}.planning-form>.journey-departures{margin-block:24px}.journey-departures small{display:block;font-weight:400;margin-top:7px}.trip-search .journey-departures label{min-width:0}.trip-search .journey-departures input{width:100%}
+
+/* V39: unconfirmed reopening and actionable age feedback. */
+.lodging-request-note{display:block;padding:12px 14px;margin:12px 0;border-left:4px solid #b36a16;border-radius:4px;background:#fff3df;color:#68400f;font-size:.92rem;line-height:1.6}.meal-age-feedback{padding:14px 18px;margin:14px 0;background:#fff3df;border-left:4px solid #b36a16;border-radius:4px;color:#68400f;font-weight:700}.meal-age-feedback[hidden]{display:none}

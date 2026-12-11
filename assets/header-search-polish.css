@@ -1,0 +1,109 @@
+/* Shared header and booking-strip alignment; no changes to journey values. */
+.header-main > .logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 9px;
+}
+.header-main > .logo > .brand-tagline {
+  display: block;
+  max-width: 330px;
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+  white-space: normal;
+}
+.trip-search {
+  --search-control-height: 72px;
+  --search-control-padding: 10px 16px;
+}
+.trip-search form > label,
+.trip-search form > .travelers-field {
+  display: flex;
+  flex-direction: column;
+  align-self: end;
+  gap: 8px;
+  min-width: 0;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+.trip-search form > .travelers-field > .travelers-label {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+.trip-search form > label > input:not([type="hidden"]),
+.trip-search form > label > select,
+.trip-search form > .travelers-field > .travelers-picker > summary,
+.trip-search form > .btn {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--search-control-height);
+  min-height: var(--search-control-height);
+  margin: 0;
+  padding: var(--search-control-padding);
+  line-height: 1.35;
+}
+.trip-search form > .btn {
+  align-self: end;
+  grid-column: auto;
+  white-space: normal;
+  text-align: center;
+}
+.trip-search .travelers-picker > summary > [data-travelers-summary] {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-width: 0;
+}
+.trip-search .travelers-picker > summary > [aria-hidden] {
+  flex: 0 0 auto;
+}
+/* Only the compact benefits strip; the independent two-column panel is retained. */
+.benefits:not(.cms-benefits-panel) > div {
+  align-content: start;
+  align-items: start;
+}
+.benefits:not(.cms-benefits-panel) > div > span {
+  align-self: start;
+  line-height: 1.5;
+}
+.benefits:not(.cms-benefits-panel) > div > strong {
+  min-height: 3em;
+}
+.benefits:not(.cms-benefits-panel) > div > small {
+  margin-top: 6px;
+}
+@supports (grid-template-rows: subgrid) {
+  .benefits:not(.cms-benefits-panel) {
+    row-gap: 24px;
+  }
+  .benefits:not(.cms-benefits-panel) > div {
+    grid-row: span 2;
+    grid-template-rows: subgrid;
+    row-gap: 6px;
+    align-content: normal;
+  }
+  .benefits:not(.cms-benefits-panel) > div > strong {
+    min-height: 0;
+  }
+  .benefits:not(.cms-benefits-panel) > div > small {
+    margin-top: 0;
+  }
+}
+@media (max-width: 760px) {
+  .header-main > .logo > .brand-tagline {
+    max-width: 250px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .trip-search {
+    --search-control-height: 64px;
+    --search-control-padding: 8px 14px;
+  }
+}

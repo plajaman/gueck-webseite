@@ -1,0 +1,34 @@
+WEBBAUKASTEN – leere Website mit Seiteneditor
+=============================================
+
+Was ist das?
+  Eine leere Website mit Seiteneditor zum Selbstgestalten,
+  ohne fremde Texte, Bilder, Preise oder Zugangsdaten.
+
+Was brauche ich?
+  - Ein Hosting mit PHP 8.1 oder neuer (z. B. All-inkl)
+  - SSL (https) für die Domain eingeschaltet
+
+So geht's (All-inkl)
+  1. Im KAS nachsehen, in welchen Ordner die Domain zeigt (z. B. /meine-domain.de/).
+  2. Den INHALT dieser ZIP in genau diesen Ordner hochladen und entpacken
+     (WebFTP: ZIP hochladen, rechte Maustaste -> Entpacken).
+     Danach liegen dort u. a. index.php, inc/, assets/ und verwaltung/.
+  3. Im Browser öffnen:  https://meine-domain.de/verwaltung/service/login.php
+     Beim ersten Aufruf ein eigenes Passwort festlegen (mind. 10 Zeichen).
+  4. "Seiten bearbeiten": Texte und Bilder ändern, Abschnitte hinzufügen,
+     mit "+ Neue Seite" weitere Seiten anlegen. Erst "Veröffentlichen" zeigt es auf der Website.
+  5. "Navigation & Design": Menü, Farben, Fußzeile, eigenes Logo.
+     Der Name der Website kommt aus der Copyright-Zeile der Fußzeile.
+  6. Wenn alles fertig ist: "Website-Einstellungen" -> eigene Adresse eintragen
+     und die Website für Google freigeben. Vorher bleibt sie für Suchmaschinen gesperrt.
+
+Wichtig
+  - Ihre Inhalte liegen in verwaltung/data/ und assets/uploads/.
+    Diese beiden Ordner nie löschen. Bei einer Sicherung genau diese mitnehmen.
+  - Neue Fassung des Baukastens einspielen: neue ZIP einfach drüber entpacken.
+    Sie enthält keine Inhalte, überschreibt also keine Seiten, Bilder oder das Passwort.
+  - Passwort vergessen: die Datei verwaltung/data/zugang.json per FTP löschen,
+    dann beim nächsten Aufruf ein neues Passwort festlegen.
+  - Impressum und Datenschutz als eigene Seiten anlegen ("+ Neue Seite")
+    und in der Fußzeile verlinken.

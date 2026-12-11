@@ -1,0 +1,46 @@
+{
+    "projekte": {
+        "label": "Projekte",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "omivaro-guide": {
+        "label": "OMIVARO Guide",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "omivaro-citygame": {
+        "label": "OMIVARO CityGame",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "stay": {
+        "label": "STAY",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "online-rechner": {
+        "label": "Online-Rechner",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "ueber-mich": {
+        "label": "Über mich",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "gedanken-zu-ki": {
+        "label": "Gedanken zu KI",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "lernen-mit-ki": {
+        "label": "Lernen mit KI",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "kontakt": {
+        "label": "Kontakt",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "impressum": {
+        "label": "Impressum",
+        "created": "2026-12-11T10:52:04+00:00"
+    },
+    "datenschutz": {
+        "label": "Datenschutz",
+        "created": "2026-12-11T10:52:04+00:00"
+    }
+}

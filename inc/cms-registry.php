@@ -1,0 +1,13 @@
+<?php
+function cmsPages(){static $pages=null;if($pages===null){$pages=json_decode(file_get_contents(__DIR__.'/cms-pages.json'),true);foreach(cmsCustomPages() as $id=>$entry)if(!isset($pages[$id]))$pages[$id]=$entry;}return $pages;}
+// Eigene Seiten aus dem Webeditor: Liste in der Verwaltung (data/pages/eigene-seiten.json), Ausgabe über seite.php bzw. die Seitenadresse.
+function cmsCustomPagesRoot(){if(defined('CMS_OR_ROOT'))return CMS_OR_ROOT;return $GLOBALS['orRoot']??null;}
+function cmsCustomPagesFile($root=null){$root=$root??cmsCustomPagesRoot();return $root?rtrim($root,'/\\').'/data/pages/eigene-seiten.json':null;}
+function cmsCustomPagesRead($root=null){$file=cmsCustomPagesFile($root);if(!$file)return [];$raw=@file_get_contents($file);$list=$raw===false?[]:json_decode($raw,true);return is_array($list)?$list:[];}
+function cmsCustomPages(){$out=[];foreach(cmsCustomPagesRead() as $id=>$row){if(!is_string($id)||!preg_match('/^[a-z0-9][a-z0-9-]{1,59}$/',$id)||!is_array($row))continue;$out[$id]=['label'=>mb_substr(trim((string)($row['label']??$id)),0,80),'file'=>'seite.php','group'=>'Eigene Seiten','nav'=>'','kind'=>'blocks','new'=>true,'custom'=>true];}return $out;}
+function cmsCustomSeed($id,$label){return ['schema'=>1,'id'=>$id,'title'=>$label,'seo'=>['title'=>$label,'description'=>'','image'=>'','noindex'=>false,'slug'=>$id],'blocks'=>[
+ ['id'=>$id.'-titel','type'=>'hero','enabled'=>true,'settings'=>['theme'=>'blue','padding_top'=>66,'padding_bottom'=>66,'width'=>'narrow','background'=>'','text_color'=>''],'content'=>['eyebrow'=>'','heading'=>$label,'body'=>'<p>Kurze Einleitung zu dieser Seite.</p>','image'=>['src'=>'','alt'=>'','title'=>'','caption'=>''],'buttons'=>[]]],
+ ['id'=>$id.'-text','type'=>'richtext','enabled'=>true,'settings'=>['theme'=>'plain','padding_top'=>66,'padding_bottom'=>66,'width'=>'narrow','background'=>'','text_color'=>''],'content'=>['eyebrow'=>'','heading'=>'Neue Überschrift','body'=>'<p>Hier steht Ihr Text.</p>','buttons'=>[]]]
+]];}
+function cmsPage($id){if(!is_string($id)||!isset(cmsPages()[$id]))throw new InvalidArgumentException('Diese Seite ist nicht zur Bearbeitung freigegeben.');return cmsPages()[$id];}
+function cmsSeedDocument($id,$site){$entry=cmsPage($id);if(!empty($entry['custom']))return cmsCustomSeed($id,$entry['label']);$path=$id==='home'?$site.'/inc/cms-home-seed.json':$site.'/inc/cms-seeds/'.$id.'.json';$raw=@file_get_contents($path);if($raw===false)throw new RuntimeException('Die Seitenvorlage fehlt. Bitte das vollständige Website-Update hochladen.');$doc=json_decode($raw,true);if(!is_array($doc))throw new RuntimeException('Die Seitenvorlage konnte nicht gelesen werden.');return $doc;}

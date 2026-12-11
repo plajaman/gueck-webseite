@@ -1,7 +1,8 @@
 # gueck.eu – Regeln für Claude
 - Jörg ist kein Programmierer: Deutsch, einfach, ohne Fachbegriffe.
-- Reines HTML/CSS, kein PHP, keine fremden Server (keine Google Fonts, kein Tracking) – sonst Datenschutzerklärung anpassen.
-- Jede Seite liegt als `ordner/index.html` (schöne Adressen wie gueck.eu/projekte/stay). Gemeinsames Aussehen: `assets/style.css`.
-- Gelb markierte Stellen (`<mark class="fehlt">`) sind Lücken, die Jörg noch füllen muss. Nichts erfinden, vor allem nicht im Impressum.
-- Hochladen passiert automatisch bei jeder Änderung auf `main` (`.github/workflows/hochladen.yml`).
-- Später geplant: Umstieg auf den leeren Webbaukasten aus goettenmar-2027, sobald es ihn als ZIP gibt.
+- Die Seite läuft auf dem **leeren Webbaukasten** (aus plajaman/goettenmar-2027, Branch feature/leerer-webbaukasten, `baukasten/webbaukasten.zip`). Jörg pflegt Inhalte selbst unter https://gueck.eu/verwaltung/service/login.php.
+- **Inhalte liegen auf dem Server** (verwaltung/data/, assets/uploads/). Die Kopien hier sind nur die Erstbefüllung; `tools/hochladen.py` lädt sie nur hoch, wenn sie auf dem Server fehlen. Inhalte daher im Webeditor ändern, nicht hier.
+- Neue Baukasten-Fassung einspielen: ZIP hier drüber entpacken (ohne verwaltung/data/ und assets/uploads/ anzufassen), committen, auf main pushen.
+- Niemals `verwaltung/data/zugang.json` (Passwort) ins Repository. Das Repository ist öffentlich.
+- Keine fremden Server (Google Fonts, Tracking) – sonst Datenschutzerklärung anpassen.
+- Hochladen automatisch bei jeder Änderung auf `main` (`.github/workflows/hochladen.yml`).

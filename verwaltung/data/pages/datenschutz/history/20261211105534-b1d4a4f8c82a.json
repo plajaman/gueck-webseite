@@ -1,0 +1,171 @@
+{
+    "revision": 1,
+    "updated_at": "2026-12-11T10:53:53+00:00",
+    "archived_at": 1796986433,
+    "doc": {
+        "schema": 1,
+        "id": "datenschutz",
+        "title": "Datenschutz",
+        "seo": {
+            "title": "Datenschutz – GÜCK / DIGITAL",
+            "description": "Datenschutzerklärung von gueck.eu.",
+            "keywords": "",
+            "social_title": "",
+            "social_description": "",
+            "image_alt": "",
+            "language": "",
+            "canonical": "",
+            "slug": "datenschutz",
+            "noindex": false,
+            "image": ""
+        },
+        "blocks": [
+            {
+                "id": "datenschutz-b69",
+                "type": "hero",
+                "enabled": true,
+                "settings": {
+                    "theme": "blue",
+                    "padding_top": 72,
+                    "padding_bottom": 56,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "Datenschutzerklärung",
+                    "body": "",
+                    "image": {
+                        "src": "",
+                        "alt": "",
+                        "title": "",
+                        "caption": ""
+                    },
+                    "image_options": [],
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "datenschutz-b70",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 72,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "1. Verantwortlicher",
+                    "body": "<p>Jörg Gück<br>Nelkenstraße 43<br>66119 Saarbrücken<br>E-Mail: <a href=\"mailto:info@gueck.eu\">info@gueck.eu</a></p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "datenschutz-b71",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 24,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "2. Was beim Besuch dieser Webseite passiert",
+                    "body": "<p>Diese Webseite setzt keine Cookies für Besucher, verwendet keine Analyse-Werkzeuge und lädt keine Inhalte von fremden Servern (zum Beispiel keine Google Fonts).</p><p>Beim Aufruf speichert der Webserver automatisch technische Angaben in sogenannten Server-Logfiles: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, verwendeter Browser und Betriebssystem sowie die zuvor besuchte Seite. Diese Daten sind nötig, um die Webseite sicher und fehlerfrei auszuliefern (Art. 6 Abs. 1 lit. f DSGVO). Sie werden nicht mit anderen Daten zusammengeführt und nach kurzer Zeit automatisch gelöscht.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "datenschutz-b72",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 24,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "3. Hosting",
+                    "body": "<p>Die Webseite liegt bei ALL-INKL.COM – Neue Medien Münnich. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "datenschutz-b73",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 24,
+                    "padding_bottom": 24,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "4. Kontakt per E-Mail",
+                    "body": "<p>Wenn du mir eine E-Mail schreibst, verwende ich deine Angaben nur, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b und f DSGVO). Sie werden gelöscht, sobald sie dafür nicht mehr gebraucht werden und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            },
+            {
+                "id": "datenschutz-b74",
+                "type": "richtext",
+                "enabled": true,
+                "settings": {
+                    "theme": "plain",
+                    "padding_top": 24,
+                    "padding_bottom": 72,
+                    "width": "narrow",
+                    "background": "",
+                    "text_color": "",
+                    "hyphenation": false,
+                    "lazy_render": true
+                },
+                "content": {
+                    "eyebrow": "",
+                    "heading": "5. Deine Rechte",
+                    "body": "<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>",
+                    "hyphenation": false,
+                    "buttons": []
+                },
+                "decorations": []
+            }
+        ],
+        "refinements_v17": true,
+        "refinements_v20": true
+    },
+    "kind": "Entwurf vor Änderung",
+    "version": "20261211105534-b1d4a4f8c82a"
+}
