@@ -1,6 +1,8 @@
 DirectoryIndex index.php
 <IfModule mod_headers.c>
+<If "%{REQUEST_URI} !~ m#^/verwaltung/#">
 Header always unset Set-Cookie
+</If>
 Header always set X-Content-Type-Options "nosniff"
 </IfModule>
 
